@@ -6,7 +6,7 @@ import { useState, useEffect, useMemo } from 'react';
 import { useSearchParams, usePathname, useRouter } from 'next/navigation'
 import Link from 'next/link'
 import styles from './mapcontainer.module.css';
-import { slugifyProjectName } from './lib/slug';
+import TopBar from './components/TopBar';
 
 const LeafletMap = dynamic(() => import('./components/map/map'), {
   ssr: false
@@ -19,6 +19,21 @@ const CATEGORY_OPTIONS: { key: CategoryKey; label: string; href: string }[] = [
   { key: 'expressway', label: 'Expressways', href: '/expressway/proposed' },
   { key: 'metros', label: 'Metros', href: '/metros/proposed' },
 ];
+
+const CATEGORY_CONTEXT: Record<CategoryKey, { title: string; description: string }> = {
+  'high speed rail': {
+    title: 'High-Speed Rail',
+    description: 'Explore India’s high-speed rail corridors, stations, and delivery stages.',
+  },
+  expressway: {
+    title: 'Expressways',
+    description: 'Explore national expressway routes and their rollout progress.',
+  },
+  metros: {
+    title: 'Metro Networks',
+    description: 'Explore metro routes, station layers, and construction stages.',
+  },
+};
 
 const normalizeProject = (project: any) => {
   return {
@@ -40,18 +55,20 @@ const projectDatasetCache = new Map<string, any[]>();
 type MapContainerProps = {
   allowedProjectIds?: string[];
   routeBaseSlug?: string;
+  projectContext?: { name: string; description?: string; slug: string };
 };
 
-export default function MapContainer({ allowedProjectIds, routeBaseSlug }: MapContainerProps) {
-  return <MapContainerShell allowedProjectIds={allowedProjectIds} routeBaseSlug={routeBaseSlug} />;
+export default function MapContainer({ allowedProjectIds, routeBaseSlug, projectContext }: MapContainerProps) {
+  return <MapContainerShell allowedProjectIds={allowedProjectIds} routeBaseSlug={routeBaseSlug} projectContext={projectContext} />;
 }
 
 type MapContainerShellProps = {
   allowedProjectIds?: string[];
   routeBaseSlug?: string;
+  projectContext?: { name: string; description?: string; slug: string };
 };
 
-function MapContainerShell({ allowedProjectIds, routeBaseSlug }: MapContainerShellProps) {
+function MapContainerShell({ allowedProjectIds, routeBaseSlug, projectContext }: MapContainerShellProps) {
   const [projects, setProjects] = useState<any[]>([]);
   const [fullProjects, setFullProjects] = useState<any[]>([]); // cached all statuses for current category
   const [visibleProjectIds, setVisibleProjectIds] = useState<string[]>([]);
@@ -131,9 +148,6 @@ function MapContainerShell({ allowedProjectIds, routeBaseSlug }: MapContainerShe
 
       setLoading(true);
       setFetchError(null);
-      setProjects([]);
-      setFullProjects([]);
-      setVisibleProjectIds([]);
       try {
         const params = new URLSearchParams({ scope: 'all' });
         if (selectedCategory) {
@@ -229,43 +243,41 @@ function MapContainerShell({ allowedProjectIds, routeBaseSlug }: MapContainerShe
   }, [pathname, searchParams, router]);
 
   const visibleProjects = useMemo(() => projects, [projects]);
-  const displayedProjects = loading ? [] : visibleProjects;
+  const displayedProjects = visibleProjects;
 
   const filteredMapData = useMemo(() => {
-    if (loading) return [];
     if (!visibleProjectIds || !visibleProjectIds.length) return [];
     return visibleProjects.filter((p) => visibleProjectIds.includes(p._id || p.id || p.name));
-  }, [loading, visibleProjects, visibleProjectIds]);
+  }, [visibleProjects, visibleProjectIds]);
 
   
 
+  const scopeLabel = statusScope === 'current' ? 'Completed' : statusScope === 'currentAndUc' ? 'Completed + U/C' : 'All stages';
+  const categoryContext = selectedCategory ? CATEGORY_CONTEXT[selectedCategory] : null;
+
   return (
+    <>
+    <TopBar />
     <div className={styles.shell}>
       <section className={styles.controlPanel}>
         <div className={styles.panelHeader}>
-          <p className={styles.kicker}>Map Controls</p>
-          <h1 className={styles.title}>National Infra Atlas</h1>
-          <p className={styles.subtitle}>
-            Filter by infrastructure type and rollout stage.
-          </p>
-        </div>
-
-        <div className={styles.section}>
-          <h2 className={styles.sectionTitle}>Project Type</h2>
-          <div className={styles.pillRow}>
-            {CATEGORY_OPTIONS.map((option) => {
-              const active = selectedCategory === option.key;
-              return (
-                <Link
-                  key={option.key}
-                  href={option.href}
-                  className={`${styles.pill} ${active ? styles.pillActive : ''}`}
-                >
-                  {option.label}
-                </Link>
-              );
-            })}
-          </div>
+          {projectContext ? (
+            <>
+              <Link href="/projects" className={styles.breadcrumb}>Projects <span>/</span> Project map</Link>
+              <p className={styles.kicker}>Open project</p>
+              <h1 className={styles.title}>{projectContext.name}</h1>
+              <p className={styles.subtitle}>{projectContext.description || 'A collection of mapped infrastructure layers.'}</p>
+              <span className={styles.projectBadge}>Project open</span>
+            </>
+          ) : (
+            <>
+              <Link href="/high-speed-rail/proposed" className={styles.breadcrumb}>National map <span>/</span> Category view</Link>
+              <p className={styles.kicker}>Infrastructure category</p>
+              <h1 className={styles.title}>{categoryContext?.title || 'National Infra Atlas'}</h1>
+              <p className={styles.subtitle}>{categoryContext?.description || 'Explore infrastructure routes, station layers, and rollout progress.'}</p>
+              <span className={styles.projectBadge}>{categoryContext ? 'Category open' : 'National map'}</span>
+            </>
+          )}
         </div>
 
         <div className={styles.section}>
@@ -286,6 +298,7 @@ function MapContainerShell({ allowedProjectIds, routeBaseSlug }: MapContainerShe
                 <Link
                   key={opt.slug}
                   href={href}
+                  scroll={false}
                   className={`${styles.segment} ${active ? styles.segmentActive : ''}`}
                 >
                   {opt.label}
@@ -296,14 +309,12 @@ function MapContainerShell({ allowedProjectIds, routeBaseSlug }: MapContainerShe
         </div>
 
         <div className={styles.statsRow}>
-          <span className={styles.statChip}>Visible projects: {displayedProjects.length}</span>
-          <span className={styles.statChip}>
-            Selected type: {selectedCategory ? CATEGORY_OPTIONS.find((x) => x.key === selectedCategory)?.label : 'All types'}
-          </span>
+          <span className={styles.statChip}>{projectContext ? `Visible layers: ${filteredMapData.length} / ${displayedProjects.length}` : `Visible projects: ${displayedProjects.length}`}</span>
+          <span className={styles.statChip}>{projectContext ? `Scope: ${scopeLabel}` : `Selected type: ${selectedCategory ? CATEGORY_OPTIONS.find((x) => x.key === selectedCategory)?.label : 'All types'}`}</span>
         </div>
 
         <div className={styles.projectListPanel}>
-          <h3 className={styles.projectListTitle}>Projects</h3>
+          <h3 className={styles.projectListTitle}>{projectContext ? 'Project layers' : 'Projects'}</h3>
           {loading && <div className={styles.projectListNote}>Loading…</div>}
           {!loading && !displayedProjects.length && (
             <div className={styles.projectListNote}>No projects</div>
@@ -312,7 +323,6 @@ function MapContainerShell({ allowedProjectIds, routeBaseSlug }: MapContainerShe
             {displayedProjects.map((p) => {
               const id = p._id || p.id || p.name;
               const checked = visibleProjectIds.includes(id);
-              const projectSlug = p.slug || slugifyProjectName(p.name || id || 'project');
               return (
                 <li key={id} className={styles.projectItem}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
@@ -328,9 +338,7 @@ function MapContainerShell({ allowedProjectIds, routeBaseSlug }: MapContainerShe
                         }}
                       />
                     </label>
-                    <Link className={styles.projectLabel} href={`/projects/${projectSlug}`}>
-                      {p.name || 'Untitled'}
-                    </Link>
+                    {projectContext ? <span className={styles.projectLabel}>{p.name || 'Untitled layer'}</span> : <span className={styles.projectLabel}>{p.name || 'Untitled'}</span>}
                     <span className={styles.projectMeta}>{p.status || ''}</span>
                   </div>
                 </li>
@@ -351,11 +359,11 @@ function MapContainerShell({ allowedProjectIds, routeBaseSlug }: MapContainerShe
           <div
             className={styles.loadingOverlay}
             style={{
-              background: 'rgba(255,255,255,0.35)',
-              backdropFilter: 'blur(6px)',
-              WebkitBackdropFilter: 'blur(6px)',
+              background: 'rgba(255,255,255,0.08)',
+              backdropFilter: 'blur(1px)',
+              WebkitBackdropFilter: 'blur(1px)',
               zIndex: 99999,
-              pointerEvents: 'auto',
+              pointerEvents: 'none',
             }}
           >
             <div className={styles.loadingCard}>Loading map data...</div>
@@ -363,5 +371,6 @@ function MapContainerShell({ allowedProjectIds, routeBaseSlug }: MapContainerShe
         )}
       </div>
     </div>
+    </>
   );
 }

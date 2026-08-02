@@ -11,6 +11,10 @@ const ProjectSchema = new mongoose.Schema({
     type: Object,
     required: true,
   },
+  stationsGeojson: {
+    type: Object,
+    required: false,
+  },
   category: {
     type: String,
     required: true,

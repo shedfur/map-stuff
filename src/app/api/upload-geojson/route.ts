@@ -15,7 +15,7 @@ export async function POST(req: NextRequest) {
     await dbConnect();
 
     const body = await req.json();
-    const { name, geojson, category, status } = body;
+    const { name, geojson, stationsGeojson, category, status } = body;
     const projectName = typeof name === "string" && name.trim() ? name.trim() : "untitled-project";
     const slugBase = slugifyProjectName(projectName) || "untitled-project";
 
@@ -30,6 +30,13 @@ export async function POST(req: NextRequest) {
     if (!geojson) {
       return NextResponse.json(
         { error: "GeoJSON required" },
+        { status: 400 }
+      );
+    }
+
+    if (stationsGeojson && stationsGeojson.type !== "FeatureCollection") {
+      return NextResponse.json(
+        { error: "Station data must be a GeoJSON FeatureCollection" },
         { status: 400 }
       );
     }
@@ -60,6 +67,7 @@ export async function POST(req: NextRequest) {
       name: projectName,
       slug,
       geojson,
+      stationsGeojson,
       category,
       status,
     });

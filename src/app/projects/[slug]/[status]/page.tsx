@@ -22,5 +22,15 @@ export default async function ProjectStatusPage({ params }: { params: { slug: st
         .map(String)
     : [];
 
-  return <MapContainer allowedProjectIds={allowedProjectIds} routeBaseSlug={params.slug} />;
+  return (
+    <MapContainer
+      allowedProjectIds={allowedProjectIds}
+      routeBaseSlug={params.slug}
+      projectContext={{
+        name: group?.name || 'Project',
+        description: group?.description || '',
+        slug: group?.slug || params.slug,
+      }}
+    />
+  );
 }

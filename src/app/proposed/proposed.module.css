@@ -89,6 +89,23 @@
   margin-top: 18px;
 }
 
+.summaryRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 16px;
+}
+
+.summaryChip {
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: #edf4f6;
+  color: #4c6678;
+  font-size: .73rem;
+  font-weight: 650;
+  text-transform: capitalize;
+}
+
 .button {
   display: inline-flex;
   align-items: center;

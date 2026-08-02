@@ -48,7 +48,7 @@ export default function AdminPanel({ initialIsAuthed = false }) {
       const json = await response.json();
       setGroups(Array.isArray(json) ? json : []);
     } catch (error) {
-      setGroupMessage("Failed to load groups.");
+      setGroupMessage("Failed to load projects.");
     } finally {
       setGroupsLoading(false);
     }
@@ -181,14 +181,14 @@ export default function AdminPanel({ initialIsAuthed = false }) {
 
       if (!response.ok) {
         const payloadResponse = await response.json().catch(() => ({}));
-        throw new Error(payloadResponse?.error || "Failed to save group");
+        throw new Error(payloadResponse?.error || "Failed to save project");
       }
 
-      setGroupMessage(editingGroupId ? "Group updated." : "Group created.");
+      setGroupMessage(editingGroupId ? "Project updated." : "Project created.");
       resetGroupForm();
       await loadGroups();
     } catch (error) {
-      setGroupError(error.message || "Failed to save group");
+      setGroupError(error.message || "Failed to save project");
     } finally {
       setSavingGroupId(null);
     }
@@ -206,17 +206,17 @@ export default function AdminPanel({ initialIsAuthed = false }) {
 
       if (!response.ok) {
         const payload = await response.json().catch(() => ({}));
-        throw new Error(payload?.error || "Failed to delete group");
+        throw new Error(payload?.error || "Failed to delete project");
       }
 
       if (editingGroupId === groupId) {
         resetGroupForm();
       }
 
-      setGroupMessage("Group removed.");
+      setGroupMessage("Project removed.");
       await loadGroups();
     } catch (error) {
-      setGroupError(error.message || "Failed to delete group");
+      setGroupError(error.message || "Failed to delete project");
     } finally {
       setSavingGroupId(null);
     }
@@ -349,14 +349,14 @@ export default function AdminPanel({ initialIsAuthed = false }) {
 
         <section className={`${styles.panel} ${styles.widePanel}`}>
           <div className={styles.panelHeader}>
-            <h2 className={styles.panelTitle}>Project groups</h2>
+            <h2 className={styles.panelTitle}>Projects</h2>
             <span className={styles.badge}>{groups.length} total</span>
           </div>
 
           <form onSubmit={handleGroupSave} className={styles.groupForm}>
             <div className={styles.groupFormGrid}>
               <label className={styles.label}>
-                Group name
+                Project name
                 <input
                   type="text"
                   value={groupForm.name}
@@ -381,13 +381,13 @@ export default function AdminPanel({ initialIsAuthed = false }) {
                     }))
                   }
                   className={styles.input}
-                  placeholder="Optional note about the group"
+                  placeholder="Optional description for this project"
                 />
               </label>
             </div>
 
             <label className={styles.label}>
-              Projects in group
+              KML layers in this project
               <select
                 multiple
                 value={groupForm.projectIds}
@@ -410,8 +410,8 @@ export default function AdminPanel({ initialIsAuthed = false }) {
                 {savingGroupId === (editingGroupId || "new")
                   ? "Saving…"
                   : editingGroupId
-                  ? "Update group"
-                  : "Create group"}
+                  ? "Update project"
+                  : "Create project"}
               </button>
 
               {editingGroupId && (
@@ -422,7 +422,7 @@ export default function AdminPanel({ initialIsAuthed = false }) {
             </div>
           </form>
 
-          {groupsLoading && <div className={styles.note}>Loading groups…</div>}
+          {groupsLoading && <div className={styles.note}>Loading projects…</div>}
 
           <div className={styles.groupList}>
             {groups.map((group) => (
@@ -433,7 +433,7 @@ export default function AdminPanel({ initialIsAuthed = false }) {
                     {group.description && <p className={styles.groupDescription}>{group.description}</p>}
                   </div>
                   <span className={styles.badge}>
-                    {Array.isArray(group.projects) ? group.projects.length : 0} projects
+                    {Array.isArray(group.projects) ? group.projects.length : 0} KML layers
                   </span>
                 </div>
 
@@ -445,7 +445,7 @@ export default function AdminPanel({ initialIsAuthed = false }) {
                       </span>
                     ))
                   ) : (
-                    <span className={styles.emptyText}>No projects assigned.</span>
+                    <span className={styles.emptyText}>No KML layers assigned.</span>
                   )}
                 </div>
 
@@ -466,7 +466,7 @@ export default function AdminPanel({ initialIsAuthed = false }) {
             ))}
 
             {!groups.length && !groupsLoading && (
-              <div className={styles.note}>No groups created yet.</div>
+              <div className={styles.note}>No projects created yet.</div>
             )}
           </div>
         </section>

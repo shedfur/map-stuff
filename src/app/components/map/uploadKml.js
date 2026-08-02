@@ -5,7 +5,6 @@ import { kml } from "@tmcw/togeojson";
 import JSZip from "jszip";
 
 export default function KMLUploader({ onUploadSuccess } = {}) {
-    const [geojson, setGeojson] = useState(null);
     const [category, setCategory] = useState("high speed rail");
     const [status, setStatus] = useState("proposed");
     const [uploads, setUploads] = useState([]);
@@ -21,7 +20,7 @@ export default function KMLUploader({ onUploadSuccess } = {}) {
         return null;
     };
 
-    const uploadJsonWithProgress = (fileName, cleanedGeojson, category, status, onProgress) => {
+    const uploadJsonWithProgress = (fileName, routeGeojson, stationsGeojson, category, status, onProgress) => {
         return new Promise((resolve, reject) => {
             const xhr = new XMLHttpRequest();
             xhr.open("POST", "/api/upload-geojson");
@@ -45,8 +44,29 @@ export default function KMLUploader({ onUploadSuccess } = {}) {
                 }
             };
             xhr.onerror = () => reject("Network error");
-            xhr.send(JSON.stringify({ name: fileName, geojson: cleanedGeojson, category, status }));
+            xhr.send(JSON.stringify({ name: fileName, geojson: routeGeojson, stationsGeojson, category, status }));
         });
+    };
+
+    const emptyFeatureCollection = () => ({ type: "FeatureCollection", features: [] });
+
+    const splitGeometry = (geometry, properties, target) => {
+        if (!geometry) return 0;
+        if (geometry.type === "LineString" || geometry.type === "MultiLineString") {
+            target.routes.push({ type: "Feature", geometry, properties });
+            return 0;
+        }
+        if (geometry.type === "Point" || geometry.type === "MultiPoint") {
+            target.stations.push({ type: "Feature", geometry, properties });
+            return 0;
+        }
+        if (geometry.type === "GeometryCollection") {
+            return (geometry.geometries || []).reduce(
+                (count, child) => count + splitGeometry(child, properties, target),
+                0
+            );
+        }
+        return 1;
     };
 
     const handleFileUpload = async (e) => {
@@ -55,7 +75,7 @@ export default function KMLUploader({ onUploadSuccess } = {}) {
 
         for (const file of files) {
             const uploadId = `${file.name}-${Date.now()}`;
-            setUploads((s) => [...s, { id: uploadId, name: file.name, progress: 0, status: "pending", error: null }]);
+            setUploads((s) => [...s, { id: uploadId, name: file.name, progress: 0, status: "pending", error: null, warning: null }]);
 
             try {
                 // get KML text (convert KMZ if needed)
@@ -72,38 +92,33 @@ export default function KMLUploader({ onUploadSuccess } = {}) {
                 const xml = parser.parseFromString(kmlText, "text/xml");
 
                 const converted = kml(xml);
-                const cleanedGeojson = {
-                    ...converted,
-                    features: converted.features
-                        .filter((feature) => {
-                            if (!feature.geometry) return false;
-                            if (
-                                feature.geometry.type !== "LineString" &&
-                                feature.geometry.type !== "MultiLineString"
-                            ) {
-                                return false;
-                            }
-                            return true;
-                        })
-                        .map((feature) => ({
-                            type: "Feature",
-                            geometry: feature.geometry,
-                            properties: {
-                                name: feature.properties?.name || "",
-                            },
-                        })),
-                };
-                setGeojson(cleanedGeojson);
+                const collected = { routes: [], stations: [] };
+                const unsupportedCount = (converted.features || []).reduce((count, feature) => {
+                    const properties = { ...(feature.properties || {}) };
+                    return count + (feature.geometry
+                        ? splitGeometry(feature.geometry, properties, collected)
+                        : 1);
+                }, 0);
+
+                if (!collected.routes.length) {
+                    throw new Error("No route lines found. Add LineString or MultiLineString placemarks to this KML.");
+                }
+
+                const routeGeojson = { ...emptyFeatureCollection(), features: collected.routes };
+                const stationsGeojson = { ...emptyFeatureCollection(), features: collected.stations };
+                const warning = unsupportedCount
+                    ? `${unsupportedCount} unsupported ${unsupportedCount === 1 ? "geometry was" : "geometries were"} skipped.`
+                    : null;
 
                 // mark uploading
                 setUploads((s) => s.map(u => u.id === uploadId ? { ...u, status: "uploading" } : u));
 
                 // upload with progress
-                await uploadJsonWithProgress(file.name, cleanedGeojson, category, status, (p) => {
+                await uploadJsonWithProgress(file.name, routeGeojson, stationsGeojson, category, status, (p) => {
                     setUploads((s) => s.map(u => u.id === uploadId ? { ...u, progress: p ?? u.progress } : u));
                 });
 
-                setUploads((s) => s.map(u => u.id === uploadId ? { ...u, progress: 100, status: "success" } : u));
+                setUploads((s) => s.map(u => u.id === uploadId ? { ...u, progress: 100, status: "success", warning } : u));
                 onUploadSuccess?.();
             } catch (err) {
                 setUploads((s) => s.map(u => u.id === uploadId ? { ...u, status: "error", error: err?.toString() } : u));
@@ -166,6 +181,7 @@ export default function KMLUploader({ onUploadSuccess } = {}) {
                             />
                         </div>
                         {u.error && <div className="text-red-600 text-sm">{u.error}</div>}
+                        {u.warning && <div className="text-amber-700 text-sm">{u.warning}</div>}
                     </div>
                 ))}
             </div>

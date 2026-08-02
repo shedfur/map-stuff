@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect } from 'react';
+import { useCallback, useEffect, useRef } from 'react';
 import { MapContainer, TileLayer, useMap } from 'react-leaflet';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
@@ -9,26 +9,26 @@ import styles from './map.module.css';
 
 const STATUS_THEME = {
   completed: {
-    color: '#1f7a4d',
-    fillColor: '#2da66b',
+    color: '#08735a',
+    fillColor: '#20a57a',
     dashArray: null,
     label: 'Completed',
   },
   'u/c': {
-    color: '#c46b1e',
-    fillColor: '#f59e0b',
+    color: '#c86d12',
+    fillColor: '#f6a623',
     dashArray: '8 6',
     label: 'Under construction',
   },
   proposed: {
-    color: '#2b67d1',
-    fillColor: '#60a5fa',
+    color: '#3167d8',
+    fillColor: '#69a4ff',
     dashArray: '3 6',
     label: 'Proposed',
   },
   default: {
-    color: '#334155',
-    fillColor: '#64748b',
+    color: '#526477',
+    fillColor: '#8294a6',
     dashArray: null,
     label: 'Other',
   },
@@ -46,40 +46,37 @@ const getLayerLabel = (project) => project?.name || project?.geojson?.properties
 
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
 
-const getRoadWeight = (zoom) => clamp(0.9 + (zoom - 4) * 0.7, 1.4, 8);
+const getRoadWeight = (zoom) => clamp(1.1 + (zoom - 4) * 0.68, 1.7, 8);
 
 const getHoverWeight = (zoom) => clamp(getRoadWeight(zoom) + 1.8, 2.6, 10);
 
 const getBoundaryWeight = (zoom) => clamp(0.55 + (zoom - 4) * 0.22, 0.8, 2.8);
 
-const toFeatureCollection = (mapdata) => {
-  const features = [];
+const STATION_MARKER_ZOOM = 6;
+const STATION_LABEL_ZOOM = 9;
 
-  mapdata.forEach((project) => {
-    if (!project?.geojson) return;
+const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (character) => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;',
+}[character]));
 
-    const attachProject = (feature) => ({
-      ...feature,
-      properties: {
-        ...(feature?.properties || {}),
-        __project: project,
-      },
-    });
+const stationValue = (value) => {
+  if (value && typeof value === 'object' && typeof value.value === 'string') {
+    return value.value.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+  return typeof value === 'string' || typeof value === 'number' || typeof value === 'boolean'
+    ? String(value)
+    : null;
+};
 
-    if (project.geojson.type === 'FeatureCollection' && Array.isArray(project.geojson.features)) {
-      project.geojson.features.forEach((feature) => {
-        features.push(attachProject(feature));
-      });
-      return;
-    }
-
-    features.push(attachProject(project.geojson));
-  });
-
-  return {
-    type: 'FeatureCollection',
-    features,
-  };
+const stationPopup = (properties = {}) => {
+  const name = properties.name || 'Unnamed station';
+  const details = Object.entries(properties)
+    .map(([key, value]) => [key, stationValue(value)])
+    .filter(([key, value]) => key !== 'name' && value)
+    .slice(0, 8)
+    .map(([key, value]) => `<div class="${styles.stationDetail}"><span>${escapeHtml(key)}</span><strong>${escapeHtml(value)}</strong></div>`)
+    .join('');
+  return `<div class="${styles.stationPopupTitle}">${escapeHtml(name)}</div>${details ? `<div class="${styles.stationDetails}">${details}</div>` : ''}`;
 };
 
 const BoundaryLayer = ({ data }) => {
@@ -129,80 +126,158 @@ const BoundaryLayer = ({ data }) => {
 
 const RoadLayer = ({ mapdata }) => {
   const map = useMap();
+  const projectLayers = useRef(new Map());
 
-  useEffect(() => {
-    if (!mapdata?.length) return;
+  const getStyle = useCallback((project) => {
+    const status = getStatusToken(project);
+    const theme = STATUS_THEME[status] || STATUS_THEME.default;
 
-    const combinedGeojson = toFeatureCollection(mapdata);
-
-    const getStyle = (project) => {
-      const status = getStatusToken(project);
-      const theme = STATUS_THEME[status] || STATUS_THEME.default;
-      const weight = getRoadWeight(map.getZoom());
-
-      return {
-        color: theme.color,
-        opacity: 0.95,
-        weight,
-        dashArray: theme.dashArray,
-        lineCap: 'round',
-        lineJoin: 'round',
-      };
+    return {
+      color: theme.color,
+      opacity: 0.96,
+      weight: getRoadWeight(map.getZoom()),
+      dashArray: theme.dashArray,
+      lineCap: 'round',
+      lineJoin: 'round',
     };
+  }, [map]);
 
-    const highlightLayer = (layer) => {
-      layer.setStyle({
-        weight: getHoverWeight(map.getZoom()),
-        opacity: 1,
-      });
-      if (layer.bringToFront) layer.bringToFront();
-    };
+  const createProjectLayer = useCallback((project) => {
+    const status = getStatusToken(project);
+    const theme = STATUS_THEME[status] || STATUS_THEME.default;
+    const title = getLayerLabel(project);
 
-    const resetLayer = (layer, project) => {
-      layer.setStyle(getStyle(project));
-    };
-
-    const geoJsonLayer = L.geoJSON(combinedGeojson, {
+    const layer = L.geoJSON(project.geojson, {
       renderer: L.canvas(),
-      style: (feature) => getStyle(feature?.properties?.__project),
-      onEachFeature: (feature, leafletLayer) => {
-        const project = feature?.properties?.__project;
-        if (!project) return;
-
-        const status = getStatusToken(project);
-        const theme = STATUS_THEME[status] || STATUS_THEME.default;
-        const title = getLayerLabel(project);
-
+      style: () => getStyle(project),
+      onEachFeature: (_feature, leafletLayer) => {
         leafletLayer.bindTooltip(
           `<div class="${styles.tooltipTitle}">${title}</div><div class="${styles.tooltipMeta}">${theme.label}</div>`,
-          {
-            sticky: true,
-            direction: 'auto',
-            opacity: 0.96,
-            className: styles.tooltip,
-          }
+          { sticky: true, direction: 'auto', opacity: 0.96, className: styles.tooltip }
         );
-
         leafletLayer.on({
-          mouseover: () => highlightLayer(leafletLayer),
-          mouseout: () => resetLayer(leafletLayer, project),
+          mouseover: () => {
+            leafletLayer.setStyle({ weight: getHoverWeight(map.getZoom()), opacity: 1 });
+            leafletLayer.bringToFront?.();
+          },
+          mouseout: () => leafletLayer.setStyle(getStyle(project)),
         });
       },
-    }).addTo(map);
+    });
 
+    return layer;
+  }, [getStyle, map]);
+
+  useEffect(() => {
+    const nextIds = new Set();
+    (mapdata || []).forEach((project) => {
+      if (!project?.geojson) return;
+      const id = String(project._id || project.id || project.name);
+      nextIds.add(id);
+      if (!projectLayers.current.has(id)) {
+        const layer = createProjectLayer(project);
+        layer.addTo(map);
+        projectLayers.current.set(id, { layer, project });
+      }
+    });
+
+    projectLayers.current.forEach(({ layer }, id) => {
+      if (!nextIds.has(id)) {
+        map.removeLayer(layer);
+        projectLayers.current.delete(id);
+      }
+    });
+  }, [map, mapdata, createProjectLayer]);
+
+  useEffect(() => {
     const refreshWeights = () => {
-      geoJsonLayer.eachLayer((layer) => {
-        layer.setStyle(getStyle(layer.feature?.properties?.__project));
-      });
+      projectLayers.current.forEach(({ layer, project }) => layer.setStyle(getStyle(project)));
     };
-
     map.on('zoomend', refreshWeights);
+    return () => map.off('zoomend', refreshWeights);
+  }, [map, getStyle]);
 
-    return () => {
-      map.off('zoomend', refreshWeights);
-      map.removeLayer(geoJsonLayer);
-    };
-  }, [map, mapdata]);
+  useEffect(() => () => {
+    projectLayers.current.forEach(({ layer }) => map.removeLayer(layer));
+    projectLayers.current.clear();
+  }, [map]);
+
+  return null;
+};
+
+const StationLayer = ({ mapdata }) => {
+  const map = useMap();
+  const projectLayers = useRef(new Map());
+
+  const updateVisibility = useCallback(() => {
+    const showMarkers = map.getZoom() >= STATION_MARKER_ZOOM;
+    const showLabels = map.getZoom() >= STATION_LABEL_ZOOM;
+    projectLayers.current.forEach(({ layer }) => {
+      if (showMarkers) {
+        if (!map.hasLayer(layer)) layer.addTo(map);
+      } else if (map.hasLayer(layer)) {
+        map.removeLayer(layer);
+      }
+      layer.eachLayer((station) => {
+        if (!station.getTooltip()) return;
+        station.getTooltip().options.permanent = showLabels;
+        if (showLabels) station.openTooltip();
+        else station.closeTooltip();
+      });
+    });
+  }, [map]);
+
+  const createProjectLayer = useCallback((project) => L.geoJSON(project.stationsGeojson, {
+    renderer: L.canvas(),
+    pointToLayer: (feature, latlng) => L.circleMarker(latlng, {
+      renderer: L.canvas(),
+      radius: 5,
+      color: '#ffffff',
+      weight: 2,
+      fillColor: STATUS_THEME[getStatusToken(project)]?.fillColor || STATUS_THEME.default.fillColor,
+      fillOpacity: 1,
+    }),
+    onEachFeature: (feature, station) => {
+      const properties = feature.properties || {};
+      const name = escapeHtml(properties.name || 'Unnamed station');
+      station.bindTooltip(name, { className: styles.stationLabel, direction: 'top', offset: [0, -6], opacity: 0.95 });
+      station.bindPopup(stationPopup(properties), { className: styles.stationPopup, maxWidth: 260 });
+      station.on({
+        mouseover: () => station.setStyle({ radius: 7, weight: 3 }),
+        mouseout: () => station.setStyle({ radius: 5, weight: 2 }),
+      });
+    },
+  }), []);
+
+  useEffect(() => {
+    const nextIds = new Set();
+    (mapdata || []).forEach((project) => {
+      if (!project?.stationsGeojson?.features?.length) return;
+      const id = String(project._id || project.id || project.name);
+      nextIds.add(id);
+      if (!projectLayers.current.has(id)) {
+        const layer = createProjectLayer(project);
+        projectLayers.current.set(id, { layer, project });
+      }
+    });
+    projectLayers.current.forEach(({ layer }, id) => {
+      if (!nextIds.has(id)) {
+        map.removeLayer(layer);
+        projectLayers.current.delete(id);
+      }
+    });
+    updateVisibility();
+  }, [map, mapdata, createProjectLayer, updateVisibility]);
+
+  useEffect(() => {
+    map.on('zoomend', updateVisibility);
+    return () => map.off('zoomend', updateVisibility);
+  }, [map, updateVisibility]);
+
+  useEffect(() => () => {
+    projectLayers.current.forEach(({ layer }) => map.removeLayer(layer));
+    projectLayers.current.clear();
+  }, [map]);
 
   return null;
 };
@@ -233,6 +308,7 @@ const MapComponent = ({ mapdata }) => {
 
         <BoundaryLayer data={indiaBoundaryLines} />
         <RoadLayer mapdata={mapdata} />
+        <StationLayer mapdata={mapdata} />
 
         <div className={styles.legend}>
           <div className={styles.legendTitle}>Layer key</div>
@@ -247,6 +323,10 @@ const MapComponent = ({ mapdata }) => {
           <div className={styles.legendItem}>
             <span className={`${styles.legendSwatch} ${styles.proposedSwatch}`} />
             <span>Proposed</span>
+          </div>
+          <div className={styles.legendItem}>
+            <span className={`${styles.legendSwatch} ${styles.stationSwatch}`} />
+            <span>Stations</span>
           </div>
         </div>
       </MapContainer>
