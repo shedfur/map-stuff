@@ -16,7 +16,7 @@ export default function AdminPanel({ initialIsAuthed = false }) {
   const refreshData = useCallback(async () => {
     setError("");
     try {
-      const response = await fetch("/api/atlas", { cache: "no-store" });
+      const response = await fetch("/api/atlas?live=1", { cache: "no-store" });
       if (!response.ok) throw Error();
       setData(await response.json());
     } catch {

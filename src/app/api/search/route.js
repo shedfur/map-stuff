@@ -1,5 +1,5 @@
 import cities from "../../../../data/cities.json";
-import { readCatalog } from "../../lib/atlas";
+import { readPublicCatalog, snapshotLayers } from "../../lib/publicAtlas";
 import Layer from "../../../../models/project";
 const clean = (s) =>
   s
@@ -9,7 +9,7 @@ const clean = (s) =>
 export async function GET(req) {
   const q = clean(new URL(req.url).searchParams.get("q")?.trim() || "");
   if (!q || q.length > 100) return Response.json([]);
-  const { projects, components, layers } = await readCatalog();
+  const { projects, components, layers, snapshot } = await readPublicCatalog();
   const hits = [];
   function add(type, name, path, aliases = "", center, layer) {
     const label = clean(name);
@@ -42,10 +42,10 @@ export async function GET(req) {
   for (const l of layers)
     if (!components.some((c) => c._id === l.component && c.name === l.name))
       add("Layer", l.name, l.component || l.project, "", null, l._id);
-  for (const l of await Layer.find(
-    { removed: { $ne: true } },
-    "stations",
-  ).lean()) {
+  const stationLayers = snapshot
+    ? snapshotLayers
+    : await Layer.find({ removed: { $ne: true } }, "stations").lean();
+  for (const l of stationLayers) {
     const p = parents.get(String(l._id));
     if (p)
       for (const s of l.stations || [])

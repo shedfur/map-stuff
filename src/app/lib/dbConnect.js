@@ -40,6 +40,7 @@ async function dbConnect() {
             maxPoolSize: 10,
         }
         console.log('Connecting to db...')
+        console.log(MONGODB_URI)
         cached.promise = mongoose.connect(MONGODB_URI, opts).then(mongoose => {
             console.log('Db connected')
             return mongoose

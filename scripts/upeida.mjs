@@ -322,3 +322,4 @@ const entries = [
   ["layer", Layer, layers],
 ];
 await importLocal(entries, category, "UPEIDA research snapshot");
+export const snapshot = { projects: projectRows, components: parts, layers };

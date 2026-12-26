@@ -301,3 +301,4 @@ await importLocal(
   category,
   "DMRC research snapshot",
 );
+export const snapshot = { projects: [projectRow], components, layers };

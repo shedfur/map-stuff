@@ -243,7 +243,8 @@ if (
   layers.reduce((n, l) => n + l.geojson.features.length, 0)
 )
   throw Error("Round trip failed");
-fs.writeFileSync("public/delhi-mumbai.kmz", bytes);
+if (!process.argv.includes("--check"))
+  fs.writeFileSync("public/delhi-mumbai.kmz", bytes);
 console.log(
   layers.length,
   "routes,",
@@ -252,51 +253,52 @@ console.log(
   records.reduce((n, r) => n + r.events.length, 0),
   "events",
 );
+const entries = [
+  [
+    Category,
+    [
+      {
+        _id: "expressway",
+        name: "Expressways",
+        projectLabel: "Expressway",
+        componentLabel: "Package",
+      },
+    ],
+  ],
+  [
+    AtlasProject,
+    [
+      {
+        _id: project,
+        category: "expressway",
+        name: "Delhi–Mumbai Expressway",
+        shortName: "DME",
+        officialKm: 1445,
+        source: govt,
+        description:
+          "54 construction packages including connecting roads. One further proposed extension is listed separately. Mapped distances are approximate. Construction status and traffic access can differ. Open a package for its builder, progress and history.",
+        facts: [
+          { label: "Mapped packages", value: "54" },
+          {
+            label: "Completed stage",
+            value: String(
+              layers.filter((l) => l.status === "completed").length,
+            ),
+          },
+        ],
+      },
+    ],
+  ],
+  [Component, components],
+  [Layer, layers],
+];
+export const snapshot = { projects: entries[1][1], components, layers };
 if (process.argv.includes("--replace-local")) {
   const uri = "mongodb://127.0.0.1:27018/atlas_demo?directConnection=true";
   await mongoose.connect(uri, { autoCreate: false, autoIndex: false });
   try {
     const db = mongoose.connection.db;
     if (db.databaseName !== "atlas_demo") throw Error("Wrong database");
-    const entries = [
-      [
-        Category,
-        [
-          {
-            _id: "expressway",
-            name: "Expressways",
-            projectLabel: "Expressway",
-            componentLabel: "Package",
-          },
-        ],
-      ],
-      [
-        AtlasProject,
-        [
-          {
-            _id: project,
-            category: "expressway",
-            name: "Delhi–Mumbai Expressway",
-            shortName: "DME",
-            officialKm: 1445,
-            source: govt,
-            description:
-              "54 construction packages including connecting roads. One further proposed extension is listed separately. Mapped distances are approximate. Construction status and traffic access can differ. Open a package for its builder, progress and history.",
-            facts: [
-              { label: "Mapped packages", value: "54" },
-              {
-                label: "Completed stage",
-                value: String(
-                  layers.filter((l) => l.status === "completed").length,
-                ),
-              },
-            ],
-          },
-        ],
-      ],
-      [Component, components],
-      [Layer, layers],
-    ];
     for (const [model, rows] of entries)
       for (const row of rows) {
         row.revision = randomUUID();

@@ -1,6 +1,6 @@
 import inventory from "../../data/upeida.json";
 import { notFound, redirect } from "next/navigation";
-import { readCatalog } from "./lib/atlas";
+import { readPublicCatalog } from "./lib/publicAtlas";
 import { catalog, presets, scopeFor } from "./lib/catalog.mjs";
 import TopBar from "./components/TopBar";
 import MapContainer from "./mapcontainer";
@@ -10,7 +10,7 @@ export default async function Atlas({ path }) {
   let data;
   let offline = false;
   try {
-    data = await readCatalog();
+    data = await readPublicCatalog();
   } catch (error) {
     if (process.env.NODE_ENV !== "development" || error.code !== "ENOTFOUND")
       throw error;
@@ -85,7 +85,7 @@ export default async function Atlas({ path }) {
   );
   return (
     <>
-      <TopBar categories={data.categories} active={first} />
+      <TopBar categories={data.categories} active={first} snapshot={data.snapshot} />
       {offline && (
         <div
           role="alert"

@@ -1,8 +1,8 @@
-import { readCatalog } from "../../lib/atlas";
+import { readPublicCatalog } from "../../lib/publicAtlas";
 import { atYear, summarize } from "../../lib/insights.mjs";
 export async function GET(req) {
   const q = new URL(req.url).searchParams;
-  const { layers } = await readCatalog();
+  const { layers } = await readPublicCatalog();
   const state = q.get("state");
   const rows = atYear(layers, +q.get("year")).filter(
     (l) =>

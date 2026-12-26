@@ -6,9 +6,11 @@ import type { Category } from "../../types/atlas";
 export default function TopBar({
   categories,
   active,
+  snapshot,
 }: {
   categories: Category[];
   active?: string;
+  snapshot?: boolean;
 }) {
   return (
     <header className={styles.bar}>
@@ -33,11 +35,11 @@ export default function TopBar({
           </Link>
         ))}
       </nav>
-      {isLocalDemo && (
+      {(snapshot || isLocalDemo) && (
         <small
           style={{ marginLeft: "auto", color: "#945007", fontWeight: 700 }}
         >
-          Local demo
+          {snapshot ? "Read-only snapshot" : "Local demo"}
         </small>
       )}
     </header>
