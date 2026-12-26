@@ -1,9 +1,16 @@
 .shell {
   min-height: 100vh;
   padding: 32px;
-  background:
-    radial-gradient(circle at top left, rgba(160, 174, 192, 0.22), transparent 35%),
-    radial-gradient(circle at top right, rgba(215, 201, 168, 0.16), transparent 30%),
+  background: radial-gradient(
+      circle at top left,
+      rgba(160, 174, 192, 0.22),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at top right,
+      rgba(215, 201, 168, 0.16),
+      transparent 30%
+    ),
     linear-gradient(180deg, #f7f5f1 0%, #efebe4 100%);
   color: #1f2933;
 }
@@ -274,4 +281,55 @@
 .emptyText {
   color: #6b7280;
   font-size: 0.9rem;
+}
+.fields {
+  display: grid;
+  gap: 18px;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.tools,
+.layer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+}
+.layer {
+  padding: 14px 0;
+  border-top: 1px solid #dedede;
+}
+.layer div {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.fields input {
+  max-width: 100%;
+}
+.fields input[type="color"] {
+  padding: 3px;
+  height: 42px;
+}
+.fields button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.panel {
+  min-width: 0;
+}
+@media (max-width: 640px) {
+  .shell {
+    padding: 12px;
+  }
+  .headerCard {
+    padding: 18px;
+    flex-wrap: wrap;
+  }
+  .panel {
+    padding: 16px;
+  }
 }

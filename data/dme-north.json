@@ -1,0 +1,1626 @@
+[
+  {
+    "id": "DV-01",
+    "name": "Alipur to KMP approach",
+    "startKm": 0,
+    "endKm": 18.461,
+    "lengthKm": 18.5,
+    "costCr": 1217.22,
+    "contractor": "APCO Infratech Pvt. Ltd.",
+    "status": "completed",
+    "progress": "Package commissioned on 2023-02-10.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2019-03-08",
+        "title": "Civil works awarded to APCO Infratech Pvt. Ltd. for ₹1,217.22 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=48",
+        "planned": false
+      },
+      {
+        "date": "2019-09-13",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=48",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 84% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-02-10",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2023-02-12",
+        "title": "The Delhi–Dausa–Lalsot corridor was formally dedicated to the public.",
+        "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=48",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "Package 2 starts at km 18.500 in the register, leaving a 39 m chainage discrepancy.",
+    "cost": "₹1,217.22 crore (civil works award)"
+  },
+  {
+    "id": "DV-02",
+    "name": "KMP approach to Khanpur Ghati",
+    "startKm": 18.5,
+    "endKm": 47,
+    "lengthKm": 28.5,
+    "costCr": 1094.0,
+    "contractor": "APCO Infratech Pvt. Ltd.",
+    "status": "completed",
+    "progress": "Package commissioned on 2023-02-10.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2019-03-05",
+        "title": "Civil works awarded to APCO Infratech Pvt. Ltd. for ₹1,094.00 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=49",
+        "planned": false
+      },
+      {
+        "date": "2019-09-13",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=49",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 75% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-02-10",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2023-02-12",
+        "title": "The Delhi–Dausa–Lalsot corridor was formally dedicated to the public.",
+        "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=49",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹1,094.00 crore (civil works award)"
+  },
+  {
+    "id": "DV-03",
+    "name": "Khanpur Ghati to Haryana–Rajasthan border",
+    "startKm": 47,
+    "endKm": 78.8,
+    "lengthKm": 31.88,
+    "costCr": 780.88,
+    "contractor": "Centrodorstroy India Pvt. Ltd.",
+    "status": "completed",
+    "progress": "Package commissioned on 2023-02-10.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2019-05-28",
+        "title": "Civil works awarded to Centrodorstroy India Pvt. Ltd. for ₹780.88 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=49",
+        "planned": false
+      },
+      {
+        "date": "2019-09-05",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=49",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 87% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-02-10",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2023-02-12",
+        "title": "The Delhi–Dausa–Lalsot corridor was formally dedicated to the public.",
+        "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=49",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "NHAI lists 31.88 km. The chainage difference is 31.80 km.",
+    "cost": "₹780.88 crore (civil works award)"
+  },
+  {
+    "id": "DV-04",
+    "name": "Haryana–Rajasthan border to SH-44",
+    "startKm": 78.8,
+    "endKm": 115.7,
+    "lengthKm": 36.9,
+    "costCr": 997.11,
+    "contractor": "H.G. Infra Engineering Ltd.",
+    "status": "completed",
+    "progress": "Package commissioned on 2022-06-26.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2019-03-09",
+        "title": "Civil works awarded to H.G. Infra Engineering Ltd. for ₹997.11 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=135",
+        "planned": false
+      },
+      {
+        "date": "2019-12-10",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=135",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 98% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-06-26",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2023-02-12",
+        "title": "The Delhi–Dausa–Lalsot corridor was formally dedicated to the public.",
+        "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=135",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹997.11 crore (civil works award)"
+  },
+  {
+    "id": "DV-05",
+    "name": "SH-44 to Keshopura Road",
+    "startKm": 115.7,
+    "endKm": 151.84,
+    "lengthKm": 36.14,
+    "costCr": 947.0,
+    "contractor": "KCC Buildcon Pvt. Ltd.",
+    "status": "completed",
+    "progress": "Package commissioned on 2022-06-28.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2019-03-09",
+        "title": "Civil works awarded to KCC Buildcon Pvt. Ltd. for ₹947.00 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=135",
+        "planned": false
+      },
+      {
+        "date": "2019-12-10",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=135",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 95% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-06-28",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2023-02-12",
+        "title": "The Delhi–Dausa–Lalsot corridor was formally dedicated to the public.",
+        "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=135",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹947.00 crore (civil works award)"
+  },
+  {
+    "id": "DV-06",
+    "name": "Keshopura Road to NH-11",
+    "startKm": 151.84,
+    "endKm": 183,
+    "lengthKm": 31.16,
+    "costCr": 931.0,
+    "contractor": "KCC Buildcon Pvt. Ltd.",
+    "status": "completed",
+    "progress": "Package commissioned on 2022-03-10.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2019-03-09",
+        "title": "Civil works awarded to KCC Buildcon Pvt. Ltd. for ₹931.00 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+        "planned": false
+      },
+      {
+        "date": "2019-11-20",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-10",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 100% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-02-12",
+        "title": "The Delhi–Dausa–Lalsot corridor was formally dedicated to the public.",
+        "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹931.00 crore (civil works award)"
+  },
+  {
+    "id": "DV-07",
+    "name": "NH-11 to NH-11A rail overbridge",
+    "startKm": 183,
+    "endKm": 214.26,
+    "lengthKm": 31.26,
+    "costCr": 987.89,
+    "contractor": "Gawar Construction Ltd.",
+    "status": "completed",
+    "progress": "Package commissioned on 2022-06-30.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2019-05-28",
+        "title": "Civil works awarded to Gawar Construction Ltd. for ₹987.89 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+        "planned": false
+      },
+      {
+        "date": "2020-02-07",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 99% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-06-30",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2023-02-12",
+        "title": "The Delhi–Dausa–Lalsot corridor was formally dedicated to the public.",
+        "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹987.89 crore (civil works award)"
+  },
+  {
+    "id": "DV-08",
+    "name": "NH-11A rail overbridge to Baonli–Jhalai Road",
+    "startKm": 214.26,
+    "endKm": 247.31,
+    "lengthKm": 33.05,
+    "costCr": 880.11,
+    "contractor": "H.G. Infra Engineering Ltd.",
+    "status": "completed",
+    "progress": "Package commissioned on 2023-02-06.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2020-02-11",
+        "title": "Civil works awarded to H.G. Infra Engineering Ltd. for ₹880.11 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+        "planned": false
+      },
+      {
+        "date": "2020-11-07",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 72% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-02-06",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2023-02-12",
+        "title": "The Delhi–Dausa–Lalsot corridor was formally dedicated to the public.",
+        "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898510&lang=2&reg=48",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹880.11 crore (civil works award)"
+  },
+  {
+    "id": "DV-09",
+    "name": "Baonli–Jhalai Road to Mui",
+    "startKm": 247.31,
+    "endKm": 292.95,
+    "lengthKm": 45.64,
+    "costCr": 1258.11,
+    "contractor": "H.G. Infra Engineering Ltd.",
+    "status": "completed",
+    "progress": "Package commissioned on 2023-12-31.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2020-02-26",
+        "title": "Civil works awarded to H.G. Infra Engineering Ltd. for ₹1,258.11 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+        "planned": false
+      },
+      {
+        "date": "2020-12-18",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 50% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-12-31",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹1,258.11 crore (civil works award)"
+  },
+  {
+    "id": "DV-10",
+    "name": "Mui to Hardeoganj",
+    "startKm": 292.95,
+    "endKm": 319.4,
+    "lengthKm": 26.45,
+    "costCr": 905.32,
+    "contractor": "Dhaya Maju Infrastructure (Asia) Sdn. Berhad – Crescent EPC Projects & Technical Services Ltd. JV (original contractor)",
+    "status": "uc",
+    "progress": "94.62% reported 11 Feb 2026. Repairs and reassignment reported in July.",
+    "verified": "2026-11-01",
+    "events": [
+      {
+        "date": "2020-06-30",
+        "title": "Civil works awarded to Dhaya Maju Infrastructure (Asia) Sdn. Berhad – Crescent EPC Projects & Technical Services Ltd. JV for ₹905.32 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/UNDER_CONSTRUCTION_MIS-OCT2026.pdf#page=77",
+        "planned": false
+      },
+      {
+        "date": "2021-05-22",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/UNDER_CONSTRUCTION_MIS-OCT2026.pdf#page=77",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 17% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Physical progress reported to Parliament at 94.62%.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-02-23",
+        "title": "Reports indicated traffic had started on the Kota link. Repairs followed.",
+        "source": "https://www.timesnowhindi.com/cities/delhi-mumbai-expressway-latest-update-kota-to-delhi-route-open-for-traffic-article-153675990/amp",
+        "planned": false
+      },
+      {
+        "date": "2026-04-21",
+        "title": "NHAI suspended remaining works by the original contractor.",
+        "source": "https://timesofindia.indiatimes.com/india/delhi-mumbai-e-way-contractor-sacked-for-poor-quality-work-nhai-on-viral-video-of-damaged-sections/articleshow/132146635.cms",
+        "planned": false
+      },
+      {
+        "date": "2026-07-03",
+        "title": "NHAI officials reported that another builder had taken over repairs and unfinished work.",
+        "source": "https://timesofindia.indiatimes.com/india/delhi-mumbai-e-way-contractor-sacked-for-poor-quality-work-nhai-on-viral-video-of-damaged-sections/articleshow/132146635.cms",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/UNDER_CONSTRUCTION_MIS-OCT2026.pdf#page=77",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://timesofindia.indiatimes.com/india/delhi-mumbai-e-way-contractor-sacked-for-poor-quality-work-nhai-on-viral-video-of-damaged-sections/articleshow/132146635.cms",
+      "https://tehelka.com/highways-of-hype/",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+      "https://www.timesnowhindi.com/cities/delhi-mumbai-expressway-latest-update-kota-to-delhi-route-open-for-traffic-article-153675990/amp"
+    ],
+    "notes": "The original joint venture is listed in the November register. Officials separately reported termination and reassignment. Replacement builder and final completion unverified.",
+    "cost": "₹905.32 crore (civil works award)"
+  },
+  {
+    "id": "DV-11",
+    "name": "Hardeoganj to Mej River bridge",
+    "startKm": 319.4,
+    "endKm": 331.03,
+    "lengthKm": 11.63,
+    "costCr": 887.55,
+    "contractor": "Larsen & Toubro Ltd.",
+    "status": "completed",
+    "progress": "Package commissioned on 2023-11-30.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2020-06-19",
+        "title": "Civil works awarded to Larsen & Toubro Ltd. for ₹887.55 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+        "planned": false
+      },
+      {
+        "date": "2021-05-22",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 28% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-11-30",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹887.55 crore (civil works award)"
+  },
+  {
+    "id": "DV-12",
+    "name": "Mej River bridge to SH-37A",
+    "startKm": 331.03,
+    "endKm": 359.17,
+    "lengthKm": 28.14,
+    "costCr": 1071.27,
+    "contractor": "G R Infraprojects Ltd.",
+    "status": "completed",
+    "progress": "Package commissioned on 2024-05-21.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2020-06-18",
+        "title": "Civil works awarded to G R Infraprojects Ltd. for ₹1,071.27 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+        "planned": false
+      },
+      {
+        "date": "2021-04-01",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 31% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2024-05-21",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹1,071.27 crore (civil works award)"
+  },
+  {
+    "id": "DV-13",
+    "name": "SH-37A to NH-76",
+    "startKm": 359.17,
+    "endKm": 388.42,
+    "lengthKm": 29.25,
+    "costCr": 939.88,
+    "contractor": "CDS Infra Projects Ltd.",
+    "status": "completed",
+    "progress": "Package commissioned on 2024-07-28.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2020-06-18",
+        "title": "Civil works awarded to CDS Infra Projects Ltd. for ₹939.88 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+        "planned": false
+      },
+      {
+        "date": "2021-03-25",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 38% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2024-07-28",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=136",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹939.88 crore (civil works award)"
+  },
+  {
+    "id": "DV-14",
+    "name": "NH-76 to Ummedpura",
+    "startKm": 388.42,
+    "endKm": 419,
+    "lengthKm": 30.58,
+    "costCr": 786.0,
+    "contractor": "Dhaya Maju Infrastructure (Asia) Sdn. Berhad – Crescent EPC Projects & Technical Services Ltd. JV",
+    "status": "completed",
+    "progress": "Package commissioned on 2024-12-31.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2020-06-30",
+        "title": "Civil works awarded to Dhaya Maju Infrastructure (Asia) Sdn. Berhad – Crescent EPC Projects & Technical Services Ltd. JV for ₹786.00 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=137",
+        "planned": false
+      },
+      {
+        "date": "2021-05-24",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=137",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 12% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2024-12-31",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=137",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹786.00 crore (civil works award)"
+  },
+  {
+    "id": "DV-15",
+    "name": "Ummedpura to Takli River bridge",
+    "startKm": 419,
+    "endKm": 427.3,
+    "lengthKm": 8.3,
+    "costCr": 1000.08,
+    "contractor": "Dilip Buildcon Ltd. – Altis-Holding Corporation JV",
+    "status": "uc",
+    "progress": "90.03% reported 11 Feb 2026. One tunnel tube opened in July.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2020-12-22",
+        "title": "Civil works awarded to Dilip Buildcon Ltd. – Altis-Holding Corporation JV for ₹1,000.08 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf#page=62",
+        "planned": false
+      },
+      {
+        "date": "2021-07-05",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf#page=62",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 4% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Physical progress reported to Parliament at 90.03%.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-07-27",
+        "title": "One tube of the Mukundra Hills tunnel opened to traffic.",
+        "source": "https://www.gktoday.in/one-mukundra-hills-tunnel-tube-opens-to-traffic/",
+        "planned": false
+      },
+      {
+        "date": "2026-12-01",
+        "title": "NHAI still listed the contract under implementation.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf#page=62",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf#page=62",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://www.gktoday.in/one-mukundra-hills-tunnel-tube-opens-to-traffic/",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "A partial opening does not confirm full tunnel completion.",
+    "cost": "₹1,000.08 crore (civil works award)"
+  },
+  {
+    "id": "DV-16",
+    "name": "Takli River bridge to Rajasthan–MP border",
+    "startKm": 427.3,
+    "endKm": 452.42,
+    "lengthKm": 25.13,
+    "costCr": 613.79,
+    "contractor": "Dineshchandra R. Agrawal Infracon Pvt. Ltd.",
+    "status": "completed",
+    "progress": "Package commissioned on 2023-12-30.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2020-07-08",
+        "title": "Civil works awarded to Dineshchandra R. Agrawal Infracon Pvt. Ltd. for ₹613.79 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=137",
+        "planned": false
+      },
+      {
+        "date": "2021-01-05",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=137",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 42% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-12-30",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=137",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "The parliamentary commissioning table uses km 452.425 for the border. The NHAI register uses 452.420.",
+    "cost": "₹613.79 crore (civil works award)"
+  },
+  {
+    "id": "DV-17",
+    "name": "Rajasthan–MP border to Jodmi",
+    "startKm": 452.42,
+    "endKm": 484.42,
+    "lengthKm": 32.0,
+    "costCr": 884.0,
+    "contractor": "Jiangxi Construction Engineering (Group) Corporation Ltd. – MKC Infrastructure Ltd. JV",
+    "status": "completed",
+    "progress": "Madhya Pradesh section commissioned on 2023-09-20.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2020-02-11",
+        "title": "Civil works awarded to Jiangxi Construction Engineering (Group) Corporation Ltd. – MKC Infrastructure Ltd. JV for ₹884.00 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=85",
+        "planned": false
+      },
+      {
+        "date": "2020-10-08",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=85",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 74% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-09-20",
+        "title": "Madhya Pradesh section commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=85",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹884.00 crore (civil works award)"
+  },
+  {
+    "id": "DV-18",
+    "name": "Jodmi to Bani",
+    "startKm": 484.42,
+    "endKm": 517.42,
+    "lengthKm": 33.0,
+    "costCr": 1094.97,
+    "contractor": "G R Infraprojects Ltd.",
+    "status": "completed",
+    "progress": "Madhya Pradesh section commissioned on 2023-09-20.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2019-10-01",
+        "title": "Civil works awarded to G R Infraprojects Ltd. for ₹1,094.97 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=85",
+        "planned": false
+      },
+      {
+        "date": "2020-02-07",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=85",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 80% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-09-20",
+        "title": "Madhya Pradesh section commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=85",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹1,094.97 crore (civil works award)"
+  },
+  {
+    "id": "DV-19",
+    "name": "Bani to Bardawadi",
+    "startKm": 517.42,
+    "endKm": 546.92,
+    "lengthKm": 29.5,
+    "costCr": 840.0,
+    "contractor": "Jiangxi Construction Engineering (Group) Corporation Ltd. – MKC Infrastructure Ltd. JV",
+    "status": "completed",
+    "progress": "Madhya Pradesh section commissioned on 2023-09-20.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2020-02-11",
+        "title": "Civil works awarded to Jiangxi Construction Engineering (Group) Corporation Ltd. – MKC Infrastructure Ltd. JV for ₹840.00 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=85",
+        "planned": false
+      },
+      {
+        "date": "2020-11-05",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=85",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 59% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-09-20",
+        "title": "Madhya Pradesh section commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=85",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹840.00 crore (civil works award)"
+  },
+  {
+    "id": "DV-20",
+    "name": "Bardawadi to Kamliya",
+    "startKm": 546.92,
+    "endKm": 572.22,
+    "lengthKm": 25.3,
+    "costCr": 743.89,
+    "contractor": "GHV (India) Pvt. Ltd.",
+    "status": "completed",
+    "progress": "Madhya Pradesh section commissioned on 2023-09-20.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2019-03-08",
+        "title": "Civil works awarded to GHV (India) Pvt. Ltd. for ₹743.89 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+        "planned": false
+      },
+      {
+        "date": "2019-12-06",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 74% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-09-20",
+        "title": "Madhya Pradesh section commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹743.89 crore (civil works award)"
+  },
+  {
+    "id": "DV-21",
+    "name": "Kamliya to Kandarwasa",
+    "startKm": 572.22,
+    "endKm": 602.42,
+    "lengthKm": 30.2,
+    "costCr": 990.97,
+    "contractor": "G R Infraprojects Ltd.",
+    "status": "completed",
+    "progress": "Madhya Pradesh section commissioned on 2023-09-20.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2019-05-28",
+        "title": "Civil works awarded to G R Infraprojects Ltd. for ₹990.97 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+        "planned": false
+      },
+      {
+        "date": "2019-12-10",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 81% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-09-20",
+        "title": "Madhya Pradesh section commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹990.97 crore (civil works award)"
+  },
+  {
+    "id": "DV-22",
+    "name": "Kandarwasa to Bawadi",
+    "startKm": 602.42,
+    "endKm": 627.42,
+    "lengthKm": 25.0,
+    "costCr": 993.0,
+    "contractor": "Larsen & Toubro Ltd.",
+    "status": "completed",
+    "progress": "Madhya Pradesh section commissioned on 2023-09-20.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2020-06-19",
+        "title": "Civil works awarded to Larsen & Toubro Ltd. for ₹993.00 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+        "planned": false
+      },
+      {
+        "date": "2020-11-20",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 73% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-09-20",
+        "title": "Madhya Pradesh section commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹993.00 crore (civil works award)"
+  },
+  {
+    "id": "DV-23",
+    "name": "Bawadi to Ranni",
+    "startKm": 627.42,
+    "endKm": 652.72,
+    "lengthKm": 25.3,
+    "costCr": 1047.0,
+    "contractor": "G R Infraprojects Ltd.",
+    "status": "completed",
+    "progress": "Madhya Pradesh section commissioned on 2023-09-20.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2019-08-07",
+        "title": "Civil works awarded to G R Infraprojects Ltd. for ₹1,047.00 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+        "planned": false
+      },
+      {
+        "date": "2020-05-29",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 60% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-09-20",
+        "title": "Madhya Pradesh section commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹1,047.00 crore (civil works award)"
+  },
+  {
+    "id": "DV-24",
+    "name": "Ranni to Miyati",
+    "startKm": 652.72,
+    "endKm": 674.42,
+    "lengthKm": 21.05,
+    "costCr": 922.06,
+    "contractor": "G R Infraprojects Ltd.",
+    "status": "completed",
+    "progress": "Madhya Pradesh section commissioned on 2023-09-20.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2019-08-07",
+        "title": "Civil works awarded to G R Infraprojects Ltd. for ₹922.06 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+        "planned": false
+      },
+      {
+        "date": "2020-03-05",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 73% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-09-20",
+        "title": "Madhya Pradesh section commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "NHAI lists 21.05 km, consistent with the next start at km 673.770, but prints an end at km 674.420.",
+    "cost": "₹922.06 crore (civil works award)"
+  },
+  {
+    "id": "DV-25",
+    "name": "Miyati to MP–Gujarat border",
+    "startKm": 673.77,
+    "endKm": 696.92,
+    "lengthKm": 23.15,
+    "costCr": 996.27,
+    "contractor": "G R Infraprojects Ltd.",
+    "status": "completed",
+    "progress": "Madhya Pradesh section commissioned on 2023-09-20.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2019-08-07",
+        "title": "Civil works awarded to G R Infraprojects Ltd. for ₹996.27 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+        "planned": false
+      },
+      {
+        "date": "2020-03-05",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 70% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-09-20",
+        "title": "Madhya Pradesh section commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=86",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "The published end overlaps the next start by 30 m.",
+    "cost": "₹996.27 crore (civil works award)"
+  },
+  {
+    "id": "DV-26",
+    "name": "MP–Gujarat border to Hathiyavan",
+    "startKm": 696.89,
+    "endKm": 726.39,
+    "lengthKm": 32.835,
+    "costCr": 1038.99,
+    "contractor": "Atlas Construction Pvt. Ltd. – NKC JV",
+    "status": "uc",
+    "progress": "72% reported 11 Feb 2026. Dahod works nearing completion in December.",
+    "verified": "2026-12-16",
+    "events": [
+      {
+        "date": "2021-11-11",
+        "title": "Civil works awarded to Atlas Construction Pvt. Ltd. – NKC JV for ₹1,038.99 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf#page=13",
+        "planned": false
+      },
+      {
+        "date": "2022-12-01",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf#page=13",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-12-07",
+        "title": "Physical progress reported to Parliament at 5%.",
+        "source": "https://sansad.in/getFile/annex/258/AU92.pdf?source=pqars#page=2",
+        "planned": false
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Physical progress reported to Parliament at 72%.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-12-01",
+        "title": "NHAI still listed the contract under implementation.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf#page=13",
+        "planned": false
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Local reporting indicated a possible trial opening in January 2027. No opening confirmed.",
+        "source": "https://deshgujarat.com/2026/12/16/delhi-mumbai-expressways-pending-gujarat-stretch-may-open-for-trial-run-on-january-1/",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf#page=13",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://sansad.in/getFile/annex/258/AU92.pdf?source=pqars#page=2",
+      "https://deshgujarat.com/2026/12/16/delhi-mumbai-expressways-pending-gujarat-stretch-may-open-for-trial-run-on-january-1/"
+    ],
+    "notes": "NHAI prints km 696.890–726.390 but lists 32.835 km. Package 27 starts at 729.700. The 2022 parliamentary reply lists a 2 May 2022 start, unlike the December 2026 register.",
+    "cost": "₹1,038.99 crore (civil works award)"
+  },
+  {
+    "id": "DV-27",
+    "name": "Hathiyavan to Matariya Vadi",
+    "startKm": 729.7,
+    "endKm": 756.052,
+    "lengthKm": 26.35,
+    "costCr": 719.35,
+    "contractor": "GHV (India) Pvt. Ltd.",
+    "status": "completed",
+    "progress": "Listed as completed or provisionally certified by 1 Dec 2026.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2021-07-30",
+        "title": "Civil works awarded to GHV (India) Pvt. Ltd. for ₹719.35 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=35",
+        "planned": false
+      },
+      {
+        "date": "2022-02-14",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=35",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-12-07",
+        "title": "Physical progress reported to Parliament at 14.92%.",
+        "source": "https://sansad.in/getFile/annex/258/AU92.pdf?source=pqars#page=2",
+        "planned": false
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Physical progress reported to Parliament at 94%.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-12-01",
+        "title": "NHAI listed the package in its completed or provisional certification register.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=35",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=35",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://sansad.in/getFile/annex/258/AU92.pdf?source=pqars#page=2"
+    ],
+    "notes": "",
+    "cost": "₹719.35 crore (civil works award)"
+  },
+  {
+    "id": "DV-28",
+    "name": "Matariya Vadi to Bhamaiya",
+    "startKm": 756.052,
+    "endKm": 781.282,
+    "lengthKm": 25.23,
+    "costCr": 681.21,
+    "contractor": "GHV (India) Pvt. Ltd.",
+    "status": "completed",
+    "progress": "Listed as completed or provisionally certified by 1 Aug 2026.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2021-05-27",
+        "title": "Civil works awarded to GHV (India) Pvt. Ltd. for ₹681.21 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=35",
+        "planned": false
+      },
+      {
+        "date": "2021-11-16",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=35",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 7% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-12-07",
+        "title": "Physical progress reported to Parliament at 19.50%.",
+        "source": "https://sansad.in/getFile/annex/258/AU92.pdf?source=pqars#page=2",
+        "planned": false
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Physical progress reported to Parliament at 96%.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-08-01",
+        "title": "NHAI listed the package in its completed or provisional certification register.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=35",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://sansad.in/getFile/annex/258/AU92.pdf?source=pqars#page=2",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf"
+    ],
+    "notes": "The reported end overlaps the next start by 362 m.",
+    "cost": "₹681.21 crore (civil works award)"
+  },
+  {
+    "id": "DV-29",
+    "name": "Bhamaiya to Baletiya",
+    "startKm": 780.92,
+    "endKm": 803.42,
+    "lengthKm": 22.5,
+    "costCr": 758.4,
+    "contractor": "PNC Infratech Ltd.",
+    "status": "completed",
+    "progress": "Package commissioned on 2023-05-16.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2020-07-23",
+        "title": "Civil works awarded to PNC Infratech Ltd. for ₹758.40 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=35",
+        "planned": false
+      },
+      {
+        "date": "2021-04-16",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=35",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 39% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-12-07",
+        "title": "Physical progress reported to Parliament at 66.40%.",
+        "source": "https://sansad.in/getFile/annex/258/AU92.pdf?source=pqars#page=2",
+        "planned": false
+      },
+      {
+        "date": "2023-05-16",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2026-04-13",
+        "title": "Traffic trials began between Bhamaiya and Dodka.",
+        "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2251930&lang=2&reg=3",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=35",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://sansad.in/getFile/annex/258/AU92.pdf?source=pqars#page=2",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2251930&lang=2&reg=3",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹758.40 crore (civil works award)"
+  },
+  {
+    "id": "DV-30",
+    "name": "Baletiya to Pratap Nagar",
+    "startKm": 803.42,
+    "endKm": 824.92,
+    "lengthKm": 21.5,
+    "costCr": 850.79,
+    "contractor": "Patel Infrastructure Ltd.",
+    "status": "completed",
+    "progress": "Package commissioned on 2026-01-09.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2020-10-05",
+        "title": "Civil works awarded to Patel Infrastructure Ltd. for ₹850.79 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=35",
+        "planned": false
+      },
+      {
+        "date": "2021-09-08",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=35",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 7% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-12-07",
+        "title": "Physical progress reported to Parliament at 30.95%.",
+        "source": "https://sansad.in/getFile/annex/258/AU92.pdf?source=pqars#page=2",
+        "planned": false
+      },
+      {
+        "date": "2026-01-09",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2026-04-13",
+        "title": "Traffic trials began between Bhamaiya and Dodka.",
+        "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2251930&lang=2&reg=3",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=35",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://sansad.in/getFile/annex/258/AU92.pdf?source=pqars#page=2",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2251930&lang=2&reg=3",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "",
+    "cost": "₹850.79 crore (civil works award)"
+  },
+  {
+    "id": "DV-31",
+    "name": "Pratap Nagar to Dodka",
+    "startKm": 824.92,
+    "endKm": 844.382,
+    "lengthKm": 19.462,
+    "costCr": 789.4,
+    "contractor": "PNC Infratech Pvt. Ltd.",
+    "status": "uc",
+    "progress": "95% reported 11 Feb 2026. Trial traffic from 13 Apr 2026. Contract still active in December.",
+    "verified": "2026-12-01",
+    "events": [
+      {
+        "date": "2020-07-23",
+        "title": "Civil works awarded to PNC Infratech Pvt. Ltd. for ₹789.40 crore.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf#page=12",
+        "planned": false
+      },
+      {
+        "date": "2021-05-18",
+        "title": "Contract start recorded by NHAI.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf#page=12",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI recorded 32% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-12-07",
+        "title": "Physical progress reported to Parliament at 64.33%.",
+        "source": "https://sansad.in/getFile/annex/258/AU92.pdf?source=pqars#page=2",
+        "planned": false
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Physical progress reported to Parliament at 95%.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-04-13",
+        "title": "Traffic trials began between Bhamaiya and Dodka.",
+        "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2251930&lang=2&reg=3",
+        "planned": false
+      },
+      {
+        "date": "2026-12-01",
+        "title": "NHAI still listed the contract under implementation.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf#page=12",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf#page=12",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+      "https://sansad.in/getFile/annex/258/AU92.pdf?source=pqars#page=2",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2251930&lang=2&reg=3",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf"
+    ],
+    "notes": "The ministry reported the Godhra–Vadodara stretch completed for trial traffic. The NHAI contract remained under implementation on 1 December 2026. Final certification unverified.",
+    "cost": "₹789.40 crore (civil works award)"
+  }
+]

@@ -1,190 +1,225 @@
+import Milestones from "../../admin/Milestones";
+import { useEffect, useRef, useState } from "react";
+import dynamic from "next/dynamic";
+import { stages } from "../../lib/catalog.mjs";
+import s from "../../admin/admin.module.css";
+const Preview = dynamic(() => import("./map"), { ssr: false });
 
-import { useState } from "react";
-import { DOMParser } from "xmldom";
-import { kml } from "@tmcw/togeojson";
-import JSZip from "jszip";
-
-export default function KMLUploader({ onUploadSuccess } = {}) {
-    const [category, setCategory] = useState("high speed rail");
-    const [status, setStatus] = useState("proposed");
-    const [uploads, setUploads] = useState([]);
-
-    const findKmlInKmz = async (arrayBuffer) => {
-        const zip = await JSZip.loadAsync(arrayBuffer);
-        const files = Object.keys(zip.files);
-        for (const name of files) {
-            if (name.toLowerCase().endsWith(".kml")) {
-                return await zip.files[name].async("text");
-            }
-        }
-        return null;
-    };
-
-    const uploadJsonWithProgress = (fileName, routeGeojson, stationsGeojson, category, status, onProgress) => {
-        return new Promise((resolve, reject) => {
-            const xhr = new XMLHttpRequest();
-            xhr.open("POST", "/api/upload-geojson");
-            xhr.setRequestHeader("Content-Type", "application/json");
-            xhr.upload.onprogress = (e) => {
-                if (e.lengthComputable) {
-                    onProgress(Math.round((e.loaded / e.total) * 100));
-                } else {
-                    onProgress(null);
-                }
-            };
-            xhr.onload = () => {
-                if (xhr.status >= 200 && xhr.status < 300) {
-                    try {
-                        resolve(JSON.parse(xhr.responseText));
-                    } catch (err) {
-                        resolve({ success: true });
-                    }
-                } else {
-                    reject(xhr.responseText || `Status ${xhr.status}`);
-                }
-            };
-            xhr.onerror = () => reject("Network error");
-            xhr.send(JSON.stringify({ name: fileName, geojson: routeGeojson, stationsGeojson, category, status }));
-        });
-    };
-
-    const emptyFeatureCollection = () => ({ type: "FeatureCollection", features: [] });
-
-    const splitGeometry = (geometry, properties, target) => {
-        if (!geometry) return 0;
-        if (geometry.type === "LineString" || geometry.type === "MultiLineString") {
-            target.routes.push({ type: "Feature", geometry, properties });
-            return 0;
-        }
-        if (geometry.type === "Point" || geometry.type === "MultiPoint") {
-            target.stations.push({ type: "Feature", geometry, properties });
-            return 0;
-        }
-        if (geometry.type === "GeometryCollection") {
-            return (geometry.geometries || []).reduce(
-                (count, child) => count + splitGeometry(child, properties, target),
-                0
-            );
-        }
-        return 1;
-    };
-
-    const handleFileUpload = async (e) => {
-        const files = Array.from(e.target.files || []);
-        if (!files.length) return;
-
-        for (const file of files) {
-            const uploadId = `${file.name}-${Date.now()}`;
-            setUploads((s) => [...s, { id: uploadId, name: file.name, progress: 0, status: "pending", error: null, warning: null }]);
-
-            try {
-                // get KML text (convert KMZ if needed)
-                let kmlText;
-                if (file.name.toLowerCase().endsWith(".kmz")) {
-                    const ab = await file.arrayBuffer();
-                    kmlText = await findKmlInKmz(ab);
-                    if (!kmlText) throw new Error("No KML found inside KMZ");
-                } else {
-                    kmlText = await file.text();
-                }
-
-                const parser = new DOMParser();
-                const xml = parser.parseFromString(kmlText, "text/xml");
-
-                const converted = kml(xml);
-                const collected = { routes: [], stations: [] };
-                const unsupportedCount = (converted.features || []).reduce((count, feature) => {
-                    const properties = { ...(feature.properties || {}) };
-                    return count + (feature.geometry
-                        ? splitGeometry(feature.geometry, properties, collected)
-                        : 1);
-                }, 0);
-
-                if (!collected.routes.length) {
-                    throw new Error("No route lines found. Add LineString or MultiLineString placemarks to this KML.");
-                }
-
-                const routeGeojson = { ...emptyFeatureCollection(), features: collected.routes };
-                const stationsGeojson = { ...emptyFeatureCollection(), features: collected.stations };
-                const warning = unsupportedCount
-                    ? `${unsupportedCount} unsupported ${unsupportedCount === 1 ? "geometry was" : "geometries were"} skipped.`
-                    : null;
-
-                // mark uploading
-                setUploads((s) => s.map(u => u.id === uploadId ? { ...u, status: "uploading" } : u));
-
-                // upload with progress
-                await uploadJsonWithProgress(file.name, routeGeojson, stationsGeojson, category, status, (p) => {
-                    setUploads((s) => s.map(u => u.id === uploadId ? { ...u, progress: p ?? u.progress } : u));
-                });
-
-                setUploads((s) => s.map(u => u.id === uploadId ? { ...u, progress: 100, status: "success", warning } : u));
-                onUploadSuccess?.();
-            } catch (err) {
-                setUploads((s) => s.map(u => u.id === uploadId ? { ...u, status: "error", error: err?.toString() } : u));
-            }
-        }
-    };
-
-    return (
-        <div className="p-4">
-            <div className="mb-2">
-                <label className="block mb-1">Project Type</label>
-                <select
-                    value={category}
-                    onChange={(e) => setCategory(e.target.value)}
-                    className="p-2 border rounded"
-                    required
-                >
-                    <option value="high speed rail">High Speed Rail</option>
-                    <option value="expressway">Expressway</option>
-                    <option value="metros">Metros</option>
-                </select>
-            </div>
-
-            <div className="mb-2">
-                <label className="block mb-1">Status</label>
-                <select
-                    value={status}
-                    onChange={(e) => setStatus(e.target.value)}
-                    className="p-2 border rounded"
-                    required
-                >
-                    <option value="u/c">U/C</option>
-                    <option value="proposed">Proposed</option>
-                    <option value="completed">Completed</option>
-                </select>
-            </div>
-
-            <label className="px-4 py-2 bg-blue-600 text-white rounded cursor-pointer inline-block mb-4">
-                Upload KML / KMZ
-                <input
-                    type="file"
-                    accept=".kml,.kmz"
-                    multiple
-                    onChange={handleFileUpload}
-                    className="hidden"
+export default function KMLUploader({
+  draft,
+  project,
+  component,
+  layers,
+  save,
+  busy,
+}) {
+  const [row, setRow] = useState(draft ? { ...draft, _id: draft.id } : null);
+  const [name, setName] = useState(draft?.name || "");
+  const [status, setStatus] = useState(draft?.status || "proposed");
+  const [geometry, setGeometry] = useState(draft?.geometry || null);
+  const [filename, setFilename] = useState("");
+  const [error, setError] = useState("");
+  const [parsing, setParsing] = useState(false);
+  const [queue, setQueue] = useState([]);
+  const input = useRef();
+  const worker = useRef();
+  useEffect(() => () => worker.current?.terminate(), []);
+  function edit(layer) {
+    worker.current?.terminate();
+    setQueue([]);
+    input.current.value = "";
+    setParsing(false);
+    setGeometry(null);
+    setFilename("");
+    setError("");
+    setRow(layer);
+    setName(layer?.name || "");
+    setStatus(layer?.status || "proposed");
+  }
+  function advance() {
+    if (!queue.length) return edit(null);
+    setQueue(queue.slice(1));
+    parse(queue[0]);
+  }
+  function parse(file) {
+    worker.current?.terminate();
+    setGeometry(null);
+    setError("");
+    if (!file) {
+      setParsing(false);
+      return;
+    }
+    setParsing(true);
+    if (!row) setName(file.name.replace(/\.km[lz]$/i, ""));
+    setFilename(file.name);
+    const parser = new Worker(new URL("./import.worker.js", import.meta.url));
+    worker.current = parser;
+    function finish(result) {
+      parser.terminate();
+      setParsing(false);
+      if (result.error) setError(result.error);
+      else setGeometry(result);
+    }
+    parser.onmessage = (e) => finish(e.data);
+    parser.onerror = () =>
+      finish({ error: "Cannot parse file. Select another KML or KMZ." });
+    parser.postMessage(file);
+  }
+  return (
+    <>
+      <h2>{row ? "Edit layer" : "Upload a map layer"}</h2>
+      <form
+        onSubmit={async (e) => {
+          e.preventDefault();
+          if (
+            await save({
+              ...Object.fromEntries(new FormData(e.currentTarget)),
+              kind: "layer",
+              project,
+              component: row?.component || component,
+              id: row?._id,
+              name,
+              status,
+              filename,
+              geometry,
+            })
+          )
+            advance();
+        }}
+      >
+        <fieldset className={s.fields} disabled={busy}>
+          <label className={s.label}>
+            {row ? "Replace KML / KMZ (optional)" : "KML / KMZ file"}
+            <input
+              ref={input}
+              type="file"
+              accept=".kml,.kmz"
+              multiple={!row}
+              required={!row}
+              onChange={(e) => {
+                const [first, ...rest] = Array.from(e.target.files);
+                setQueue(rest);
+                parse(first);
+              }}
+            />
+          </label>
+          <label className={s.label}>
+            Layer name
+            <input
+              className={s.input}
+              value={name}
+              required
+              onChange={(e) => setName(e.target.value)}
+            />
+          </label>
+          <label className={s.label}>
+            Construction status
+            <select
+              className={s.select}
+              value={status}
+              onChange={(e) => setStatus(e.target.value)}
+            >
+              {Object.entries(stages).map(([value, label]) => (
+                <option key={value} value={value}>
+                  {label}
+                </option>
+              ))}
+            </select>
+          </label>
+          <Milestones key={row?._id || filename} row={row} layer />
+          {filename && (
+            <small>
+              {filename} · {queue.length} more in queue
+            </small>
+          )}
+          {queue.length > 0 && (
+            <button type="button" className={s.smallButton} onClick={advance}>
+              Skip this file
+            </button>
+          )}
+          {parsing && <p>Reading map data…</p>}
+          {error && (
+            <p role="alert" className={s.error}>
+              {error}
+            </p>
+          )}
+          {geometry && (
+            <>
+              <small>
+                {geometry.geojson.features.length} routes ·{" "}
+                {geometry.stationsGeojson.features.length} stations ·{" "}
+                {geometry.skipped} skipped
+              </small>
+              <div style={{ height: 320 }}>
+                <Preview
+                  key={filename}
+                  mapdata={[{ ...geometry, _id: "preview", name, status }]}
                 />
-            </label>
-
-            <div>
-                {uploads.map((u) => (
-                    <div key={u.id} className="mb-2">
-                        <div className="flex justify-between text-sm">
-                            <div>{u.name}</div>
-                            <div>{u.status === "uploading" ? `${u.progress ?? 0}%` : u.status}</div>
-                        </div>
-                        <div className="w-full bg-gray-200 h-2 rounded mt-1">
-                            <div
-                                style={{ width: `${u.progress ?? 0}%` }}
-                                className={`h-2 bg-green-500 rounded ${u.status === "error" ? "bg-red-500" : ""}`}
-                            />
-                        </div>
-                        {u.error && <div className="text-red-600 text-sm">{u.error}</div>}
-                        {u.warning && <div className="text-amber-700 text-sm">{u.warning}</div>}
-                    </div>
-                ))}
+              </div>
+            </>
+          )}
+          <div className={s.tools}>
+            <button
+              className={s.primaryButton}
+              disabled={parsing || !!error || (!row && !geometry)}
+            >
+              {busy ? "Saving…" : "Save draft"}
+            </button>
+            {row && (
+              <button
+                type="button"
+                className={s.secondaryButton}
+                onClick={() => edit(null)}
+              >
+                Cancel
+              </button>
+            )}
+          </div>
+        </fieldset>
+      </form>
+      {draft ? null : (
+        <>
+          <h3>Layers · {layers.length}</h3>
+          {layers.map((l) => (
+            <div className={s.layer} key={l._id}>
+              <div>
+                <strong>{l.name}</strong>
+                <br />
+                <small>
+                  {stages[l.status]} ·{" "}
+                  {l.component?.split("/").pop() || "Project"}
+                </small>
+              </div>
+              <button
+                disabled={busy}
+                className={s.smallButton}
+                onClick={() => edit(l)}
+              >
+                Edit
+              </button>
+              <button
+                disabled={busy}
+                className={s.secondaryButton}
+                onClick={async () => {
+                  if (
+                    confirm("Draft removal of " + l.name + "?") &&
+                    (await save({
+                      kind: "layer",
+                      project,
+                      id: l._id,
+                      name: l.name,
+                      remove: true,
+                    }))
+                  )
+                    edit(null);
+                }}
+              >
+                Draft removal
+              </button>
             </div>
-        </div>
-    );
+          ))}
+        </>
+      )}
+    </>
+  );
 }

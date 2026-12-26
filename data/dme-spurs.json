@@ -1,0 +1,358 @@
+[
+  {
+    "id": "DND-01",
+    "name": "DND Maharani Bagh – Jaitpur Pushta Road",
+    "startKm": 0,
+    "endKm": 9,
+    "contractor": "Dineshchandra R. Agrawal Infracon Pvt. Ltd.",
+    "status": "completed",
+    "progress": "100% · completion certificate reported by 7 Dec 2026",
+    "events": [
+      {
+        "date": "2020-07-31",
+        "title": "Contract awarded",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Delhi-Mumbai-Award-Status-Mar-23_v1.pdf#page=3",
+        "planned": false,
+        "status": "proposed"
+      },
+      {
+        "date": "2022-01-11",
+        "title": "Construction commenced",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Delhi-Mumbai-Award-Status-Mar-23_v1.pdf#page=3",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2023-03-31",
+        "title": "48% physical progress reported by NHAI",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Delhi-Mumbai-Award-Status-Mar-23_v1.pdf#page=3",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2024-12-05",
+        "title": "Ministry reported approximately 81% physical progress",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS157_8aYEEY.pdf?source=lsapps#page=2",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2025-12-04",
+        "title": "Physical progress reached 94.23%. Approval of Agra Canal crossing drawings delayed work.",
+        "source": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU764_Hw8eD6.pdf?source=pqals#page=2",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2026-08-26",
+        "title": "Reports confirmed trial traffic on the Delhi link",
+        "source": "https://www.business-standard.com/india-news/9-km-dnd-flyway-jaitpur-stretch-opens-on-trial-all-you-need-to-know-126082600176_1.html",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "NHAI listed the package in its completed and provisionally certified register",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=33",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "NHAI Data Lake tracker showed 100% completion and final certification",
+        "source": "https://kaamchaluhai.in/p/nhai-n-03002-01002-dl/",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "notes": "NH-148NA · six-lane hybrid annuity contract. NHAI lists an awarded cost of ₹1,836 crore. December dates are reporting dates.",
+    "start": [
+      77.2726,
+      28.5755
+    ],
+    "end": [
+      77.3095,
+      28.5211
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Delhi-Mumbai-Award-Status-Mar-23_v1.pdf#page=3",
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS157_8aYEEY.pdf?source=lsapps#page=2",
+      "https://sansad.in/getFile/loksabhaquestions/annex/186/AU764_Hw8eD6.pdf?source=pqals#page=2",
+      "https://www.business-standard.com/india-news/9-km-dnd-flyway-jaitpur-stretch-opens-on-trial-all-you-need-to-know-126082600176_1.html",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=33",
+      "https://kaamchaluhai.in/p/nhai-n-03002-01002-dl/",
+      "https://kaamchaluhai.in/c/delhi-mumbai-expressway/"
+    ]
+  },
+  {
+    "id": "DND-02",
+    "name": "Jaitpur Pushta Road – Faridabad sectors 62/65",
+    "startKm": 9,
+    "endKm": 33,
+    "contractor": "Dineshchandra R. Agrawal Infracon Pvt. Ltd.",
+    "status": "completed",
+    "progress": "Completed September 2024 · open to traffic",
+    "events": [
+      {
+        "date": "2020-07-30",
+        "title": "Contract awarded",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Delhi-Mumbai-Award-Status-Mar-23_v1.pdf#page=3",
+        "planned": false,
+        "status": "proposed"
+      },
+      {
+        "date": "2021-08-10",
+        "title": "Construction commenced",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Delhi-Mumbai-Award-Status-Mar-23_v1.pdf#page=3",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2023-03-31",
+        "title": "59% physical progress reported by NHAI",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Delhi-Mumbai-Award-Status-Mar-23_v1.pdf#page=3",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2024-09-16",
+        "title": "Work completed according to the NHAI Data Lake tracker",
+        "source": "https://kaamchaluhai.in/p/nhai-n-03002-01003-hr/",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2024-12-05",
+        "title": "Ministry confirmed completion in September and public opening",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS157_8aYEEY.pdf?source=lsapps#page=2",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "NHAI listed Jaitpur Ballabhgarh Highways Pvt. Ltd. (Cube Highways) as concessionaire",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "notes": "NH-148NA · 24 km main alignment plus Badarpur border link, 25.38 km total. DRA built the road. Cube Highways subsequently took over the concession.",
+    "start": [
+      77.3095,
+      28.5211
+    ],
+    "end": [
+      77.3379,
+      28.3048
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Delhi-Mumbai-Award-Status-Mar-23_v1.pdf#page=3",
+      "https://kaamchaluhai.in/p/nhai-n-03002-01003-hr/",
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS157_8aYEEY.pdf?source=lsapps#page=2",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf",
+      "https://kaamchaluhai.in/c/delhi-mumbai-expressway/"
+    ]
+  },
+  {
+    "id": "DND-03",
+    "name": "Faridabad sectors 62/65 – KMP interchange",
+    "startKm": 33,
+    "endKm": 59.063,
+    "contractor": "Dineshchandra R. Agrawal Infracon Pvt. Ltd.",
+    "status": "completed",
+    "progress": "Completed May 2023 · open to traffic",
+    "events": [
+      {
+        "date": "2020-08-07",
+        "title": "Contract awarded",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Delhi-Mumbai-Award-Status-Mar-23_v1.pdf#page=3",
+        "planned": false,
+        "status": "proposed"
+      },
+      {
+        "date": "2021-05-14",
+        "title": "Construction commenced",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Delhi-Mumbai-Award-Status-Mar-23_v1.pdf#page=3",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2023-03-31",
+        "title": "99% physical progress reported by NHAI",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Delhi-Mumbai-Award-Status-Mar-23_v1.pdf#page=3",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2023-05-13",
+        "title": "Final completion recorded by India Ratings",
+        "source": "https://www.indiaratings.co.in/pressrelease/dsrn5otrd2bnrtziqytaq2cx",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2024-12-05",
+        "title": "Ministry confirmed public opening",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS157_8aYEEY.pdf?source=lsapps#page=2",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "NHAI listed Faridabad KMP Junction Highway Pvt. Ltd. (Cube Highways) as concessionaire",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "notes": "NH-148NA · six-lane hybrid annuity project. DRA built the road. Cube Highways subsequently took over the concession.",
+    "start": [
+      77.3351,
+      28.3049
+    ],
+    "end": [
+      77.1516,
+      28.1598
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Delhi-Mumbai-Award-Status-Mar-23_v1.pdf#page=3",
+      "https://www.indiaratings.co.in/pressrelease/dsrn5otrd2bnrtziqytaq2cx",
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS157_8aYEEY.pdf?source=lsapps#page=2",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf",
+      "https://kaamchaluhai.in/c/delhi-mumbai-expressway/"
+    ]
+  },
+  {
+    "id": "JEWAR",
+    "name": "Chandawali – Noida International Airport, Jewar",
+    "startKm": 0,
+    "endKm": 31.425,
+    "contractor": "APCO Infratech Pvt. Ltd.",
+    "status": "uc",
+    "progress": "NHAI certification register entry. Mohna interchange targeted for January 2027, full corridor for December 2027 (8 Dec 2026 report).",
+    "events": [
+      {
+        "date": "2022-08-01",
+        "title": "NHAI awarded the airport connection to APCO",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Delhi-Mumbai-Award-Status-Mar-23_v1.pdf#page=3",
+        "planned": false,
+        "status": "proposed"
+      },
+      {
+        "date": "2023-06-22",
+        "title": "Work commenced on the six-lane hybrid annuity contract",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=66",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2026-02-12",
+        "title": "Lok Sabha return listed 63.1% progress against the 9.125 km Uttar Pradesh section",
+        "source": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU2211_CcZkVP.pdf?source=pqals#page=13",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2026-03-10",
+        "title": "Cabinet approved ₹3,630.77 crore revised cost, including approximately 11 km of elevated road",
+        "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237579&lang=1&reg=1",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "NHAI included the link in its combined completion and provisional certificate register",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=66",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "Mohna interchange targeted for January 2027. The full corridor target was December 2027.",
+        "source": "https://timesofindia.indiatimes.com/city/noida/faridabad-to-get-noida-airport-link-via-mohna-by-jan/articleshow/136540969.cms",
+        "planned": false,
+        "status": "uc"
+      }
+    ],
+    "notes": "The contractor gives 31.425 km, while NHAI’s December register lists 31.41 km. A register listing alone does not establish full opening. The proposed alignment predates elevated-road revisions.",
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Delhi-Mumbai-Award-Status-Mar-23_v1.pdf#page=3",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf#page=66",
+      "https://sansad.in/getFile/loksabhaquestions/annex/187/AU2211_CcZkVP.pdf?source=pqals#page=13",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237579&lang=1&reg=1",
+      "https://timesofindia.indiatimes.com/city/noida/faridabad-to-get-noida-airport-link-via-mohna-by-jan/articleshow/136540969.cms",
+      "https://www.apcojewarexpressway.com/index.aspx",
+      "https://www.scribd.com/document/794659722/Final-Technical-Schedule-a-to-D-27-09-2022-1"
+    ],
+    "start": [
+      77.344583,
+      28.317381
+    ],
+    "end": [
+      77.577956,
+      28.176708
+    ]
+  },
+  {
+    "id": "JAIPUR",
+    "name": "Bandikui – Jaipur",
+    "startKm": 0,
+    "endKm": 66.916,
+    "contractor": "G R Infraprojects Limited",
+    "status": "completed",
+    "progress": "Completed · commercial operations effective 1 June 2025",
+    "events": [
+      {
+        "date": "2022-03-30",
+        "title": "Contract awarded",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_PCC_O_AND_M_.pdf#page=134",
+        "planned": false,
+        "status": "proposed"
+      },
+      {
+        "date": "2022-11-11",
+        "title": "Construction commenced",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_PCC_O_AND_M_.pdf#page=134",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2025-06-01",
+        "title": "Effective date of provisional commercial operation",
+        "source": "https://www.grinfra.com/wp-content/uploads/2025/06/Issue-of-Provisional-Completion-Certificate-19.06.2025.pdf",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2025-06-19",
+        "title": "Independent engineer issued provisional completion certificate",
+        "source": "https://www.grinfra.com/wp-content/uploads/2025/06/Issue-of-Provisional-Completion-Certificate-19.06.2025.pdf",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "NHAI included the 66.92 km link in its completion register",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "notes": "NE-4C · four-lane hybrid annuity spur. Contract held through GR Bandikui Jaipur Expressway Pvt. Ltd. Awarded cost ₹1,368 crore.",
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_PCC_O_AND_M_.pdf#page=134",
+      "https://www.grinfra.com/wp-content/uploads/2025/06/Issue-of-Provisional-Completion-Certificate-19.06.2025.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Completed_01-12-2026.pdf",
+      "https://newindiasamachar.pib.gov.in/WriteReadData/Magazine/2025/Aug/M2025080113.pdf#page=43",
+      "https://kaamchaluhai.in/c/delhi-mumbai-expressway/"
+    ],
+    "start": [
+      76.5345,
+      26.9791
+    ],
+    "end": [
+      75.9269,
+      26.874
+    ]
+  }
+]

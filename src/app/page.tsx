@@ -1,5 +1,5 @@
-import { redirect } from 'next/navigation'
-
+export const dynamic = "force-dynamic";
+import Atlas from "./Atlas";
 export default function Home() {
-  redirect('/high-speed-rail')
+  return <Atlas path="" />;
 }

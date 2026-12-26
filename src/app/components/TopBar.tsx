@@ -1,36 +1,45 @@
-"use client"
+import { isLocalDemo } from "../lib/dbConnect";
+import Link from "next/link";
+import styles from "./topbar.module.css";
 
-import Link from 'next/link'
-import { usePathname } from 'next/navigation'
-import styles from './topbar.module.css'
-
-const links = [
-  { href: '/high-speed-rail/proposed', label: 'HSR', match: (path: string) => path.startsWith('/high-speed-rail') },
-  { href: '/expressway/proposed', label: 'Expressways', match: (path: string) => path.startsWith('/expressway') },
-  { href: '/metros/proposed', label: 'Metros', match: (path: string) => path.startsWith('/metros') },
-  { href: '/projects', label: 'Projects', match: (path: string) => path.startsWith('/projects') },
-]
-
-export default function TopBar() {
-  const pathname = usePathname() || ''
-
+import type { Category } from "../../types/atlas";
+export default function TopBar({
+  categories,
+  active,
+}: {
+  categories: Category[];
+  active?: string;
+}) {
   return (
     <header className={styles.bar}>
-      <Link href="/high-speed-rail/proposed" className={styles.brand}>
-        <span className={styles.mark}>N</span>
-        <span>National Infra Atlas</span>
+      <Link href="/" className={styles.brand} aria-label="National Infra Atlas">
+        <span className={styles.mark}>N</span>National Infra Atlas
       </Link>
       <nav className={styles.nav} aria-label="Primary navigation">
-        {links.map((link) => (
+        {[
+          { _id: "", name: "Overview", shortName: "" },
+          ...categories,
+          { _id: "projects", name: "Projects", shortName: "" },
+        ].map((c) => (
           <Link
-            key={link.label}
-            href={link.href}
-            className={`${styles.link} ${link.match(pathname) ? styles.active : ''}`}
+            key={c._id}
+            className={
+              styles.link + " " + (active === c._id ? styles.active : "")
+            }
+            href={"/" + c._id}
+            prefetch={false}
           >
-            {link.label}
+            {c.shortName || c.name}
           </Link>
         ))}
       </nav>
+      {isLocalDemo && (
+        <small
+          style={{ marginLeft: "auto", color: "#945007", fontWeight: 700 }}
+        >
+          Local demo
+        </small>
+      )}
     </header>
-  )
+  );
 }

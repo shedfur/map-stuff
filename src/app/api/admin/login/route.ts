@@ -5,7 +5,8 @@ export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
     const password = body?.password;
-    const expectedPassword = process.env.ADMIN_PASSWORD || "admin";
+    const expectedPassword = process.env.ADMIN_PASSWORD;
+    if (!expectedPassword) return NextResponse.json({ error: "Set ADMIN_PASSWORD in the server environment to enable sign-in." }, { status: 503 });
 
     if (!password || password !== expectedPassword) {
       return NextResponse.json({ error: "Invalid password" }, { status: 401 });

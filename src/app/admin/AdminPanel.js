@@ -1,67 +1,30 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import Review from "./Review";
+import Details from "./Details";
+import Link from "next/link";
 import KMLUploader from "../components/map/uploadKml";
 import styles from "./admin.module.css";
-
-const statusOptions = ["u/c", "proposed", "completed"];
-
-const emptyGroupForm = {
-  name: "",
-  description: "",
-  projectIds: [],
-};
 
 export default function AdminPanel({ initialIsAuthed = false }) {
   const [isAuthed, setIsAuthed] = useState(initialIsAuthed);
   const [password, setPassword] = useState("");
   const [loginError, setLoginError] = useState("");
-  const [projects, setProjects] = useState([]);
-  const [groups, setGroups] = useState([]);
-  const [loading, setLoading] = useState(false);
-  const [groupsLoading, setGroupsLoading] = useState(false);
-  const [savingId, setSavingId] = useState(null);
-  const [savingGroupId, setSavingGroupId] = useState(null);
-  const [message, setMessage] = useState("");
-  const [groupMessage, setGroupMessage] = useState("");
-  const [groupError, setGroupError] = useState("");
-  const [editingGroupId, setEditingGroupId] = useState(null);
-  const [groupForm, setGroupForm] = useState(emptyGroupForm);
-
-  const loadProjects = useCallback(async () => {
-    setLoading(true);
-    try {
-      const response = await fetch("/api/getallmapdata", { cache: "no-store" });
-      const json = await response.json();
-      setProjects(Array.isArray(json) ? json : []);
-    } catch (error) {
-      setMessage("Failed to load projects.");
-    } finally {
-      setLoading(false);
-    }
-  }, []);
-
-  const loadGroups = useCallback(async () => {
-    setGroupsLoading(true);
-    try {
-      const response = await fetch("/api/project-groups", { cache: "no-store" });
-      const json = await response.json();
-      setGroups(Array.isArray(json) ? json : []);
-    } catch (error) {
-      setGroupMessage("Failed to load projects.");
-    } finally {
-      setGroupsLoading(false);
-    }
-  }, []);
-
+  const [data, setData] = useState(null);
+  const [error, setError] = useState("");
   const refreshData = useCallback(async () => {
-    await Promise.all([loadProjects(), loadGroups()]);
-  }, [loadGroups, loadProjects]);
-
-  useEffect(() => {
-    if (isAuthed) {
-      refreshData();
+    setError("");
+    try {
+      const response = await fetch("/api/atlas", { cache: "no-store" });
+      if (!response.ok) throw Error();
+      setData(await response.json());
+    } catch {
+      setError("Could not load the atlas. Check the database connection.");
     }
+  }, []);
+  useEffect(() => {
+    if (isAuthed) refreshData();
   }, [isAuthed, refreshData]);
 
   const handleLogin = async (event) => {
@@ -82,144 +45,12 @@ export default function AdminPanel({ initialIsAuthed = false }) {
 
     setPassword("");
     setIsAuthed(true);
-    await refreshData();
   };
 
   const handleLogout = async () => {
     await fetch("/api/admin/logout", { method: "POST" });
     setIsAuthed(false);
-    setProjects([]);
-    setGroups([]);
-    setMessage("");
-    setGroupMessage("");
-  };
-
-  const handleStatusChange = (projectId, nextStatus) => {
-    setProjects((current) =>
-      current.map((project) =>
-        project._id === projectId ? { ...project, status: nextStatus } : project
-      )
-    );
-  };
-
-  const saveStatus = async (project) => {
-    setSavingId(project._id);
-    setMessage("");
-
-    try {
-      const response = await fetch(`/api/projects/${project._id}`, {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ status: project.status }),
-      });
-
-      if (!response.ok) {
-        const payload = await response.json().catch(() => ({}));
-        throw new Error(payload?.error || "Failed to update project");
-      }
-
-      const updatedProject = await response.json();
-      setProjects((current) =>
-        current.map((item) => (item._id === updatedProject._id ? updatedProject : item))
-      );
-      setMessage("Project updated.");
-    } catch (error) {
-      setMessage(error.message || "Failed to update project");
-    } finally {
-      setSavingId(null);
-    }
-  };
-
-  const resetGroupForm = () => {
-    setEditingGroupId(null);
-    setGroupForm(emptyGroupForm);
-    setGroupError("");
-  };
-
-  const startEditGroup = (group) => {
-    setEditingGroupId(group._id);
-    setGroupError("");
-    setGroupMessage("");
-    setGroupForm({
-      name: group.name || "",
-      description: group.description || "",
-      projectIds: Array.isArray(group.projects)
-        ? group.projects.map((project) => project?._id || project).filter(Boolean)
-        : [],
-    });
-  };
-
-  const handleGroupProjectChange = (event) => {
-    const selectedProjectIds = Array.from(event.target.selectedOptions, (option) => option.value);
-    setGroupForm((current) => ({
-      ...current,
-      projectIds: selectedProjectIds,
-    }));
-  };
-
-  const handleGroupSave = async (event) => {
-    event.preventDefault();
-    setGroupError("");
-    setGroupMessage("");
-    setSavingGroupId(editingGroupId || "new");
-
-    const payload = {
-      name: groupForm.name,
-      description: groupForm.description,
-      projectIds: groupForm.projectIds,
-    };
-
-    try {
-      const response = await fetch(
-        editingGroupId ? `/api/project-groups/${editingGroupId}` : "/api/project-groups",
-        {
-          method: editingGroupId ? "PATCH" : "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload),
-        }
-      );
-
-      if (!response.ok) {
-        const payloadResponse = await response.json().catch(() => ({}));
-        throw new Error(payloadResponse?.error || "Failed to save project");
-      }
-
-      setGroupMessage(editingGroupId ? "Project updated." : "Project created.");
-      resetGroupForm();
-      await loadGroups();
-    } catch (error) {
-      setGroupError(error.message || "Failed to save project");
-    } finally {
-      setSavingGroupId(null);
-    }
-  };
-
-  const handleGroupDelete = async (groupId) => {
-    setGroupError("");
-    setGroupMessage("");
-    setSavingGroupId(groupId);
-
-    try {
-      const response = await fetch(`/api/project-groups/${groupId}`, {
-        method: "DELETE",
-      });
-
-      if (!response.ok) {
-        const payload = await response.json().catch(() => ({}));
-        throw new Error(payload?.error || "Failed to delete project");
-      }
-
-      if (editingGroupId === groupId) {
-        resetGroupForm();
-      }
-
-      setGroupMessage("Project removed.");
-      await loadGroups();
-    } catch (error) {
-      setGroupError(error.message || "Failed to delete project");
-    } finally {
-      setSavingGroupId(null);
-    }
+    setData(null);
   };
 
   if (!isAuthed) {
@@ -266,211 +97,250 @@ export default function AdminPanel({ initialIsAuthed = false }) {
           </p>
         </div>
 
-        <button type="button" onClick={handleLogout} className={styles.secondaryButton}>
+        <button
+          type="button"
+          onClick={handleLogout}
+          className={styles.secondaryButton}
+        >
           Sign out
         </button>
       </div>
 
-      <div className={styles.grid}>
-        <section className={styles.panel}>
-          <div className={styles.panelHeader}>
-            <h2 className={styles.panelTitle}>Add project</h2>
-            <span className={styles.badge}>Admin only</span>
-          </div>
-          <KMLUploader onUploadSuccess={loadProjects} />
-        </section>
+      {error && (
+        <div className={styles.error}>
+          {error} <button onClick={refreshData}>Retry</button>
+        </div>
+      )}
+      {data ? (
+        <Workspace data={data} refresh={refreshData} />
+      ) : (
+        !error && "Loading…"
+      )}
+    </div>
+  );
+}
 
-        <section className={styles.panel}>
-          <div className={styles.panelHeader}>
-            <h2 className={styles.panelTitle}>All projects</h2>
-            <span className={styles.badge}>{projects.length} total</span>
-          </div>
-
-          {message && <div className={styles.note}>{message}</div>}
-          {loading && <div className={styles.note}>Loading projects…</div>}
-
-          <div className={styles.tableWrap}>
-            <table className={styles.table}>
-              <thead>
-                <tr>
-                  <th>Name</th>
-                  <th>Type</th>
-                  <th>Status</th>
-                  <th>Uploaded</th>
-                  <th>Action</th>
-                </tr>
-              </thead>
-              <tbody>
-                {projects.map((project) => (
-                  <tr key={project._id}>
-                    <td>{project.name || "Unnamed project"}</td>
-                    <td>{project.category}</td>
-                    <td>
-                      <select
-                        className={styles.select}
-                        value={project.status || "proposed"}
-                        onChange={(event) =>
-                          handleStatusChange(project._id, event.target.value)
-                        }
-                      >
-                        {statusOptions.map((status) => (
-                          <option key={status} value={status}>
-                            {status}
-                          </option>
-                        ))}
-                      </select>
-                    </td>
-                    <td>
-                      {project.uploadedAt ? new Date(project.uploadedAt).toLocaleString() : "-"}
-                    </td>
-                    <td>
-                      <button
-                        type="button"
-                        className={styles.smallButton}
-                        onClick={() => saveStatus(project)}
-                        disabled={savingId === project._id}
-                      >
-                        {savingId === project._id ? "Saving…" : "Save"}
-                      </button>
-                    </td>
-                  </tr>
-                ))}
-                {!projects.length && !loading && (
-                  <tr>
-                    <td colSpan="5" className={styles.emptyState}>
-                      No projects found.
-                    </td>
-                  </tr>
-                )}
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <section className={`${styles.panel} ${styles.widePanel}`}>
-          <div className={styles.panelHeader}>
-            <h2 className={styles.panelTitle}>Projects</h2>
-            <span className={styles.badge}>{groups.length} total</span>
-          </div>
-
-          <form onSubmit={handleGroupSave} className={styles.groupForm}>
-            <div className={styles.groupFormGrid}>
+function Workspace({ data, refresh }) {
+  const [category, setCategory] = useState(data.categories[0]?._id);
+  const [project, setProject] = useState("");
+  const [component, setComponent] = useState("");
+  const [draft, setDraft] = useState(null);
+  const [editor, setEditor] = useState(null);
+  const [message, setMessage] = useState("");
+  const [busy, setBusy] = useState(false);
+  const cat =
+    data.categories.find((c) => c._id === category) || data.categories[0];
+  const projects = data.projects.filter((p) => p.category === category);
+  const components = data.components.filter((c) => c.project === project);
+  const layers = data.layers.filter(
+    (l) => l.project === project && (!component || l.component === component),
+  );
+  const pickCategory = (id) => {
+    setCategory(id);
+    setProject("");
+    setComponent("");
+  };
+  const pickProject = (id) => {
+    setProject(id);
+    setComponent("");
+  };
+  const controls = [
+    ["category", "Category", data.categories, category, pickCategory],
+    ["project", cat.projectLabel, projects, project, pickProject],
+    ...(project && cat.componentLabel
+      ? [["component", cat.componentLabel, components, component, setComponent]]
+      : []),
+  ];
+  async function save(body) {
+    setBusy(true);
+    setMessage("");
+    try {
+      const original =
+        body.kind === "layer"
+          ? layers.find((l) => l._id === body.id)
+          : editor?.row;
+      body = {
+        ...body,
+        events: JSON.parse(body.timeline || "[]"),
+        base: original?.revision || "",
+      };
+      if (draft)
+        body = {
+          ...draft.body,
+          ...body,
+          id: draft.body.id,
+          base: draft.body.base,
+          draftId: draft._id,
+          version: draft.version,
+          geometry: body.geometry || draft.body.geometry,
+          filename: body.filename || draft.body.filename,
+        };
+      const res = await fetch("/api/admin/drafts", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      });
+      const result = await res.json().catch(() => ({}));
+      if (!res.ok)
+        throw Error(
+          result.error ||
+            (res.status === 413
+              ? "File too large. Split into smaller layers."
+              : "Save failed"),
+        );
+      await refresh();
+      if (!body.id && result._id)
+        controls.find((c) => c[0] === body.kind)[4](result._id);
+      setEditor(null);
+      setDraft(null);
+      setMessage("Saved privately. Review the draft below to publish.");
+      return true;
+    } catch (e) {
+      setMessage(e.message);
+      return false;
+    } finally {
+      setBusy(false);
+    }
+  }
+  return (
+    <div className={styles.grid}>
+      <section className={styles.panel}>
+        <p className={styles.kicker}>Atlas structure</p>
+        <fieldset disabled={busy || !!draft} className={styles.fields}>
+          {controls.map(([kind, label, list, value, select]) => (
+            <div key={kind}>
               <label className={styles.label}>
-                Project name
-                <input
-                  type="text"
-                  value={groupForm.name}
-                  onChange={(event) =>
-                    setGroupForm((current) => ({ ...current, name: event.target.value }))
-                  }
-                  className={styles.input}
-                  placeholder="Example: Northern corridor"
-                  required
-                />
-              </label>
-
-              <label className={styles.label}>
-                Description
-                <input
-                  type="text"
-                  value={groupForm.description}
-                  onChange={(event) =>
-                    setGroupForm((current) => ({
-                      ...current,
-                      description: event.target.value,
-                    }))
-                  }
-                  className={styles.input}
-                  placeholder="Optional description for this project"
-                />
-              </label>
-            </div>
-
-            <label className={styles.label}>
-              KML layers in this project
-              <select
-                multiple
-                value={groupForm.projectIds}
-                onChange={handleGroupProjectChange}
-                className={`${styles.select} ${styles.multiselect}`}
-              >
-                {projects.map((project) => (
-                  <option key={project._id} value={project._id}>
-                    {project.name || "Unnamed project"} · {project.category} · {project.status}
-                  </option>
-                ))}
-              </select>
-            </label>
-
-            {groupError && <div className={styles.error}>{groupError}</div>}
-            {groupMessage && <div className={styles.note}>{groupMessage}</div>}
-
-            <div className={styles.groupActions}>
-              <button type="submit" className={styles.primaryButton} disabled={savingGroupId !== null}>
-                {savingGroupId === (editingGroupId || "new")
-                  ? "Saving…"
-                  : editingGroupId
-                  ? "Update project"
-                  : "Create project"}
-              </button>
-
-              {editingGroupId && (
-                <button type="button" onClick={resetGroupForm} className={styles.secondaryButton}>
-                  Cancel edit
-                </button>
-              )}
-            </div>
-          </form>
-
-          {groupsLoading && <div className={styles.note}>Loading projects…</div>}
-
-          <div className={styles.groupList}>
-            {groups.map((group) => (
-              <div key={group._id} className={styles.groupCard}>
-                <div className={styles.groupCardHeader}>
-                  <div>
-                    <h3 className={styles.groupTitle}>{group.name}</h3>
-                    {group.description && <p className={styles.groupDescription}>{group.description}</p>}
-                  </div>
-                  <span className={styles.badge}>
-                    {Array.isArray(group.projects) ? group.projects.length : 0} KML layers
-                  </span>
-                </div>
-
-                <div className={styles.groupProjects}>
-                  {Array.isArray(group.projects) && group.projects.length ? (
-                    group.projects.map((project) => (
-                      <span key={project._id || project} className={styles.projectChip}>
-                        {project.name || "Unnamed project"}
-                      </span>
-                    ))
-                  ) : (
-                    <span className={styles.emptyText}>No KML layers assigned.</span>
+                {label}
+                <select
+                  className={styles.select}
+                  value={value}
+                  onChange={(e) => {
+                    select(e.target.value);
+                    setEditor(null);
+                    setMessage("");
+                  }}
+                >
+                  {kind !== "category" && (
+                    <option value="">
+                      {kind === "component"
+                        ? "All · Upload directly to project"
+                        : "Choose " + label}
+                    </option>
                   )}
-                </div>
-
-                <div className={styles.groupActions}>
-                  <button type="button" className={styles.smallButton} onClick={() => startEditGroup(group)}>
+                  {list.map((row) => (
+                    <option key={row._id} value={row._id}>
+                      {row.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <div className={styles.tools}>
+                <button
+                  className={styles.smallButton}
+                  onClick={() => {
+                    setEditor({ kind, label });
+                    setMessage("");
+                  }}
+                >
+                  + New {label}
+                </button>
+                {value && (
+                  <button
+                    className={styles.secondaryButton}
+                    onClick={() => {
+                      setEditor({
+                        kind,
+                        label,
+                        row: list.find((x) => x._id === value),
+                      });
+                      setMessage("");
+                    }}
+                  >
                     Edit
                   </button>
-                  <button
-                    type="button"
-                    className={styles.secondaryButton}
-                    onClick={() => handleGroupDelete(group._id)}
-                    disabled={savingGroupId === group._id}
-                  >
-                    {savingGroupId === group._id ? "Deleting…" : "Delete"}
-                  </button>
-                </div>
+                )}
               </div>
-            ))}
-
-            {!groups.length && !groupsLoading && (
-              <div className={styles.note}>No projects created yet.</div>
-            )}
+            </div>
+          ))}
+          <Link href={"/" + (component || project || category)} target="_blank">
+            View public map ↗
+          </Link>
+        </fieldset>
+      </section>
+      <section className={styles.panel}>
+        {message && (
+          <div role="status" className={styles.note}>
+            {message}
           </div>
-        </section>
-      </div>
+        )}
+        {draft && (
+          <button
+            onClick={() => {
+              setDraft(null);
+              setEditor(null);
+            }}
+          >
+            Exit draft editor
+          </button>
+        )}
+        {editor ? (
+          <Details
+            key={editor.kind + (editor.row?._id || "")}
+            {...editor}
+            parent={editor.kind === "project" ? category : project}
+            save={save}
+            busy={busy}
+            cancel={() => {
+              setEditor(null);
+              setDraft(null);
+            }}
+          />
+        ) : project ? (
+          <KMLUploader
+            key={project + component + (draft?._id || "")}
+            draft={draft?.body}
+            {...{ project, component, layers, save, busy }}
+          />
+        ) : (
+          <>
+            <h2>Select or create a {cat.projectLabel.toLowerCase()}</h2>
+            <p>
+              Choose where to add your routes and stations. You can upload
+              directly to a project or organise layers by{" "}
+              {cat.componentLabel?.toLowerCase() || "status"}.
+            </p>
+          </>
+        )}
+      </section>
+      <Review
+        key={
+          JSON.stringify(data.layers.map((l) => l.revision)) +
+          message +
+          String(busy)
+        }
+        refresh={refresh}
+        edit={(d) => {
+          const b = d.body;
+          setDraft(d);
+          const path =
+            b.kind === "layer" ? b.project : b.parent || b.id || category;
+          if (b.kind !== "category") setCategory(path.split("/")[0]);
+          setProject(
+            b.kind === "layer"
+              ? b.project
+              : b.kind === "component"
+                ? b.parent
+                : "",
+          );
+          setComponent(b.component || "");
+          setEditor(
+            b.kind === "layer"
+              ? null
+              : { kind: b.kind, label: b.kind, row: { ...b, _id: b.id } },
+          );
+          window.scrollTo(0, 0);
+        }}
+      />
     </div>
   );
 }

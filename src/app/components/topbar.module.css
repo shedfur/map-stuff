@@ -26,3 +26,5 @@
   .nav { gap: 2px; }
   .link { padding: 8px 9px; }
 }
+.bar>small{flex-shrink:0;font-size:11px}
+@media(max-width:640px){.bar>small{max-width:36px}}

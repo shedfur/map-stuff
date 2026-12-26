@@ -2,6 +2,8 @@ import mongoose from 'mongoose'
 
 const MONGODB_URI = process.env.MONGODB_URI
 
+export const isLocalDemo = MONGODB_URI?.split('?')[0] === 'mongodb://127.0.0.1:27018/atlas_demo'
+
 let cached = global.mongoose
 
 if (!cached) {

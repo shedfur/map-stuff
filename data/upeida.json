@@ -1,0 +1,250 @@
+{
+  "verified": "2026-12-26",
+  "base": "https://upeida.up.gov.in/en/page/",
+  "operational": [
+    {
+      "slug": "agra-lucknow",
+      "code": "ALE",
+      "name": "Agra–Lucknow Expressway",
+      "km": 302.222,
+      "lanes": 6,
+      "cost": "₹11,526.73 crore excluding land",
+      "opened": "2016-11-21",
+      "earlier": [
+        "2014-11-23",
+        "Foundation ceremony",
+        "proposed",
+        "https://www.youtube.com/watch?v=ZoWSGG5J6bM"
+      ],
+      "note": "Works began between January and March 2015. The package table gives 56.134 km for package 1 despite its rounded 56.2 km end. Splits use the listed distances.",
+      "chainage": [0, 56.2, 118.2, 175.2, 239.2, 302.288],
+      "lengths": [56.134, 62, 57, 64, 63.088],
+      "places": ["Agra", "Firozabad", "Etawah", "Kannauj", "Unnao", "Lucknow"],
+      "builders": [
+        "PNC Infratech",
+        "Afcons",
+        "NCC",
+        "Afcons",
+        "Larsen & Toubro"
+      ],
+      "sources": [
+        "https://www.upeida.up.gov.in/site/writereaddata/UploadNews/pdf/C_201809171807147793.pdf#page=3"
+      ]
+    },
+    {
+      "slug": "purvanchal",
+      "page": "the-purvanchal-expressway",
+      "code": "PE",
+      "name": "Purvanchal Expressway",
+      "km": 340.824,
+      "lanes": 6,
+      "cost": "₹22,494.66 crore including land",
+      "opened": "2021-11-16",
+      "earlier": [
+        "2018-07-14",
+        "Foundation stone laid in Azamgarh",
+        "proposed",
+        "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1538649"
+      ],
+      "note": "Contracts took effect in October 2018. DPR package lengths total 340.770 km, 54 metres below the published project length.",
+      "chainage": [
+        -0.27, 40.2, 79.9, 121.6, 164.3, 218.3, 246.5, 292.53, 340.5
+      ],
+      "places": [
+        "Chand Sarai",
+        "Sansara",
+        "Jaraikala",
+        "Sidhi Ganeshpur",
+        "Sansarpur",
+        "Gobindpur",
+        "Mojrapur",
+        "Bijaura",
+        "Haidaria"
+      ],
+      "builders": [
+        "Gayatri Projects",
+        "Gayatri Projects",
+        "APCO Infratech",
+        "GR Infraprojects",
+        "PNC Infratech",
+        "PNC Infratech",
+        "GR Infraprojects",
+        "Oriental Structural Engineers"
+      ],
+      "sources": [
+        "https://upeida.up.gov.in/site/writereaddata/siteContent/package/PE-P1.pdf#page=4",
+        "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/purvanchal-expressway--linking-eastern-up-to-the-rest/28326"
+      ]
+    },
+    {
+      "slug": "bundelkhand",
+      "code": "BE",
+      "name": "Bundelkhand Expressway",
+      "km": 296.07,
+      "lanes": 4,
+      "opened": "2022-07-16",
+      "earlier": ["2020-04-20", "Construction resumed", "uc"],
+      "chainage": [-0.79, 49.7, 100, 149, 200, 250, 295.28],
+      "places": [
+        "Gonda (Chitrakoot)",
+        "Manokhar",
+        "Kaouhri",
+        "Brolikharka",
+        "Salabaad",
+        "Bakhariya",
+        "Kudrail"
+      ],
+      "builders": [
+        "APCO Infratech",
+        "APCO Infratech",
+        "Ashoka Buildcon",
+        "Gawar Construction",
+        "Gawar Construction",
+        "Dilip Buildcon"
+      ],
+      "awards": [1268.6, 1245.63, 1079.52, 1396, 1415, 1362.06],
+      "sources": []
+    },
+    {
+      "slug": "gorakhpur-link",
+      "code": "GLE",
+      "name": "Gorakhpur Link Expressway",
+      "km": 91.352,
+      "lanes": 4,
+      "cost": "₹7,283.28 crore including land",
+      "opened": "2025-06-20",
+      "earlier": ["2020-02-10", "Work began on the corridor", "uc"],
+      "chainage": [-0.817, 47.5, 90.535],
+      "places": ["Jaitpur", "Phulwaria", "Salarpur"],
+      "builders": ["APCO Infratech", "Dilip Buildcon"],
+      "sources": [
+        "https://dilipbuildcon.com/project/gorakhpur-link-expressway/"
+      ]
+    },
+    {
+      "slug": "ganga",
+      "code": "GE",
+      "name": "Ganga Expressway",
+      "km": 593.947,
+      "lanes": 6,
+      "opened": "2026-04-29",
+      "earlier": [
+        "2021-12-18",
+        "Foundation stone laid in Shahjahanpur",
+        "proposed"
+      ],
+      "note": "Twelve civil packages fall under four DBFOT concession groups. Each group covers three packages. Concessionaires and civil subcontractors have different roles.",
+      "chainage": [
+        7.9, 56.9, 86.9, 137.6, 189.7, 236.4, 289.3, 341.7, 391.9, 445, 496.8,
+        548.8, 601.847
+      ],
+      "places": [
+        "Bijoli",
+        "Chandner",
+        "Mirzapur Dugar",
+        "Nagla Barah",
+        "Binawar",
+        "Girdharpur",
+        "Ubariya Khurd",
+        "Pandra Lakhanpur",
+        "Raiyamau",
+        "Sarso",
+        "Terukha",
+        "Naudhiya",
+        "Judapur Dando"
+      ],
+      "groups": [
+        "IRB Infrastructure Developers",
+        "Adani Enterprises",
+        "Adani Enterprises",
+        "Adani Enterprises"
+      ],
+      "subcontractors": [
+        null,
+        "HG Infra Engineering",
+        null,
+        "ITD Cementation India"
+      ],
+      "sources": [
+        "https://upeida.up.gov.in/ganga-expressway/DPR-Pkg-IV-021220.pdf#page=52",
+        "https://upeida.up.gov.in/site/writereaddata/UploadNews/pdf/C_202202111339216150.pdf#page=5",
+        "https://themetrorailguy.com/2022/06/15/itd-cem-hg-infra-awarded-ganga-expressways-work/"
+      ]
+    }
+  ],
+  "proposalReport": "https://invest.up.gov.in/wp-content/uploads/2026/12/UP_141226.pdf",
+  "proposals": [
+    {
+      "slug": "chitrakoot-link",
+      "agencySelected": true,
+      "name": "Chitrakoot Link Expressway",
+      "km": 15.2,
+      "places": ["Chitrakoot Dham"],
+      "note": "Extension from the Bharatkoop area towards Chitrakoot Dham.",
+      "source": "https://invest.up.gov.in/wp-content/uploads/2026/11/3-JHANSHI_041126.pdf"
+    },
+    {
+      "slug": "lucknow-link",
+      "agencySelected": true,
+      "name": "Agra–Lucknow to Purvanchal Link Expressway",
+      "km": 50.94,
+      "places": ["Lucknow"],
+      "note": "Jaliamau to Ratiya Mau in Lucknow district.",
+      "source": "https://tenders.infralens.in/dl/2026_UPEID_1117415_1/corrigendum_g3_10_Reply_RFP_EPC_Agreement_Schedules.pdf#page=96"
+    },
+    {
+      "slug": "farrukhabad-link",
+      "agencySelected": true,
+      "name": "Farrukhabad Link Expressway",
+      "km": 90.838,
+      "places": ["Farrukhabad"],
+      "note": "Agra–Lucknow Expressway to Ganga Expressway in Hardoi via Farrukhabad. Package II runs from km 50 to 90.838.",
+      "source": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4595_ArZuUP.pdf?source=pqals",
+      "extra": "https://www.tenderfiles.com/CorrigendumDocuments/92026/1/e8df256c-1316-4ce6-930d-99b6ba260a49/Reply_RFP_EPC_Agreement_Schedules.pdf#page=119"
+    },
+    {
+      "slug": "jewar-ganga-link",
+      "agencySelected": true,
+      "name": "Jewar Airport–Ganga Link Expressway",
+      "km": 74.467,
+      "places": ["Jewar", "Bulandshahr"],
+      "note": "Via Bulandshahr to the Ganga Expressway. Package II extends from Bichaula at km 24.467 to Bahapur at km 74.467.",
+      "source": "https://www.tenderfiles.com/CorrigendumDocuments/82026/18/b18cd173-ddda-4397-bb35-cf8f48fe5108/II_EPC_RFP_JLE_Pkg_II.pdf#page=7"
+    },
+    {
+      "slug": "jhansi-link",
+      "agencySelected": true,
+      "name": "Jhansi Link Expressway",
+      "km": 106.3,
+      "places": ["Jalaun", "Jhansi"],
+      "note": "From the Bundelkhand Expressway in Jalaun district towards Jhansi. Two packages split at km 50.",
+      "source": "https://invest.up.gov.in/wp-content/uploads/2026/11/3-JHANSHI_041126.pdf",
+      "extra": "https://tenders.infralens.in/dl/2026_UPEID_1160883_1/corrigendum_g3_5_I_Replies_revised_RFP_Agreement_Schedules.pdf#page=19"
+    },
+    {
+      "slug": "meerut-haridwar",
+      "name": "Meerut–Haridwar Expressway",
+      "km": 145,
+      "places": ["Meerut", "Haridwar"],
+      "note": "Interstate proposal from western Uttar Pradesh into Uttarakhand. October 2026 planning estimate.",
+      "source": "https://invest.up.gov.in/wp-content/uploads/2026/10/1-State_241026.pdf"
+    },
+    {
+      "slug": "vindhya",
+      "name": "Vindhya Expressway",
+      "km": 333.54,
+      "places": ["Bhadohi", "Mirzapur"],
+      "note": "Prayagraj to the Babhani area in Sonbhadra via Bhadohi and Mirzapur districts. The southern terminus is unmarked. December tender reporting revises earlier estimates.",
+      "source": "https://www.biltraxmedia.com/up-plans-vindhya-expressway-worth-26020-inr-crore/",
+      "extra": "https://upeida.up.gov.in/en/page/vindhya-expressway"
+    },
+    {
+      "slug": "vindhya-purvanchal-spur",
+      "name": "Vindhya–Purvanchal Expressway Spur",
+      "km": 117,
+      "places": ["Chandauli", "Mirzapur"],
+      "note": "Haidaria in Ghazipur district towards Atrauli Kalan in Mirzapur district via Chandauli. December tender estimate.",
+      "source": "https://www.biltraxmedia.com/up-plans-vindhya-expressway-worth-26020-inr-crore/"
+    }
+  ]
+}

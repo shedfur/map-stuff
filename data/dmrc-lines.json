@@ -1,0 +1,14 @@
+[
+  ["red", "1", "Red Line", "#d52a3a", 34.549, 29, "Rithala to Shaheed Sthal. The northward extension to Nathupur is shown separately as proposed."],
+  ["yellow", "2", "Yellow Line", "#d6a100", 49.019, 37, "Samaypur Badli to Millennium City Centre Gurugram through Kashmere Gate, Rajiv Chowk and Hauz Khas."],
+  ["blue", "3", "Blue Line", "#0868c8", 56.114, 50, "Dwarka Sector 21 to Noida Electronic City. Change at Yamuna Bank for the Vaishali branch."],
+  ["blue-branch", "4", "Blue Line · Vaishali", "#138ee6", 8.511, 8, "Yamuna Bank to Vaishali via Anand Vihar. The shared trunk west of Yamuna Bank belongs to Line 3."],
+  ["green", "5", "Green Line", "#319451", 28.781, 24, "Inderlok to Brigadier Hoshiyar Singh with the Kirti Nagar branch at Ashok Park Main."],
+  ["violet", "6", "Violet Line", "#8149a8", 46.341, 34, "Kashmere Gate to Raja Nahar Singh in Ballabhgarh via Central Secretariat and Faridabad."],
+  ["pink", "7", "Pink Line", "#ed709d", 71.548, 45, "Ring via Majlis Park and Maujpur-Babarpur, with a spur to Shiv Vihar. Soorghat is marked separately pending passenger service."],
+  ["magenta", "8", "Magenta Line", "#b00888", 49.195, 33, "Botanical Garden to Krishna Park Extension and Deepali Chowk to Majlis Park run separately. The gap is in trials. Indraprastha to Inderlok is part of the planned Magenta route."],
+  ["grey", "9", "Grey Line", "#626970", 5.491, 4, "Dwarka to Dhansa Bus Stand via Najafgarh."],
+  ["airport-express", "Airport", "Airport Express · Orange Line", "#ea6515", 24.917, 7, "New Delhi to Yashobhoomi Dwarka Sector 25 via IGI Airport and Dwarka Sector 21."],
+  ["golden", "10", "Golden Line", "#ad7818", 0, 0, "Delhi Aerocity to Tughlakabad under construction. The extensions to Terminal 1 and Kalindi Kunj are shown as proposals."],
+  ["golden-11", "11", "Golden Line · Saket", "#9a6611", 0, 0, "Lajpat Nagar to Saket G Block. Eight planned stations on this elevated corridor."]
+]

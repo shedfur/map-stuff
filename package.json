@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "test": "node --test tests/*.test.mjs",
+    "seed:local": "node --experimental-strip-types scripts/seed-local.mjs",
+    "mongo:local": "mkdir -p .atlas-local/db && .atlas-local/bin/mongod --dbpath .atlas-local/db --bind_ip 127.0.0.1 --port 27018 --nounixsocket --logpath .atlas-local/mongod.log --logappend"
   },
   "dependencies": {
     "@tmcw/togeojson": "^7.1.2",
@@ -14,27 +17,29 @@
     "@turf/simplify": "^7.3.5",
     "aws4": "^1.13.1",
     "jszip": "^3.10.1",
-    "leaflet": "^1.9.4",
-    "mapbox-gl": "^3.6.0",
+    "maplibre-gl": "^5.24.2",
     "mongodb": "^6.8.0",
     "mongoose": "^8.6.0",
     "next": "14.1.0",
+    "pmtiles": "^4.5.0",
     "react": "^18",
     "react-dom": "^18",
-    "react-leaflet": "^4.2.1",
     "sass": "^1.70.0",
     "xmldom": "^0.6.0"
   },
   "devDependencies": {
     "@types/geojson": "^7946.0.13",
-    "@types/leaflet": "^1.9.8",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
     "eslint": "^8",
     "eslint-config-next": "14.1.0",
+    "geojson-vt": "^5.0.4",
     "json-loader": "^0.5.7",
     "raw-loader": "^4.0.2",
-    "typescript": "^5"
+    "topojson-client": "^3.1.0",
+    "topojson-server": "^3.0.1",
+    "typescript": "^5",
+    "vt-pbf": "^3.1.3"
   }
 }

@@ -1,127 +1,174 @@
-.map{
-    height: 100%;
-    min-height: 0;
-    width: 100%;
-    aspect-ratio: auto;
-    border-radius: 0;
-    overflow: hidden;
+.frame {
+  container-type: inline-size;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.error {
+  position: absolute;
+  top: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fffbeb;
+  color: #854d0e;
+  padding: 8px;
+  border-radius: 8px;
+  max-width: 80%;
+  font-size: 13px;
+}
+.map {
+  height: 100%;
+  min-height: 0;
+  width: 100%;
+  aspect-ratio: auto;
+  border-radius: 0;
+  overflow: hidden;
 }
 
 .legend {
-    position: absolute;
-    right: 16px;
-    bottom: 16px;
-    z-index: 1000;
-    width: 180px;
-    padding: 12px 14px;
-    border-radius: 16px;
-    background: rgba(15, 23, 42, 0.78);
-    color: #f8fafc;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.14);
-    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.22);
-    pointer-events: none;
+  position: absolute;
+  right: 16px;
+  bottom: 34px;
+  z-index: 1000;
+  width: 203px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: rgba(15, 23, 42, 0.78);
+  color: #f8fafc;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.22);
+  pointer-events: none;
 }
 
 .legendTitle {
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    margin-bottom: 10px;
-    opacity: 0.78;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  opacity: 0.78;
 }
 
 .legendItem {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 0.86rem;
-    line-height: 1.2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.86rem;
+  line-height: 1.2;
 }
 
 .legendItem + .legendItem {
-    margin-top: 9px;
+  margin-top: 9px;
 }
 
 .legendSwatch {
-    width: 18px;
-    height: 5px;
-    border-radius: 999px;
-    flex: 0 0 auto;
+  width: 18px;
+  height: 5px;
+  border-radius: 999px;
+  flex: 0 0 auto;
 }
 
 .completedSwatch {
-    background: linear-gradient(90deg, #14532d, #2da66b);
+  background: linear-gradient(90deg, #14532d, #2da66b);
 }
 
 .ucSwatch {
-    background: linear-gradient(90deg, #92400e, #f59e0b);
-    background-size: 12px 5px;
+  background: linear-gradient(90deg, #92400e, #f59e0b);
+  background-size: 12px 5px;
 }
 
 .proposedSwatch {
-    background: linear-gradient(90deg, #1d4ed8, #60a5fa);
-    background-size: 8px 5px;
+  background: linear-gradient(90deg, #1d4ed8, #60a5fa);
+  background-size: 8px 5px;
 }
 
 .stationSwatch {
-    width: 11px;
-    height: 11px;
-    margin-left: 3px;
-    margin-right: 4px;
-    background: #f8fafc;
-    border: 3px solid #3167d8;
-    border-radius: 50%;
+  width: 11px;
+  height: 11px;
+  margin-left: 3px;
+  margin-right: 4px;
+  background: #f8fafc;
+  border: 3px solid #3167d8;
+  border-radius: 50%;
 }
 
 .tooltip {
-    border: none !important;
-    border-radius: 12px !important;
-    background: rgba(15, 23, 42, 0.92) !important;
-    color: #f8fafc !important;
-    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.28);
-    padding: 10px 12px !important;
+  pointer-events: none;
 }
-
-.tooltipTitle {
-    font-size: 0.88rem;
-    font-weight: 700;
-    margin-bottom: 2px;
+.tooltip :global(.maplibregl-popup-content) {
+  padding: 8px 12px;
+  color: white;
+  background: #153546;
+  font-weight: 600;
+  border-radius: 8px;
 }
-
-.tooltipMeta {
-    font-size: 0.74rem;
-    opacity: 0.74;
+.tooltip :global(.maplibregl-popup-tip) {
+  display: none;
 }
-
-.stationLabel {
-    border: 0 !important;
-    border-radius: 6px !important;
-    background: rgba(15, 23, 42, 0.88) !important;
-    color: #fff !important;
-    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.24) !important;
-    padding: 3px 6px !important;
-    font-size: 0.72rem;
-    font-weight: 650;
+.stationPopup :global(.maplibregl-popup-content) {
+  padding: 16px 22px 14px 14px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px #20334e35;
 }
-
-.stationLabel::before { display: none; }
-
-.stationPopup :global(.leaflet-popup-content-wrapper) {
-    border-radius: 12px;
-    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.24);
-}
-
 .stationPopupTitle {
-    color: #173f59;
-    font-size: 0.94rem;
-    font-weight: 750;
-    margin-bottom: 7px;
+  color: #173f59;
+  font-size: 0.94rem;
+  font-weight: 750;
+  margin-bottom: 7px;
 }
 
-.stationDetails { display: grid; gap: 5px; }
-.stationDetail { display: grid; gap: 1px; color: #526477; font-size: 0.73rem; }
-.stationDetail span { text-transform: capitalize; }
-.stationDetail strong { color: #263c50; font-size: 0.8rem; font-weight: 650; }
+.stationDetails {
+  display: grid;
+  gap: 5px;
+}
+.stationDetail {
+  display: grid;
+  gap: 1px;
+  color: #526477;
+  font-size: 0.73rem;
+}
+.stationDetail span {
+  text-transform: capitalize;
+}
+.stationDetail strong {
+  color: #263c50;
+  font-size: 0.8rem;
+  font-weight: 650;
+}
+@container (max-width: 740px) {
+  .legend {
+    width: auto;
+    padding: 6px 10px;
+    bottom: 34px;
+    right: 8px;
+    border-radius: 9px;
+  }
+  .legendTitle {
+    display: none;
+  }
+  .legendItem {
+    font-size: 10px;
+    margin: 2px 0;
+  }
+}
+
+@container (max-width: 500px) {
+  .legend {
+    display: none;
+  }
+}
+
+@container (max-width: 720px) {
+  .map :global(.maplibregl-ctrl-attrib-inner) {
+    font-size: 10.5px;
+    line-height: 14px;
+  }
+}
+
+.legend[data-metro] .completedSwatch { background: white; height: 3px; }
+.legend[data-metro] .ucSwatch { background: none; border-top: 3px dashed white; height: 0; }
+.legend[data-metro] .proposedSwatch { background: none; border-top: 3px dotted white; height: 0; }
+.legend[data-metro] .stationSwatch { border: 2px solid #22334a; outline: 1px solid white; }

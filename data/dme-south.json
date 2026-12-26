@@ -1,0 +1,1160 @@
+[
+  {
+    "id": "VM-01",
+    "name": "Vadodara – Padra",
+    "startKm": 378.74,
+    "endKm": 355,
+    "contractor": "IRB Infrastructure Developers",
+    "status": "completed",
+    "progress": "100% physical · 30 Jul 2026",
+    "cost": "₹4,374.64 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2018-03-20",
+        "title": "NHAI award record · IRB Infrastructure Developers",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+        "planned": false
+      },
+      {
+        "date": "2019-01-18",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI reported 95% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-08-03",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 100% physical progress. Completed and open to traffic by July 2026.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "Completed and open to traffic by July 2026.",
+    "lengthKm": 23.74,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-02",
+    "name": "Padra – Sanpa",
+    "startKm": 355,
+    "endKm": 323,
+    "contractor": "IRCON International",
+    "status": "completed",
+    "progress": "100% physical · 30 Jul 2026",
+    "cost": "₹3,280.29 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2018-03-28",
+        "title": "NHAI award record · IRCON International",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+        "planned": false
+      },
+      {
+        "date": "2019-01-31",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI reported 88% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2024-01-09",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 100% physical progress. Completed and open to traffic by July 2026.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "Completed and open to traffic by July 2026.",
+    "lengthKm": 32,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-03",
+    "name": "Sanpa – Manubar",
+    "startKm": 323,
+    "endKm": 292,
+    "contractor": "Patel Infrastructure",
+    "status": "completed",
+    "progress": "100% physical · 30 Jul 2026",
+    "cost": "₹2,473.59 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2018-03-28",
+        "title": "NHAI award record · Patel Infrastructure",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+        "planned": false
+      },
+      {
+        "date": "2019-03-08",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI reported 90% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2024-01-10",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 100% physical progress. Completed and open to traffic by July 2026.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "Completed and open to traffic by July 2026.",
+    "lengthKm": 31,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-04",
+    "name": "Manubar – Ankleshwar",
+    "startKm": 292,
+    "endKm": 279,
+    "contractor": "Ashoka Ankleshwar Manubar Expressway Pvt. Ltd.",
+    "status": "completed",
+    "progress": "100% physical · 30 Jul 2026",
+    "cost": "₹2,236.27 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2018-03-28",
+        "title": "NHAI award record · Ashoka Ankleshwar Manubar Expressway Pvt. Ltd.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+        "planned": false
+      },
+      {
+        "date": "2018-12-10",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI reported 97% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2024-04-02",
+        "title": "Package commissioned according to the parliamentary record.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 100% physical progress. Completed and open to traffic by July 2026.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "Completed and open to traffic by July 2026.",
+    "lengthKm": 13,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-05",
+    "name": "Ankleshwar – Kim",
+    "startKm": 279,
+    "endKm": 254.43,
+    "contractor": "Gawar Kim Expressway Pvt. Ltd. · formerly Sadbhav Kim Expressway",
+    "status": "uc",
+    "progress": "96% physical · 30 Jul 2026",
+    "cost": "₹2,929.20 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2018-03-28",
+        "title": "Original award to Sadbhav Engineering.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2019-11-01",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI reported 14% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-11-03",
+        "title": "NHAI approved replacement of Sadbhav Kim Expressway in principle.",
+        "source": "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/GawarKimExpresswayPrivateLimited_May%2007_%202024_RR_341208.html",
+        "planned": false
+      },
+      {
+        "date": "2024-01-23",
+        "title": "Endorsement agreement signed for the takeover by Gawar Kim Expressway.",
+        "source": "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/GawarKimExpresswayPrivateLimited_May%2007_%202024_RR_341208.html",
+        "planned": false
+      },
+      {
+        "date": "2024-12-19",
+        "title": "Ministry reported 66.2% physical progress.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4082_iwzguy.pdf",
+        "planned": false
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Ministry reported 95% physical progress.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 96% physical progress. Open to traffic. Quality repairs delayed full certification in the July report.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4082_iwzguy.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+      "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/GawarKimExpresswayPrivateLimited_May%2007_%202024_RR_341208.html",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "Open to traffic. Quality repairs delayed full certification in the July report.",
+    "lengthKm": 24.57,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-06",
+    "name": "Kim – Ena",
+    "startKm": 254.43,
+    "endKm": 217.5,
+    "contractor": "G R Infraprojects",
+    "status": "completed",
+    "progress": "100% physical · 30 Jul 2026",
+    "cost": "₹4,301.73 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2020-07-30",
+        "title": "NHAI award record · G R Infraprojects",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+        "planned": false
+      },
+      {
+        "date": "2021-12-11",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2022-03-22",
+        "title": "NHAI reported 3% physical progress.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2024-12-19",
+        "title": "Ministry reported 96.8% physical progress.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4082_iwzguy.pdf",
+        "planned": false
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Ministry reported 98.9% physical progress.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 100% physical progress. Completed and open to traffic by July 2026.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4082_iwzguy.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "Completed and open to traffic by July 2026.",
+    "lengthKm": 36.93,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-07",
+    "name": "Ena – Gandeva",
+    "startKm": 217.5,
+    "endKm": 190,
+    "contractor": "IRB Infrastructure Developers",
+    "status": "completed",
+    "progress": "100% physical · 30 Jul 2026",
+    "cost": "₹3,455.87 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2020-07-31",
+        "title": "NHAI award record · IRB Infrastructure Developers",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+        "planned": false
+      },
+      {
+        "date": "2021-11-09",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2024-12-19",
+        "title": "Ministry reported 79.5% physical progress.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4082_iwzguy.pdf",
+        "planned": false
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Ministry reported 97.05% physical progress.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 100% physical progress. Completed and open to traffic by July 2026.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4082_iwzguy.pdf",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "Completed and open to traffic by July 2026.",
+    "lengthKm": 27.5,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-08",
+    "name": "Gandeva – Jujuwa",
+    "startKm": 190,
+    "endKm": 154.6,
+    "contractor": "Ashoka Buildcon (balance work) · formerly Roadway Solutions India Infra Ltd.",
+    "status": "uc",
+    "progress": "4.85% physical · 30 Jul 2026",
+    "cost": "₹3,820.20 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2021-05-27",
+        "title": "Earlier award to Roadway Solutions recorded in the March 2022 NHAI register.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-11-23",
+        "title": "NHAI award record · Roadway Solutions India Infra Ltd.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false
+      },
+      {
+        "date": "2024-08-31",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Ministry reported 4.85% physical progress.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 4.85% physical progress. Roadway Solutions contract terminated and balance work tendered.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false
+      },
+      {
+        "date": "2026-11-20",
+        "title": "Ashoka Buildcon disclosed the award for remaining works at ₹1,465 crore excluding GST.",
+        "source": "https://www.ashokabuildcon.com/files/investors/company-announcements/521_ABL_BSE_NSE_Announcement_LoA_VME_2_201126.pdf",
+        "planned": false
+      },
+      {
+        "date": "2028-06-30",
+        "title": "Ministry target as of July 2026, subject to contract changes.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": true
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+      "https://www.ashokabuildcon.com/files/investors/company-announcements/521_ABL_BSE_NSE_Announcement_LoA_VME_2_201126.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "Physical progress refers to work before the replacement contract.",
+    "lengthKm": 35.4,
+    "verified": "2026-11-20"
+  },
+  {
+    "id": "VM-09",
+    "name": "Jujuwa – Karvad",
+    "startKm": 154.6,
+    "endKm": 128,
+    "contractor": "Ashoka Buildcon (balance work) · formerly Roadway Solutions India Infra Ltd.",
+    "status": "uc",
+    "progress": "21.75% physical · 30 Jul 2026",
+    "cost": "₹2,587.04 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2021-07-30",
+        "title": "Earlier award to Roadway Solutions recorded in the March 2022 NHAI register.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-11-23",
+        "title": "NHAI award record · Roadway Solutions India Infra Ltd.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false
+      },
+      {
+        "date": "2024-04-13",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Ministry reported 21.75% physical progress.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 21.75% physical progress. Roadway Solutions contract terminated and balance work tendered.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false
+      },
+      {
+        "date": "2026-11-11",
+        "title": "India Infoline reported Ashoka Buildcon received the ₹865.90 crore balance works award.",
+        "source": "https://www.indiainfoline.com/news/companies/ashoka-buildcon-shares-jump-14-on-866-crore-nhai-order-for-vadodara-mumbai-expressway",
+        "planned": false
+      },
+      {
+        "date": "2028-06-30",
+        "title": "Ministry target as of July 2026, subject to contract changes.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": true
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+      "https://www.indiainfoline.com/news/companies/ashoka-buildcon-shares-jump-14-on-866-crore-nhai-order-for-vadodara-mumbai-expressway",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/delhimumbaiexpressway.pdf",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "NHAI uses km 154.600 at the junction with package 8. Progress predates replacement.",
+    "lengthKm": 26.6,
+    "verified": "2026-11-11"
+  },
+  {
+    "id": "VM-10",
+    "name": "Karvad – Talasari",
+    "startKm": 128,
+    "endKm": 103.4,
+    "contractor": "Roadway Solutions India Infra Ltd. (original concessionaire)",
+    "status": "uc",
+    "progress": "36.23% physical · 30 Jul 2026",
+    "cost": "₹2,652.24 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2021-03-30",
+        "title": "NHAI award record · Roadway Solutions India Infra Ltd.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-03-22",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2024-12-19",
+        "title": "Ministry reported 21.5% physical progress.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4082_iwzguy.pdf",
+        "planned": false
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Ministry reported 36.25% physical progress.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 36.23% physical progress. Lenders exercised substitution rights after a termination warning. Replacement builder unverified.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false
+      },
+      {
+        "date": "2028-06-30",
+        "title": "Ministry target as of July 2026, subject to contract changes.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": true
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4082_iwzguy.pdf",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "Lenders exercised substitution rights after a termination warning. Replacement builder unverified.",
+    "lengthKm": 24.6,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-11",
+    "name": "Talasari – Ganjad",
+    "startKm": 103.4,
+    "endKm": 77,
+    "contractor": "RKC Infrabuilt",
+    "status": "completed",
+    "progress": "100% physical · 30 Jul 2026",
+    "cost": "₹1,730.21 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2020-10-15",
+        "title": "NHAI award record · RKC Infrabuilt",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-05-18",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2026-01-20",
+        "title": "Completion certificate effective.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false,
+        "status": "completed"
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 100% physical progress.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false,
+        "status": "completed"
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_august_O_AND_M_PCC.pdf"
+    ],
+    "notes": "",
+    "lengthKm": 26.4,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-12",
+    "name": "Ganjad – Masvan",
+    "startKm": 77,
+    "endKm": 50.7,
+    "contractor": "Montecarlo Vadodara Mumbai Expressway P2P1",
+    "status": "uc",
+    "progress": "99.85% physical · 30 Jul 2026",
+    "cost": "₹2,110.93 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2020-10-15",
+        "title": "NHAI award record · Montecarlo Vadodara Mumbai Expressway P2P1",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-03-23",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Ministry reported 97.91% physical progress.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 99.85% physical progress. Provisional certificate pending review in July.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "Provisional certificate pending review in July.",
+    "lengthKm": 26.3,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-13",
+    "name": "Masvan – Shirsad and first 3 km of spur",
+    "startKm": 50.7,
+    "endKm": 26.582,
+    "contractor": "G R Infraprojects",
+    "status": "uc",
+    "progress": "98% physical · 30 Jul 2026",
+    "cost": "₹4,298.89 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2020-10-15",
+        "title": "NHAI award record · G R Infraprojects",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-02-08",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2025-07-15",
+        "title": "Provisional certification for 24.368 km.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Ministry reported 91.2% physical progress.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 98% physical progress. Mainline km 50.700–26.582 plus JNPT spur km 0–3. Total 27.118 km.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+      "https://www.openstreetmap.org/copyright",
+      "https://openfreemap.org/",
+      "https://forestsclearance.nic.in/writereaddata/Compliancereport/UaComplianceFull_FPMHROAD538572020_1905231424593631.pdf#page=75",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "Mainline km 50.700–26.582 plus JNPT spur km 0–3. Total 27.118 km. Approximate alignment © OpenStreetMap contributors (ODbL), via OpenFreeMap.",
+    "coordinates": [
+      [
+        72.8606,
+        19.6994
+      ],
+      [
+        72.86098,
+        19.69823
+      ],
+      [
+        72.86201,
+        19.69395
+      ],
+      [
+        72.87596,
+        19.65366
+      ],
+      [
+        72.87789,
+        19.6478
+      ],
+      [
+        72.87849,
+        19.64517
+      ],
+      [
+        72.87892,
+        19.64291
+      ],
+      [
+        72.87922,
+        19.63943
+      ],
+      [
+        72.87871,
+        19.63345
+      ],
+      [
+        72.87798,
+        19.62994
+      ],
+      [
+        72.87309,
+        19.60985
+      ],
+      [
+        72.87274,
+        19.60706
+      ],
+      [
+        72.87266,
+        19.6054
+      ],
+      [
+        72.87292,
+        19.60172
+      ],
+      [
+        72.87678,
+        19.58134
+      ],
+      [
+        72.87712,
+        19.57912
+      ],
+      [
+        72.87734,
+        19.57641
+      ],
+      [
+        72.87738,
+        19.57261
+      ],
+      [
+        72.87712,
+        19.5697
+      ],
+      [
+        72.87626,
+        19.56307
+      ],
+      [
+        72.87322,
+        19.53508
+      ],
+      [
+        72.87133,
+        19.51728
+      ],
+      [
+        72.87103,
+        19.5151
+      ],
+      [
+        72.87098,
+        19.51134
+      ],
+      [
+        72.87128,
+        19.50927
+      ],
+      [
+        72.87189,
+        19.50705
+      ],
+      [
+        72.87279,
+        19.50499
+      ],
+      [
+        72.87952,
+        19.49228
+      ],
+      [
+        72.88034,
+        19.49111
+      ],
+      [
+        72.88176,
+        19.48969
+      ],
+      [
+        72.88304,
+        19.48889
+      ],
+      [
+        72.88424,
+        19.48828
+      ],
+      [
+        72.88536,
+        19.48791
+      ],
+      [
+        72.9009,
+        19.48496
+      ],
+      [
+        72.90519,
+        19.48444
+      ],
+      [
+        72.90708,
+        19.48431
+      ],
+      [
+        72.911,
+        19.4842
+      ]
+    ],
+    "lengthKm": 27.118,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-14",
+    "name": "Shirsad – Akloli",
+    "startKm": 3,
+    "endKm": 20.2,
+    "contractor": "IRCON International",
+    "status": "uc",
+    "progress": "98% physical · 30 Jul 2026",
+    "cost": "₹2,016.05 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2021-11-30",
+        "title": "NHAI award record · IRCON International",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-11-10",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Ministry reported 90.06% physical progress.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 98% physical progress. Provisional certificate pending review in July.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "Provisional certificate pending review in July.",
+    "lengthKm": 17.2,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-15",
+    "name": "Akloli – Borivali (Amne section)",
+    "startKm": 20.2,
+    "endKm": 38.2,
+    "contractor": "Agroh Infrastructure & Developer Pvt. Ltd.",
+    "status": "uc",
+    "progress": "94.5% physical · 30 Jul 2026",
+    "cost": "₹2,603.18 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2021-11-30",
+        "title": "NHAI award record · Agroh Infrastructure & Developer Pvt. Ltd.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-11-10",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2026-01-15",
+        "title": "Provisional certification for 17.44 km.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Ministry reported 90.05% physical progress.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 94.5% physical progress. NHAI labels the original section 20.2–43.0. Net 18 km after allocating the 38.2–45.2 link to 15A. Power-line relocation delayed work at Pundas.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "NHAI labels the original section 20.2–43.0. Net 18 km after allocating the 38.2–45.2 link to 15A. Power-line relocation delayed work at Pundas.",
+    "lengthKm": 18.0,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-15A",
+    "name": "Borivali – Kirawali (Samruddhi link)",
+    "startKm": 38.2,
+    "endKm": 45.2,
+    "contractor": "MSRDC (implementing agency)",
+    "status": "uc",
+    "progress": "95% physical · 30 Jul 2026",
+    "cost": "₹889.88 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2023-08-01",
+        "title": "NHAI award record · MSRDC (implementing agency)",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-08-01",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Ministry reported 88% physical progress.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 95% physical progress. NHAI identifies MSRDC for this 7 km connection. Civil subcontractor unverified.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "NHAI identifies MSRDC for this 7 km connection. Civil subcontractor unverified.",
+    "lengthKm": 7.0,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-16",
+    "name": "Kirawali – Bhoj (Amne section)",
+    "startKm": 45.2,
+    "endKm": 69.8,
+    "contractor": "Shivalaya Construction Co.",
+    "status": "uc",
+    "progress": "95% physical · 30 Jul 2026",
+    "cost": "₹3,918.77 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2021-10-29",
+        "title": "NHAI award record · Shivalaya Construction Co.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false
+      },
+      {
+        "date": "2022-11-01",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2025-09-23",
+        "title": "Provisional certification for 19.884 km.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Ministry reported 92.7% physical progress.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 95% physical progress. Original km 43–69.8. Net 24.6 km after the package 15A link. Delays involved land and power lines near Kalyan.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "Original km 43–69.8. Net 24.6 km after the package 15A link. Delays involved land and power lines near Kalyan.",
+    "lengthKm": 24.6,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-17",
+    "name": "Bhoj – Morbe",
+    "startKm": 69.8,
+    "endKm": 79.783,
+    "contractor": "IRCON International",
+    "status": "uc",
+    "progress": "90.12% physical · 30 Jul 2026",
+    "cost": "₹1,972.94 crore (project cost, Jul 2026)",
+    "events": [
+      {
+        "date": "2021-12-24",
+        "title": "NHAI award record · IRCON International",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false
+      },
+      {
+        "date": "2023-01-19",
+        "title": "Appointed date for construction",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+        "planned": false,
+        "status": "uc"
+      },
+      {
+        "date": "2026-02-11",
+        "title": "Ministry reported 84.25% physical progress.",
+        "source": "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars",
+        "planned": false
+      },
+      {
+        "date": "2026-07-30",
+        "title": "Ministry reported 90.12% physical progress. The July report flagged pending land handover for Morbe interchange.",
+        "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+        "planned": false
+      }
+    ],
+    "sources": [
+      "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2062_kO29gE.pdf",
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf",
+      "https://sansad.in/getFile/annex/270/AU1378_yN2Uqn.pdf?source=pqars"
+    ],
+    "notes": "The July report flagged pending land handover for Morbe interchange.",
+    "lengthKm": 9.983,
+    "verified": "2026-07-30"
+  },
+  {
+    "id": "VM-18-18A",
+    "name": "Morbe – Adai – Panvel (XVIII & XVIII A)",
+    "startKm": 79.783,
+    "endKm": 91.3,
+    "contractor": "Awaiting award in November 2026 register",
+    "status": "proposed",
+    "progress": "No physical progress reported",
+    "events": [
+      {
+        "date": "2026-03-23",
+        "title": "Gazette notification named the land acquisition authority for Morbe–Panvel.",
+        "source": "https://egazette.gov.in/WriteReadData/2026/271216.pdf#page=3",
+        "planned": false,
+        "status": "proposed"
+      },
+      {
+        "date": "2026-11-01",
+        "title": "NHAI listed the combined extension among pending awards.",
+        "source": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Balance_for_award_November-OCT2026.pdf#page=38",
+        "planned": false,
+        "status": "proposed"
+      }
+    ],
+    "sources": [
+      "https://nhai.gov.in/nhai/sites/default/files/mix_file/Balance_for_award_November-OCT2026.pdf#page=38",
+      "https://egazette.gov.in/WriteReadData/2026/271216.pdf#page=3",
+      "https://forestsclearance.nic.in/writereaddata/Compliancereport/UaComplianceFull_FPMHROAD538572020_1905231424593631.pdf#page=75"
+    ],
+    "notes": "NHAI lists these packages together. No internal boundary verified. Excluded from the July 2026 ministry figures.",
+    "start": [
+      73.180436,
+      19.066569
+    ],
+    "lengthKm": 11.517,
+    "verified": "2026-11-01"
+  }
+]
