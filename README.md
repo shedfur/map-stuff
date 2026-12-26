@@ -8,7 +8,7 @@ A Next.js and MapLibre GL JS map for browsing infrastructure by category, projec
 
 ## Local setup
 
-Use Node 22 and run `npm ci`. Set these server variables in an ignored `.env.local` or through the hosting environment.
+Use Node 26 and run `npm ci`. Set these server variables in an ignored `.env.local` or through the hosting environment.
 
 | Variable | Purpose |
 | --- | --- |
@@ -47,7 +47,7 @@ Run `npm test`, `npm run lint` and `npm run build`. The tests use local fixtures
 
 ## Local MongoDB demo
 
-Use Node 22.13 or newer. Development and production both use Mongoose. For local development, put the following in the ignored file `.env.development.local` and keep `ADMIN_PASSWORD` in `.env.local`.
+Use Node 26. Development and production both use Mongoose. For local development, put the following in the ignored file `.env.development.local` and keep `ADMIN_PASSWORD` in `.env.local`.
 
 ```dotenv
 MONGODB_URI=mongodb://127.0.0.1:27018/atlas_demo?directConnection=true

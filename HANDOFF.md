@@ -17,3 +17,5 @@ Delhi Metro is available at /metros/delhi. The local demo has 15 projects and 15
 Watch for passenger opening notices for Soorghat and Krishna Park Extension to Deepali Chowk. The expansion geometry is indicative. Replace estimates with verified track data when available. The local application was tested on desktop and mobile. No deployment was performed.
 
 The production alias is https://map-stuff.vercel.app/. Check GitHub deployments against the current commit and inspect /api/atlas before assuming local project data is hosted. The release request covers code and committed assets. No production database migration was requested.
+
+Vercel rejected commit 755348e before installation because the project default was Node 18.x. The repository now selects Node 26.x via package.json and its lockfile. Use Node 26 for release checks.

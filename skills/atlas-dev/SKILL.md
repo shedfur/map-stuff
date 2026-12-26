@@ -5,7 +5,7 @@ description: Start or troubleshoot the local Atlas stack, select demo data safel
 
 # Run the atlas
 
-1. Check Node 22.13+ and the scripts in [package.json](../../package.json). Install locked dependencies with `npm ci` on a clean checkout. See [local setup](../../README.md#local-mongodb-demo) for the MongoDB binary and environment variables.
+1. Check Node 26.x and the scripts in [package.json](../../package.json). Install locked dependencies with `npm ci` on a clean checkout. See [local setup](../../README.md#local-mongodb-demo) for the MongoDB binary and environment variables.
 2. Verify the effective development target is loopback port 27018 and database atlas_demo without printing secrets. Shell variables can override local files. Production builds do not load .env.development.local.
 3. Reuse healthy services. If absent, run `npm run mongo:local` then `npm run dev` in separate persistent terminals. Use the port Next reports. For startup failures inspect .atlas-local/mongod.log and the Next terminal before changing data.
 4. Request /api/atlas and inspect project slugs and layer counts. A successful page response alone can hide an empty or disconnected catalog. Check /admin and a project path from the catalog.
@@ -19,3 +19,5 @@ Run `npm test` and `npm run lint` for application changes. For production verifi
 ## Verify a requested release
 
 Compare the remote branch tip with the local base. Review staged files for credentials and local demo data. On an authorized push, follow the GitHub deployment status for that exact revision and verify the production URL from repository metadata. Check the hosted /api/atlas for expected projects and a real deep link. A Git push carries static archives but does not transfer the local MongoDB records. Treat production data changes as a separate operation.
+
+Vercel reads the Node major from engines.node in package.json before dependency installation. Keep the lockfile root engine in sync. If a deployment stops at clone with a discontinued runtime, compare that commit's manifest with the [supported Vercel runtimes](https://vercel.com/docs/functions/runtimes/node-js/node-js-versions). Reproduce with a clean install and production build under the selected major.
