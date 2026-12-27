@@ -16,8 +16,16 @@ Delhi Metro is available at /metros/delhi. The local demo has 15 projects and 15
 
 Watch for passenger opening notices for Soorghat and Krishna Park Extension to Deepali Chowk. The expansion geometry is indicative. Replace estimates with verified track data when available. The local application was tested on desktop and mobile. No deployment was performed.
 
-The production alias is https://map-stuff.vercel.app/. Check GitHub deployments against the current commit and inspect /api/atlas before assuming local project data is hosted. The release request covers code and committed assets. No production database migration was requested.
+The production alias is https://map-stuff.vercel.app/. Check GitHub deployments against the current commit and inspect /api/atlas before assuming local project data is hosted. The release request covers code and committed assets. A subsequent upload to MongoDB was authorized.
 
 Vercel rejected commit 755348e before installation because the project default was Node 18.x. The repository now selects Node 26.x via package.json and its lockfile. Use Node 26 for release checks.
 
-The Node 26 release d8b5c87 deployed but the hosted catalog returned HTTP 503 even on retry. Added a production read-only fallback generated from the three research datasets. The isolated Node 26 build without MongoDB served the map, DMRC, UPEIDA, DME, station search, geometry and statistics. Verify the production database separately via /api/atlas?live=1 after deployment. No production records were written.
+The Node 26 release d8b5c87 deployed but the hosted catalog returned HTTP 503 even on retry. Added a production read-only fallback generated from the three research datasets. The isolated Node 26 build without MongoDB served the map, DMRC, UPEIDA, DME, station search, geometry and statistics. Verify the production database separately via /api/atlas?live=1 after deployment. The subsequent Atlas upload reported 1 category, 15 projects, 100 components and 150 layers inserted into the default test database.
+
+Delhi Metro now has a Contracts tab and global search backed by data/dmrc-contracts.json. The 54 selected records cover all 12 line paths. The 52 register citations were checked against DMRC PDF pages for code, award date and value. Two Afcons scope records lack dates and values. The line references describe contract limits in text. Package geometry and a complete historical inventory remain open. Extend coverage using the metro skill. Published and verified 54 records for all 12 lines in dmrcContracts in both atlas_demo and Atlas test. The viewer and search now use these records with a bundled fallback. Removed URI logging locally.
+
+Local checks passed npm test, lint and an isolated production build on Node 22. Chromium checked the snapshot network list, DC-05 filtering and CC-87 global search with a mobile line view. Production deployment of this change remains pending.
+
+Local MongoDB and the development server started on ports 27018 and 3000. Chromium confirmed 54 contracts, DC-05 filtering and CC-87 search against the local app. Lint, tests and TypeScript passed. Recheck services before resuming.
+
+The hosted Metro page lacked the contractor viewer despite the Atlas records. Added the Contractors tab label, an Explore preview of firms on network and line pages, and a link from selected metro routes. Check /metros/delhi?contract=all after deploying.

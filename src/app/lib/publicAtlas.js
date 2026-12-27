@@ -1,12 +1,53 @@
+import mongoose from "mongoose";
+import awards from "../../../data/dmrc-contracts.json";
 import snapshot from "../../../data/public-atlas.json";
 import { catalog } from "./catalog.mjs";
 import { readCatalog } from "./atlas";
 
 export const snapshotLayers = snapshot.layers;
 
-export async function readPublicCatalog() {
+const bundled = awards.contracts.map(({ source, ...row }) => ({
+  ...row,
+  sourceUrl: awards.sources[source],
+}));
+
+export async function readPublicCatalog({ includeContracts = false } = {}) {
   try {
-    return await readCatalog();
+    const data = await readCatalog();
+    if (
+      includeContracts &&
+      data.projects.some((p) => p._id === "metros/delhi")
+    ) {
+      const rows = await mongoose.connection.db
+        .collection("dmrcContracts")
+        .find(
+          {
+            line: {
+              $in: data.components
+                .filter((c) => c.project === "metros/delhi")
+                .map((c) => c._id),
+            },
+          },
+          {
+            projection: {
+              _id: 0,
+              line: 1,
+              package: 1,
+              contractor: 1,
+              scope: 1,
+              awarded: 1,
+              crore: 1,
+              page: 1,
+              note: 1,
+              sourceUrl: 1,
+            },
+          },
+        )
+        .sort({ line: 1, awarded: 1 })
+        .toArray();
+      data.contracts = rows.length ? rows : bundled;
+    }
+    return data;
   } catch (error) {
     if (process.env.NODE_ENV !== "production") throw error;
     console.warn("Public atlas unavailable. Serving research snapshot.");
@@ -16,6 +57,7 @@ export async function readPublicCatalog() {
     return {
       ...catalog([], snapshot.projects, snapshot.components, layers, []),
       snapshot: true,
+      contracts: includeContracts ? bundled : undefined,
     };
   }
 }

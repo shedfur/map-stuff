@@ -9,7 +9,13 @@ const clean = (s) =>
 export async function GET(req) {
   const q = clean(new URL(req.url).searchParams.get("q")?.trim() || "");
   if (!q || q.length > 100) return Response.json([]);
-  const { projects, components, layers, snapshot } = await readPublicCatalog();
+  const {
+    projects,
+    components,
+    layers,
+    snapshot,
+    contracts = [],
+  } = await readPublicCatalog({ includeContracts: true });
   const hits = [];
   function add(type, name, path, aliases = "", center, layer) {
     const label = clean(name);
@@ -38,6 +44,16 @@ export async function GET(req) {
           .map((f) => f.value),
       ].join(" "),
     );
+  const paths = new Set(components.map((c) => c._id));
+  for (const c of contracts) {
+    if (paths.has(c.line))
+      add(
+        "Contract",
+        [c.package, c.contractor].filter(Boolean).join(" · "),
+        c.line,
+        c.scope,
+      );
+  }
   const parents = new Map(layers.map((l) => [l._id, l]));
   for (const l of layers)
     if (!components.some((c) => c._id === l.component && c.name === l.name))

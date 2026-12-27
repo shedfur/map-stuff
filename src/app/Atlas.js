@@ -10,7 +10,9 @@ export default async function Atlas({ path }) {
   let data;
   let offline = false;
   try {
-    data = await readPublicCatalog();
+    data = await readPublicCatalog({
+      includeContracts: path.startsWith("metros/delhi"),
+    });
   } catch (error) {
     if (process.env.NODE_ENV !== "development" || error.code !== "ENOTFOUND")
       throw error;
@@ -85,7 +87,11 @@ export default async function Atlas({ path }) {
   );
   return (
     <>
-      <TopBar categories={data.categories} active={first} snapshot={data.snapshot} />
+      <TopBar
+        categories={data.categories}
+        active={first}
+        snapshot={data.snapshot}
+      />
       {offline && (
         <div
           role="alert"
@@ -101,6 +107,7 @@ export default async function Atlas({ path }) {
         categories={data.categories}
         projects={items}
         components={components}
+        contracts={data.contracts}
         {...scope}
       />
     </>

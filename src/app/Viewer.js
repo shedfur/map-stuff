@@ -71,6 +71,7 @@ function Search() {
       );
     } catch {}
     const p = new URLSearchParams();
+    if (r.type === "Contract") p.set("contract", r.name.split(" · ")[0]);
     if (r.center)
       p.set("view", [...r.center, r.type === "Station" ? 15 : 10].join(","));
     if (r.layer) p.set("layer", r.layer);
@@ -213,6 +214,87 @@ function Info({ row }) {
         </a>
       )}
     </>
+  );
+}
+function MetroContracts({ contracts, line, query, setQuery, theme }) {
+  const rows = contracts.filter(
+    (c) =>
+      (!line || c.line === line) &&
+      [c.package, c.contractor, c.scope, metroLines.get(c.line).name]
+        .join(" ")
+        .toLowerCase()
+        .includes(query.trim().toLowerCase()),
+  );
+  return (
+    <section className={s.contracts}>
+      <input
+        type="search"
+        aria-label="Search metro contracts"
+        placeholder="Contractor, package or station"
+        value={query}
+        onChange={(e) => setQuery(e.target.value)}
+      />
+      <p aria-live="polite">
+        {rows.length} {rows.length === 1 ? "record" : "records"} · Selected
+        contracts across all years. Values are original awards. Scopes can
+        overlap.
+      </p>
+      {rows.map((c) => {
+        const route = metroLines.get(c.line);
+        return (
+          <article key={c.package || c.scope}>
+            <div className={s.contractHeading}>
+              <Link
+                href={
+                  "/" +
+                  c.line +
+                  "?theme=" +
+                  theme +
+                  "&contract=" +
+                  encodeURIComponent(c.package || c.contractor)
+                }
+              >
+                <i style={{ background: route.color }} />
+                {route.name}
+              </Link>
+              <strong>{c.package}</strong>
+            </div>
+            <h3>{c.contractor}</h3>
+            <p>{c.scope}</p>
+            {c.note && <p>{c.note}</p>}
+            {c.awarded && (
+              <div className={s.contractHeading}>
+                <strong>
+                  ₹
+                  {c.crore.toLocaleString("en-IN", {
+                    maximumFractionDigits: 2,
+                  })}{" "}
+                  crore
+                </strong>
+                <time dateTime={c.awarded}>
+                  {new Date(c.awarded).toLocaleDateString("en-GB", {
+                    timeZone: "UTC",
+                    day: "numeric",
+                    month: "short",
+                    year: "numeric",
+                  })}
+                </time>
+              </div>
+            )}
+            <a
+              href={c.sourceUrl + (c.page ? "#page=" + c.page : "")}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {c.page
+                ? "DMRC award register · p. " + c.page
+                : "Afcons annual report"}{" "}
+              ↗
+            </a>
+          </article>
+        );
+      })}
+    </section>
   );
 }
 function MetroStations({ data, loading, theme }) {
@@ -514,6 +596,7 @@ export default function Viewer({
   part,
   projects,
   components,
+  contracts = [],
   layers,
 }) {
   const params = useSearchParams();
@@ -545,7 +628,12 @@ export default function Viewer({
   const [collapsed, fold] = useState(false),
     [height, resize] = useState(45),
     [query, search] = useState(""),
-    [tab, show] = useState("Explore");
+    [tab, show] = useState(
+      item?._id === delhi && params.has("contract") ? "Contractors" : "Explore",
+    ),
+    [contractQuery, setContractQuery] = useState(
+      params.get("contract") === "all" ? "" : params.get("contract") || "",
+    );
   const [year, time] = useState(Number(params.get("year")) || 0),
     [play, start] = useState(false),
     [notice, say] = useState("");
@@ -554,6 +642,10 @@ export default function Viewer({
   const events = updates({ projects, components, layers: unique(layers) });
   const dmrc = item?._id === delhi;
   const metroLine = metroLines.get(part?._id);
+  const lineContracts = part
+    ? contracts.filter((c) => c.line === part._id)
+    : contracts;
+  const firms = [...new Set(lineContracts.map((c) => c.contractor))];
   const dme = projects.some((p) => p._id === "expressway/delhi-mumbai");
   const upeida = projects.some((p) => p.archive);
   const collection = category?.shortName === "UPEIDA";
@@ -640,6 +732,7 @@ export default function Viewer({
       year,
       state,
       stations: +stations,
+      ...(tab === "Contractors" ? { contract: contractQuery || "all" } : {}),
       ...extra,
     }))
       if (v != null && v !== "") p.set(k, String(v));
@@ -737,6 +830,15 @@ export default function Viewer({
                   {stages[chosen.status]} {chosen.planned && " · Planned"} ·{" "}
                   {owner?.name}
                 </p>
+                {metroLines.has(chosen.component) && (
+                  <Link
+                    href={
+                      "/" + chosen.component + "?contract=all&theme=" + theme
+                    }
+                  >
+                    View {metroLines.get(chosen.component).name} contractors ↗
+                  </Link>
+                )}
                 <Info row={chosenPart || owner} />
                 {!chosenPart && <Info row={chosen} />}
                 <Link href={href(chosen.component || chosen.project)}>
@@ -756,7 +858,7 @@ export default function Viewer({
         <div className={s.presets}>
           {[
             "Explore",
-            ...(dmrc ? ["Stations"] : []),
+            ...(dmrc ? ["Stations", "Contractors"] : []),
             ...(packageView ? ["Packages"] : []),
             "Layers",
             "Updates",
@@ -772,6 +874,14 @@ export default function Viewer({
         </div>
         {tab === "Stations" ? (
           <MetroStations data={data} loading={loading} theme={theme} />
+        ) : tab === "Contractors" ? (
+          <MetroContracts
+            contracts={contracts}
+            line={part?._id}
+            query={contractQuery}
+            setQuery={setContractQuery}
+            theme={theme}
+          />
         ) : tab === "Packages" ? (
           <PackageList
             components={components}
@@ -784,6 +894,25 @@ export default function Viewer({
           <>
             {tab === "Explore" && (
               <>
+                {dmrc && firms.length > 0 && (
+                  <button
+                    type="button"
+                    className={s.contractPreview}
+                    onClick={() => {
+                      setContractQuery("");
+                      show("Contractors");
+                    }}
+                  >
+                    <strong>
+                      Contractors · {lineContracts.length}{" "}
+                      {lineContracts.length === 1 ? "contract" : "contracts"} →
+                    </strong>
+                    <span>
+                      {firms.slice(0, 3).join(" · ")}
+                      {firms.length > 3 && " +" + (firms.length - 3) + " more"}
+                    </span>
+                  </button>
+                )}
                 <Metrics
                   rows={visible}
                   state={state}

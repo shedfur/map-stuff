@@ -1,0 +1,558 @@
+{
+  "sources": {
+    "2015": "https://backend.delhimetrorail.com/documents/2066/LIST-OF-CONTRACTS-AWARDED-FROM-DMRC-CONTRACTS-SECTION-FROM_02.05.2011_TO_31.12.2015.pdf",
+    "2017": "https://backend.delhimetrorail.com/documents/1245/LIST-OF-CONTRACTS-AWARDED-FROM-DMRC-CONTRACTS-SECTION-FROM_01.01.2016_to_31.12.2017.pdf",
+    "2019": "https://backend.delhimetrorail.com/documents/1247/LIST-OF-CONTRACTS-AWARDED-FROM-DMRC-CONTRACTS-SECTION-FROM_01.01.2019_to_31.12.2019.pdf",
+    "2021": "https://backend.delhimetrorail.com/documents/1712/LIST_OF_CONTRACTS_AWARDED_FROM_01_01_2021_to_31_12_2021.pdf",
+    "2022": "https://backend.delhimetrorail.com/documents/3664/LIST_OF_CONTRACTS_AWARDED_FROM_01_01_2022_TO_31_12_2022_1_IKjUz0B_Mb88cRn.pdf",
+    "2023": "https://backend.delhimetrorail.com/documents/5345/LIST_OF_CONTRACTS_AWARDED_FROM_01.01.2023_to_31.12.2023_3.pdf",
+    "2025": "https://backend.delhimetrorail.com/documents/10351/LIST_OF_CONTRACTS_AWARDED_FROM_01.01.2025_to_31.12.2025.pdf",
+    "afcons": "https://afcons.com/wp-content/uploads/2025/08/Afcons-Annual-Report-2009-2010_0_0_1.pdf"
+  },
+  "contracts": [
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CC-87",
+      "contractor": "GYT–TPL JV",
+      "scope": "Dilshad Garden–New Bus Adda · viaduct and eight stations",
+      "awarded": "2014-12-09",
+      "crore": 665.87,
+      "source": "2015",
+      "page": 16,
+      "note": "Revised to ₹639.49 crore on 2 July 2015."
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CC-02",
+      "contractor": "J. Kumar Infraprojects",
+      "scope": "Badli extension · viaduct and stations at Rohini Sector 18 and Badli",
+      "awarded": "2011-09-16",
+      "crore": 152.83,
+      "source": "2015",
+      "page": 2
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CC-63",
+      "contractor": "Arvind Techno Engineers",
+      "scope": "Badli depot connection · 415 m viaduct",
+      "awarded": "2014-01-29",
+      "crore": 20.47,
+      "source": "2015",
+      "page": 12
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CC-94",
+      "contractor": "CICO–YFC JV",
+      "scope": "Noida City Centre–Electronic City · viaduct and six stations",
+      "awarded": "2015-07-31",
+      "crore": 384.12,
+      "source": "2015",
+      "page": 17
+    },
+    {
+      "line": "metros/delhi/blue-branch-line",
+      "package": null,
+      "contractor": "Afcons Infrastructure",
+      "scope": "Yamuna Bank–Anand Vihar · viaduct and station structures at Laxmi Nagar, Scope Tower and Preet Vihar",
+      "awarded": null,
+      "crore": null,
+      "source": "afcons",
+      "page": null,
+      "note": "Afcons annual report 2009–10 · project 10. Package ID, date and value unverified."
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "CC-47",
+      "contractor": "Corsan Corviam Construcción–Sadbhav Engineering JV",
+      "scope": "Mundka–Tikri Border · viaduct, siding and four stations",
+      "awarded": "2013-08-06",
+      "crore": 249.64,
+      "source": "2015",
+      "page": 10
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "CC-43",
+      "contractor": "Corsan Corviam Construcción–Sadbhav Engineering JV",
+      "scope": "Bahadurgarh · viaduct and stations at MIE, Bus Stand and City Park",
+      "awarded": "2013-07-11",
+      "crore": 221.86,
+      "source": "2015",
+      "page": 9
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-01",
+      "contractor": "Pratibha–CRFG JV",
+      "scope": "Central Secretariat–Mandi House · tunnelling",
+      "awarded": "2011-05-02",
+      "crore": 467.0,
+      "source": "2015",
+      "page": 2
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-05",
+      "contractor": "Larsen & Toubro–SUCG JV",
+      "scope": "Mandi House–Jama Masjid · tunnels and three stations including ITO and Delhi Gate",
+      "awarded": "2012-01-23",
+      "crore": 718.87,
+      "source": "2015",
+      "page": 2
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-07",
+      "contractor": "Metrostroy–Era JV",
+      "scope": "Lal Qila and Kashmere Gate · tunnels and underground stations",
+      "awarded": "2012-03-06",
+      "crore": 559.9,
+      "source": "2015",
+      "page": 3
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-06",
+      "contractor": "Larsen & Toubro",
+      "scope": "Badarpur–Faridabad · viaducts and ramp",
+      "awarded": "2012-02-01",
+      "crore": 379.56,
+      "source": "2015",
+      "page": 3
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-10",
+      "contractor": "Lanco Infratech",
+      "scope": "Badarpur–Faridabad · four elevated stations",
+      "awarded": "2012-03-07",
+      "crore": 81.87,
+      "source": "2015",
+      "page": 3
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-11",
+      "contractor": "Lanco Infratech",
+      "scope": "Badarpur–Faridabad · four elevated stations",
+      "awarded": "2012-04-12",
+      "crore": 80.84,
+      "source": "2015",
+      "page": 4
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-16",
+      "contractor": "MBL Infrastructures",
+      "scope": "Sarai station · construction",
+      "awarded": "2012-05-09",
+      "crore": 41.57,
+      "source": "2015",
+      "page": 5
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-77",
+      "contractor": "Larsen & Toubro",
+      "scope": "YMCA–Ballabhgarh · viaduct and station works",
+      "awarded": "2014-12-22",
+      "crore": 197.78,
+      "source": "2015",
+      "page": 14
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-03",
+      "contractor": "Arvind Techno Engineers",
+      "scope": "Yamuna crossing · bridge works",
+      "awarded": "2011-09-23",
+      "crore": 46.53,
+      "source": "2015",
+      "page": 2
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-04",
+      "contractor": "CEC–CICI JV",
+      "scope": "Azadpur · tunnels, underground station and ramps towards Mukundpur and Shalimar Bagh",
+      "awarded": "2011-12-29",
+      "crore": 416.8,
+      "source": "2015",
+      "page": 2
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-12",
+      "contractor": "JMC–CHEC JV",
+      "scope": "Krishna Nagar–Gokulpuri · viaduct and six stations",
+      "awarded": "2012-04-11",
+      "crore": 398.34,
+      "source": "2015",
+      "page": 4
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-17",
+      "contractor": "Larsen & Toubro",
+      "scope": "Moti Bagh–Delhi Cantt · viaduct and three stations",
+      "awarded": "2012-04-20",
+      "crore": 266.41,
+      "source": "2015",
+      "page": 5
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-18",
+      "contractor": "FEMC–Pratibha JV",
+      "scope": "Bhikaji Cama Place, Sarojini Nagar, INA and South Extension · tunnels and stations",
+      "awarded": "2012-06-19",
+      "crore": 1089.59,
+      "source": "2015",
+      "page": 5
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-19R",
+      "contractor": "S. P. Singla Constructions",
+      "scope": "Hazrat Nizamuddin–Mayur Vihar I · viaduct and ramp excluding the river bridge",
+      "awarded": "2012-07-26",
+      "crore": 74.97,
+      "source": "2015",
+      "page": 5
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-20",
+      "contractor": "J. Kumar–CRTG JV",
+      "scope": "Naraina Vihar · tunnel, ramp and station",
+      "awarded": "2012-07-12",
+      "crore": 374.07,
+      "source": "2015",
+      "page": 5
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-24",
+      "contractor": "J. Kumar–CRTG JV",
+      "scope": "Lajpat Nagar–Hazrat Nizamuddin · tunnel, ramp and four stations",
+      "awarded": "2012-07-16",
+      "crore": 1010.84,
+      "source": "2015",
+      "page": 6
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-26R",
+      "contractor": "ITD–ITD Cementation JV",
+      "scope": "Mayur Vihar–Karkarduma · viaduct and eight stations",
+      "awarded": "2012-11-09",
+      "crore": 545.99,
+      "source": "2015",
+      "page": 6
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-30",
+      "contractor": "Hindustan Construction Company",
+      "scope": "Shalimar Bagh and Netaji Subhash Place · tunnels and stations",
+      "awarded": "2012-10-22",
+      "crore": 372.97,
+      "source": "2015",
+      "page": 7
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-41",
+      "contractor": "Arvind Techno–Globe JV",
+      "scope": "Johri Enclave and Shiv Vihar · viaduct and station works",
+      "awarded": "2013-05-15",
+      "crore": 115.53,
+      "source": "2015",
+      "page": 9
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-125R2",
+      "contractor": "Pragati Construction Consultants",
+      "scope": "Trilokpuri–Mayur Vihar Pocket 1 · 288 m viaduct",
+      "awarded": "2019-12-02",
+      "crore": 20.59,
+      "source": "2019",
+      "page": 7
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "DC-02",
+      "contractor": "Longjian–KEC JV",
+      "scope": "Maujpur–Majlis Park · viaduct, Yamuna bridge and eight stations",
+      "awarded": "2019-12-20",
+      "crore": 1080.0,
+      "source": "2019",
+      "page": 7
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "DC-11",
+      "contractor": "Lisha Engineers",
+      "scope": "Maujpur–Majlis Park · finishing and roofs at eight stations",
+      "awarded": "2021-06-08",
+      "crore": 78.65,
+      "source": "2021",
+      "page": 3
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-08",
+      "contractor": "S. P. Singla Construction",
+      "scope": "Kalindi Kunj · Yamuna bridge works",
+      "awarded": "2012-01-31",
+      "crore": 42.87,
+      "source": "2015",
+      "page": 3
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-15",
+      "contractor": "Afcons Infrastructure",
+      "scope": "Jamia Nagar and Okhla Vihar area · viaduct and six stations",
+      "awarded": "2012-05-09",
+      "crore": 371.35,
+      "source": "2015",
+      "page": 5
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-23",
+      "contractor": "FEMC–Pratibha JV",
+      "scope": "Hauz Khas–Kalkaji · tunnels, ramp and underground stations",
+      "awarded": "2012-11-01",
+      "crore": 1139.49,
+      "source": "2015",
+      "page": 6
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-27",
+      "contractor": "Larsen & Toubro–SUCG JV",
+      "scope": "Shankar Vihar ramp and Hauz Khas area · tunnelling and station works",
+      "awarded": "2012-11-01",
+      "crore": 1252.6,
+      "source": "2015",
+      "page": 6
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-29",
+      "contractor": "Afcons Infrastructure",
+      "scope": "Sadar Bazar and Shankar Vihar · ramp, viaduct and stations",
+      "awarded": "2012-09-03",
+      "crore": 137.97,
+      "source": "2015",
+      "page": 6
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DC-01",
+      "contractor": "CCECC–KEC JV",
+      "scope": "Keshopur–North Pitampura · original elevated works and ten stations",
+      "awarded": "2019-11-08",
+      "crore": 954.87,
+      "source": "2019",
+      "page": 7,
+      "note": "Part of this scope overlaps DC-01A. Values should not be added."
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DC-01A",
+      "contractor": "H.G. Infra Engineering",
+      "scope": "Keshopur–Mangolpuri · two viaduct stretches and four stations",
+      "awarded": "2023-01-13",
+      "crore": 412.11,
+      "source": "2023",
+      "page": 1
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DC-05",
+      "contractor": "Afcons Infrastructure",
+      "scope": "Derawal Nagar–R.K. Ashram Marg · twin tunnels and six stations",
+      "awarded": "2022-01-14",
+      "crore": 2481.5,
+      "source": "2022",
+      "page": 1
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DC-10A-R",
+      "contractor": "URC Construction",
+      "scope": "Keshopur–Deepali Chowk · finishes, roofs and footbridges at seven stations",
+      "awarded": "2021-08-12",
+      "crore": 97.5,
+      "source": "2021",
+      "page": 5
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DC-10B-R",
+      "contractor": "Sam (India) Builtwell",
+      "scope": "Madhuban Chowk–Ashok Vihar · finishes, roofs and footbridges at eight stations",
+      "awarded": "2021-08-12",
+      "crore": 100.29,
+      "source": "2021",
+      "page": 5
+    },
+    {
+      "line": "metros/delhi/grey-line",
+      "package": "CC-50",
+      "contractor": "ITD Cementation India",
+      "scope": "Dwarka–Najafgarh · original elevated viaduct and station award",
+      "awarded": "2013-09-06",
+      "crore": 132.9,
+      "source": "2015",
+      "page": 10
+    },
+    {
+      "line": "metros/delhi/grey-line",
+      "package": "CC-66",
+      "contractor": "Hindustan Construction Company",
+      "scope": "Dwarka–Najafgarh · underground works and Municipal Corporation station",
+      "awarded": "2014-04-11",
+      "crore": 299.91,
+      "source": "2015",
+      "page": 13
+    },
+    {
+      "line": "metros/delhi/grey-line",
+      "package": "CC-126",
+      "contractor": "STEC–SUCGIN JV",
+      "scope": "Dhansa Bus Stand extension · twin tunnels and station",
+      "awarded": "2017-10-12",
+      "crore": 334.99,
+      "source": "2017",
+      "page": 7
+    },
+    {
+      "line": "metros/delhi/airport-express-line",
+      "package": "AMEL-C3",
+      "contractor": "Afcons Infrastructure",
+      "scope": "Airport area · cut-and-cover tunnel, ramps and underground station",
+      "awarded": null,
+      "crore": null,
+      "source": "afcons",
+      "page": null,
+      "note": "Afcons annual report 2009–10. Award date and value unverified."
+    },
+    {
+      "line": "metros/delhi/airport-express-line",
+      "package": "CC-127",
+      "contractor": "YFC–MBZ JV",
+      "scope": "Dwarka Sector 21–ECC Centre · twin box tunnel and station",
+      "awarded": "2017-12-11",
+      "crore": 302.59,
+      "source": "2017",
+      "page": 7
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DC-08",
+      "contractor": "J. Kumar",
+      "scope": "Aerocity–Kishangarh · twin tunnels and four stations",
+      "awarded": "2022-03-09",
+      "crore": 1611.74,
+      "source": "2022",
+      "page": 1
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DC-09",
+      "contractor": "Larsen & Toubro",
+      "scope": "Chhattarpur–Neb Sarai · tunnels, ramp and four stations",
+      "awarded": "2022-03-08",
+      "crore": 1737.0,
+      "source": "2022",
+      "page": 1
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DC-04",
+      "contractor": "YFC Projects",
+      "scope": "Sangam Vihar–Saket G · double-deck structure, ramps and four stations",
+      "awarded": "2019-12-20",
+      "crore": 726.08,
+      "source": "2019",
+      "page": 8
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DC-07",
+      "contractor": "Afcons Infrastructure",
+      "scope": "Maa Anandmayee Marg–Tughlakabad · tunnels and three stations with Sarita Vihar depot link",
+      "awarded": "2022-01-13",
+      "crore": 1669.2,
+      "source": "2022",
+      "page": 1
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DC-04BR",
+      "contractor": "HMM Infra",
+      "scope": "Mandir Marg and Ambedkar Nagar · three steel spans",
+      "awarded": "2022-11-09",
+      "crore": 24.82,
+      "source": "2022",
+      "page": 10
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DC-08A",
+      "contractor": "SSSS Constructions",
+      "scope": "Aerocity–Kishangarh · finishes at four underground stations",
+      "awarded": "2025-03-26",
+      "crore": 67.73,
+      "source": "2025",
+      "page": 3
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DC-09A",
+      "contractor": "Himcon Engineers India",
+      "scope": "Chhattarpur–Neb Sarai · finishes at four underground stations",
+      "awarded": "2025-01-07",
+      "crore": 61.29,
+      "source": "2025",
+      "page": 1
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DC-07A",
+      "contractor": "Godrej & Boyce Manufacturing",
+      "scope": "Maa Anandmayee Marg–Tughlakabad · finishes at three underground stations",
+      "awarded": "2025-04-01",
+      "crore": 49.99,
+      "source": "2025",
+      "page": 4
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DC-29",
+      "contractor": "M I A Construction",
+      "scope": "Sangam Vihar–Saket G · finishing and roofing at four elevated stations",
+      "awarded": "2025-09-09",
+      "crore": 68.19,
+      "source": "2025",
+      "page": 12
+    },
+    {
+      "line": "metros/delhi/golden-11-line",
+      "package": "D2C-02",
+      "contractor": "Rail Vikas Nigam Limited",
+      "scope": "Pushp Vihar–Lajpat Nagar · 7.298 km viaduct, platforms and steel structures for seven stations",
+      "awarded": "2025-07-14",
+      "crore": 447.42,
+      "source": "2025",
+      "page": 7
+    }
+  ]
+}

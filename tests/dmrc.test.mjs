@@ -93,3 +93,27 @@ test("line archives combine to the full network without changing geometry or sta
     assert.equal(f.properties.Interchange.split(" · ").length, 2);
   }
 });
+
+test("DMRC contract records have line links and traceable evidence", () => {
+  const { contracts, sources } = read("contracts");
+  const paths = new Set(lines.map(([slug]) => "metros/delhi/" + slug + "-line"));
+  assert.deepEqual(new Set(contracts.map((c) => c.line)), paths);
+  const codes = new Set();
+  for (const c of contracts) {
+    assert.ok(c.contractor && c.scope);
+    assert.equal(new URL(sources[c.source]).protocol, "https:");
+    if (c.package) {
+      assert.ok(!codes.has(c.package), c.package);
+      codes.add(c.package);
+    }
+    if (c.page) {
+      assert.ok(c.package && Number.isInteger(c.page) && c.page > 0);
+      assert.ok(c.crore > 0);
+      assert.equal(new Date(c.awarded).toISOString().slice(0, 10), c.awarded);
+    } else {
+      assert.ok(c.note);
+      assert.equal(c.awarded, null);
+      assert.equal(c.crore, null);
+    }
+  }
+});
