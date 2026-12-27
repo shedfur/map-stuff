@@ -1,0 +1,229 @@
+{
+  "verified": "2026-12-27",
+  "officialKm": 508.17,
+  "overview": "https://nhsrcl.in/project-overview.aspx",
+  "technical": "https://nhsrcl.in/technical-details.aspx",
+  "kmz": "https://nhsrcl.in/Uploads/TechnicalDetails/EN/KMZ-MAHSR(centre_line_,_station_,_maintenance_depot_,_depot)_20210803_Horizontal_alignment_data200m06.kmz",
+  "chainage": "https://nhsrcl.in/project/project-status",
+  "report": "https://www.jttri.or.jp/dayori_16.pdf#page=62",
+  "lengthSource": "https://nhsrcl.in/index.php/en/media/press-release/media-brief-completion-75-kms-pier-work-mahsr-corridor",
+  "progress": "https://www.nhsrcl.in/en/media/press-release/mumbai-ahmedabad-high-speed-rail-advancing-indias-rail-modernisation",
+  "limits": [
+    -0.255,
+    0.773,
+    21.15,
+    156.6,
+    393.7,
+    401.898,
+    489.467,
+    507.6,
+    509.726
+  ],
+  "civil": [
+    {
+      "code": "C-1",
+      "name": "Mumbai BKC",
+      "builder": "MEIL–HCC JV",
+      "month": "2023-03",
+      "crore": 3681,
+      "stations": [
+        "Mumbai BKC"
+      ],
+      "scope": "Underground terminus at Bandra Kurla Complex and tunnel boring machine retrieval shaft. Megha Engineering & Infrastructures and Hindustan Construction Company.",
+      "source": "https://www.hccindia.com/uploads/pressreleases/0_63520400_1678787055_PR_-_Bullet_Train_station.pdf#page=1"
+    },
+    {
+      "code": "C-2",
+      "name": "BKC to Shilphata",
+      "builder": "Afcons Infrastructure",
+      "month": "2023-05",
+      "crore": 6397,
+      "stations": [],
+      "scope": "Twin-track tunnel with a 7 km undersea section beneath Thane Creek.",
+      "source": "https://nhsrcl.in/en/media/press-release/nhsrcl-signs-contract-construction-21-km-long-tunnel-including-indias-first-7"
+    },
+    {
+      "code": "C-3",
+      "name": "Shilphata to Zaroli",
+      "builder": "Larsen & Toubro",
+      "month": "2023-07",
+      "crore": 15697,
+      "stations": [
+        "Thane",
+        "Virar",
+        "Boisar"
+      ],
+      "scope": "Viaducts, mountain tunnels, Vaitarna crossing and three stations in Maharashtra.",
+      "source": "https://www.larsentoubro.com/media/48586/2023-07-21-lt-construction-secures-mega-order-for-its-heavy-civil-infrastructure-business.pdf#page=1"
+    },
+    {
+      "code": "C-4",
+      "name": "Zaroli to Vadodara",
+      "builder": "Larsen & Toubro",
+      "month": "2020-11",
+      "crore": 24985,
+      "stations": [
+        "Vapi",
+        "Bilimora",
+        "Surat",
+        "Bharuch"
+      ],
+      "scope": "Four stations, the Surat depot and structures through Dadra and Nagar Haveli and Gujarat.",
+      "source": "https://nhsrcl.in/index.php/en/media/blog/nhsrcl-awarded-indias-largest-infrastructure-contract-35-days"
+    },
+    {
+      "code": "C-5",
+      "name": "Vadodara station",
+      "builder": "Larsen & Toubro",
+      "month": "2022-01",
+      "crore": 2461,
+      "stations": [
+        "Vadodara"
+      ],
+      "scope": "Station, viaducts and bridges alongside the existing railway at Vadodara.",
+      "source": "https://www.larsentoubro.com/media/46101/2022-01-10-lt-construction-awarded-significant-contract-for-its-heavy-civil-infrastructure-business.pdf#page=1"
+    },
+    {
+      "code": "C-6",
+      "name": "Vadodara to Ahmedabad",
+      "builder": "Larsen & Toubro",
+      "month": "2020-11",
+      "crore": 7289,
+      "stations": [
+        "Anand/Nadiad"
+      ],
+      "scope": "Viaducts, river bridges, maintenance facilities and the Anand/Nadiad station.",
+      "source": "https://nhsrcl.in/en/media/press-release/nhsrcl-signs-second-contract-agreement-88-km-viaduct-construction-mumbai"
+    },
+    {
+      "code": "C-7",
+      "name": "Ahmedabad to Sabarmati",
+      "builder": "IRCON–Dineshchandra R. Agrawal Infracon JV",
+      "month": "2021-11",
+      "crore": 3429,
+      "stations": [
+        "Ahmedabad",
+        "Sabarmati"
+      ],
+      "scope": "Ahmedabad and Sabarmati stations, viaducts and crossing bridges. IRCON reports the end at km 507.599.",
+      "source": "https://www.ircon.org/images/file/cosecy/SEIntimation04102023Signed.pdf#page=23"
+    },
+    {
+      "code": "C-8",
+      "name": "Sabarmati depot approach",
+      "builder": "SCC–VRS JV",
+      "month": "2022-03",
+      "crore": 307,
+      "stations": [],
+      "scope": "Depot site works, drainage and inspection facilities. Only the approach through km 508.0 is mapped.",
+      "source": "https://www.jttri.or.jp/dayori_16.pdf#page=62"
+    }
+  ],
+  "contracts": [
+    {
+      "group": "Track",
+      "code": "T-1",
+      "builder": "Larsen & Toubro",
+      "scope": "Mumbai BKC to the Maharashtra border",
+      "sections": [
+        1,
+        2,
+        3
+      ],
+      "source": "https://nhsrcl.in/en/media/press-release/nhsrcl-signs-agreement-track-related-works-mumbai-ahmedabad-bullet-train"
+    },
+    {
+      "group": "Track",
+      "code": "T-2",
+      "builder": "IRCON International",
+      "scope": "Zaroli to Vadodara",
+      "sections": [
+        4
+      ],
+      "source": "https://nhsrcl.in/index.php/en/media/press-release/nhsrcl-signs-first-agreement-design-supply-and-construction-track-and-track",
+      "crore": 5143
+    },
+    {
+      "group": "Track",
+      "code": "T-3",
+      "builder": "Larsen & Toubro",
+      "scope": "Vadodara to the Sabarmati depot",
+      "sections": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "source": "https://nhsrcl.in/index.php/ja/media/press-release/nhsrcl-awards-second-contract-design-supply-and-construction-track-and-track",
+      "crore": 3141
+    },
+    {
+      "group": "Bridges",
+      "code": "P-1(B)",
+      "builder": "M.G. Contractors",
+      "scope": "Special bridges between Zaroli and Vadodara",
+      "sections": [
+        4
+      ],
+      "source": "https://nhsrcl.in/active-tender.aspx?tab=tab3",
+      "crore": 549.67
+    },
+    {
+      "group": "Bridges",
+      "code": "P-1(C)",
+      "builder": "M.G. Contractors",
+      "scope": "Special bridges between Vadodara and Ahmedabad",
+      "sections": [
+        6
+      ],
+      "source": "https://nhsrcl.in/active-tender.aspx?tab=tab3",
+      "crore": 261.25
+    },
+    {
+      "group": "Bridges",
+      "code": "P-4(X) / P-4(Y)",
+      "builder": "L&T–IHI Consortium",
+      "scope": "Steel truss fabrication and transport for 33 bridges",
+      "sections": [],
+      "source": "https://nhsrcl.in/en/tender/mahsr-p-4x-and-mahsr-p-4y"
+    },
+    {
+      "group": "Depots",
+      "code": "D-1",
+      "builder": "Dineshchandra–DMRC JV",
+      "scope": "Thane rolling stock depot",
+      "sections": [
+        3
+      ],
+      "source": "https://nhsrcl.in/gu/tenders/awarded-tenders?page=0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C1",
+      "crore": 945
+    },
+    {
+      "group": "Depots",
+      "code": "D-2",
+      "builder": "Sojitz–L&T Consortium",
+      "scope": "Sabarmati workshop and inspection facilities",
+      "sections": [
+        8
+      ],
+      "source": "https://nhsrcl.in/active-tender.aspx?tab=tab3"
+    },
+    {
+      "group": "Electrical",
+      "code": "EW-1",
+      "builder": "Sojitz–L&T Consortium",
+      "scope": "Corridor electrification, traction power and substations",
+      "sections": [],
+      "source": "https://nhsrcl.in/en/media/press-release/media-brief-contract-agreement-signed-electrification-works-bullet-train"
+    },
+    {
+      "group": "Systems consulting",
+      "code": "PMC-ST/2025/14",
+      "builder": "SYSTRA–DB Engineering & Consulting JV",
+      "scope": "Project management for signalling, telecom, SCADA and ticketing",
+      "sections": [],
+      "source": "https://nhsrcl.in/active-tender.aspx?tab=tab3",
+      "crore": 612.13
+    }
+  ]
+}

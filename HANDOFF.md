@@ -1,6 +1,6 @@
-# Atlas checkpoint · 26 December 2026
+# Atlas checkpoint · 27 December 2026
 
-The current development dataset combines Delhi–Mumbai, UPEIDA and Delhi Metro. Open /upeida for the collection and /expressway/ganga for an example package view. The researched database must stay separate from sample seeds and destructive DME replacement. The Atlas implementation was pushed to main. Inspect Git before editing.
+The current development dataset combines Delhi–Mumbai, UPEIDA, Delhi Metro and Mumbai–Ahmedabad high-speed rail. Open /upeida for the collection and /expressway/ganga for an example package view. The researched database must stay separate from sample seeds and destructive DME replacement. The Atlas implementation was pushed to main. Inspect Git before editing.
 
 Five UPEIDA alignments have 33 approximate package splits. Eight proposals have location references only. For future work prioritize verified DPR or survey alignments for these links, then replace their references through reviewed revisions. Confirm official opening or construction dates independently of tender awards.
 
@@ -12,7 +12,7 @@ Expressway marker preference updated on 26 December. Omit junction markers. The 
 
 The map now has a responsive India zoom-out limit. Verified desktop and mobile zoom controls, resize and a shared URL below the limit. Tests and lint passed.
 
-Delhi Metro is available at /metros/delhi. The local demo has 15 projects and 150 layers including 55 DMRC layers. See the metro skill for sources, generation and checks. The line directory includes 10 active lines and two Golden lines. The full archive includes 271 operating station entries plus 80 non-operating markers. Use the Stations tab or search for an interchange. Repeat import inserted no duplicates. The sample Delhi project conflicts with this dataset.
+Delhi Metro is available at /metros/delhi. The current snapshot has 16 projects and 158 layers including 55 DMRC layers. See the metro skill for sources, generation and checks. The line directory includes 10 active lines and two Golden lines. The full archive includes 271 operating station entries plus 80 non-operating markers. Use the Stations tab or search for an interchange. Repeat import inserted no duplicates. The sample Delhi project conflicts with this dataset.
 
 Watch for passenger opening notices for Soorghat and Krishna Park Extension to Deepali Chowk. The expansion geometry is indicative. Replace estimates with verified track data when available. The local application was tested on desktop and mobile. No deployment was performed.
 
@@ -29,3 +29,29 @@ Local checks passed npm test, lint and an isolated production build on Node 22. 
 Local MongoDB and the development server started on ports 27018 and 3000. Chromium confirmed 54 contracts, DC-05 filtering and CC-87 search against the local app. Lint, tests and TypeScript passed. Recheck services before resuming.
 
 The hosted Metro page lacked the contractor viewer despite the Atlas records. Added the Contractors tab label, an Explore preview of firms on network and line pages, and a link from selected metro routes. Check /metros/delhi?contract=all after deploying.
+
+Local Metro navigation now attaches contractors to individual lines using the existing MongoDB line keys. The network directory lists lines only. A single selected line shows firms and package IDs, while mixed selections require choosing a route. Search results identify the line. Lint and tests passed. Chromium at 1250 and 375 pixels verified no network Contractors tab, eight Magenta firms via title and map clicks, and three Magenta Afcons awards. These latest viewer changes are local only.
+
+Local UI overhaul implemented from docs/atlas-redesign.md. The map opens full width with category menus, mobile Browse, search, filters, sharing, compare and contextual detail cards. Verified local desktop and mobile interactions, station and package search, filter sharing, comparison, selection history, production build, type checks, lint and tests. The new viewer remains local. Improvements still open include retaining exact camera across full route navigations, verifying order across disconnected station sections and a large synthetic catalog review.
+
+## Delhi Metro contracts by work type and route
+
+The current local viewer replaces the earlier contractor previews and tab. It groups awards into eight disciplines on each line and orders them by their first mapped location in data/dmrc-contract-order.json. Shared packages appear on every confirmed line. Unlocated work comes last within each discipline. Original values cover the whole award. The metro skill now covers this workflow.
+
+The research file contains 366 line-linked records, including the original 54, and 46 additional unassigned awards. The local publisher inserted 312 new records and verified 366 in atlas_demo. The CSV at /api/dmrc-contracts exports the bundled 412 records once each, including unassigned work. No remote database publication or deployment for this change.
+
+Chromium compared awardee names and counts across all 12 local lines, checked mobile filtering at 375 pixels, the DC-06 deep link, shared TRAIN-OPS-03/2023 search and CSV totals. Tests cover duplicate positions, deterministic ordering, categories and source links. npm test, skill discovery, lint, TypeScript and git diff --check passed.
+
+Coverage is partial. Reviewed selected entries from registers covering 2011–19, 2021–25 and February and March 2026, plus the major contractors list, the DC-06 certificate and the Afcons report. Next reconcile original Phase I and II packages, the 2020 annual register, other 2026 periods and remaining rows including property lots, amendments and specialist departments. Check dated route changes, particularly the Inderlok extension attributed to Line 5 in the D2C-06 award, against the current map. Review the 46 unassigned awards for line-specific evidence. Do not infer completeness from the browser tests.
+
+## Mumbai–Ahmedabad high-speed rail
+
+Added /high-speed-rail/mahsr and /mahsr.kmz. Use the new atlas-high-speed-rail skill for sources, extraction and checks. The official 2021 NHSRCL drawing replaces the exploratory OSM trace. It supplies 12 station references and eight continuous civil sections, with only partial C-1 and C-8 coverage. Geometry measures 509.54 km using the atlas distance routine. Published corridor length is 508.17 km. Ten additional contract records are grouped by work type and displayed without duplicating geometry. Sources include the JTTRI contract summary and NHSRCL records. Old authority permalinks route to current archives in the viewer and generated KMZ.
+
+The additive local import inserted 18 records including the category and repeated with zero inserts. MongoDB restarted on port 27018 and the dev app responded on port 3000. Verified desktop Surat marker selection, station and contractor search, mobile menu, downloadable KMZ, Delhi Metro and DME cards. Full tests, skill discovery, snapshot check, lint, TypeScript, isolated production build and git diff --check passed. The working tree includes the previous local redesign and DMRC work. No remote publish or deployment.
+
+Next obtain a revised mainline drawing for the terminal limits and reconcile specialist awards against the complete procurement register. Check exact commencement dates separately from signing months. The earlier local publication script for remote Atlas still covers the original datasets only.
+
+## Release checkpoint
+
+The main branch release includes the local viewer redesign, Delhi contract expansion, MAHSR and its archive, and the refreshed 16-project fallback. GitHub main matched the local base before staging. Verify the deployment for the pushed revision and compare the live and fallback catalog before treating the release as a database update.

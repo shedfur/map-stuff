@@ -142,3 +142,9 @@ Run `node --experimental-strip-types scripts/dmrc.mjs --check` for in-memory val
 ### Public map availability
 
 Production reads MongoDB first. If the catalog read fails, the public viewer shows a read-only snapshot of Delhi–Mumbai, UPEIDA and Delhi Metro. The snapshot excludes later admin edits. Admin access to data requires MongoDB. Check `/api/atlas?live=1` to test the database directly. Run `node scripts/snapshot.mjs` after updating research and commit the regenerated `data/public-atlas.json`.
+
+## Mumbai–Ahmedabad High-Speed Rail
+
+Open [MAHSR](http://localhost:3000/high-speed-rail/mahsr) or download the [map archive](public/mahsr.kmz). The [high-speed rail skill](skills/atlas-high-speed-rail/SKILL.md) documents extraction, regeneration and local import. The [NHSRCL overview](https://nhsrcl.in/project-overview.aspx) describes the 12 stations and three depots. The [2021 alignment drawing](https://nhsrcl.in/technical-details.aspx) supplies the design centreline and approximate station locations. The drawing covers chainage 0–508 km. The outer ends of C-1 and C-8 extend beyond it. The measured polyline length differs from the published 508.17 km because the atlas measures geographic coordinates independently of engineering chainage.
+
+Civil packages follow the [JTTRI contract table](https://www.jttri.or.jp/dayori_16.pdf#page=62) and NHSRCL chainages. The package months and rounded contract values are historical estimates. The timeline uses award months as a proxy for entry into the construction stage. No commercial opening is inferred. Other recorded awards cover track, special bridges, rolling stock depots, electrification and systems consultancy. This is a selection from the [awarded tenders archive](https://nhsrcl.in/active-tender.aspx?tab=tab3). Shared work adds no extra map distance.

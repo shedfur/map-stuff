@@ -1,4 +1,6 @@
 import mongoose from "mongoose";
+import { lineAwards } from "./metroContracts.mjs";
+import directions from "../../../data/dmrc-contract-order.json";
 import awards from "../../../data/dmrc-contracts.json";
 import snapshot from "../../../data/public-atlas.json";
 import { catalog } from "./catalog.mjs";
@@ -10,6 +12,14 @@ const bundled = awards.contracts.map(({ source, ...row }) => ({
   ...row,
   sourceUrl: awards.sources[source],
 }));
+
+function linkContracts(components, rows) {
+  return components.map((line) =>
+    line.project === "metros/delhi"
+      ? { ...line, contracts: lineAwards(rows, line._id, directions[line._id]) }
+      : line,
+  );
+}
 
 export async function readPublicCatalog({ includeContracts = false } = {}) {
   try {
@@ -34,6 +44,8 @@ export async function readPublicCatalog({ includeContracts = false } = {}) {
               line: 1,
               package: 1,
               contractor: 1,
+              category: 1,
+              otherLines: 1,
               scope: 1,
               awarded: 1,
               crore: 1,
@@ -45,7 +57,10 @@ export async function readPublicCatalog({ includeContracts = false } = {}) {
         )
         .sort({ line: 1, awarded: 1 })
         .toArray();
-      data.contracts = rows.length ? rows : bundled;
+      data.components = linkContracts(
+        data.components,
+        rows.length ? rows : bundled,
+      );
     }
     return data;
   } catch (error) {
@@ -55,9 +70,16 @@ export async function readPublicCatalog({ includeContracts = false } = {}) {
       ({ geojson, stationsGeojson, stations, ...metadata }) => metadata,
     );
     return {
-      ...catalog([], snapshot.projects, snapshot.components, layers, []),
+      ...catalog(
+        [],
+        snapshot.projects,
+        includeContracts
+          ? linkContracts(snapshot.components, bundled)
+          : snapshot.components,
+        layers,
+        [],
+      ),
       snapshot: true,
-      contracts: includeContracts ? bundled : undefined,
     };
   }
 }

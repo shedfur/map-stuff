@@ -7,7 +7,13 @@
     "2022": "https://backend.delhimetrorail.com/documents/3664/LIST_OF_CONTRACTS_AWARDED_FROM_01_01_2022_TO_31_12_2022_1_IKjUz0B_Mb88cRn.pdf",
     "2023": "https://backend.delhimetrorail.com/documents/5345/LIST_OF_CONTRACTS_AWARDED_FROM_01.01.2023_to_31.12.2023_3.pdf",
     "2025": "https://backend.delhimetrorail.com/documents/10351/LIST_OF_CONTRACTS_AWARDED_FROM_01.01.2025_to_31.12.2025.pdf",
-    "afcons": "https://afcons.com/wp-content/uploads/2025/08/Afcons-Annual-Report-2009-2010_0_0_1.pdf"
+    "afcons": "https://afcons.com/wp-content/uploads/2025/08/Afcons-Annual-Report-2009-2010_0_0_1.pdf",
+    "2018": "https://backend.delhimetrorail.com/documents/1246/LIST-OF-CONTRACTS-AWARDED-FROM-DMRC-CONTRACTS-SECTION-FROM_01.01.2018_to_31.12.2018.pdf",
+    "2024": "https://backend.delhimetrorail.com/documents/10350/LIST_OF_CONTRACTS_AWARDED_FROM_01.01.2024_to_31.12.2024.pdf",
+    "202602": "https://backend.delhimetrorail.com/documents/10487/LIST-of-CONTRACTS-AWARDED-FROM-01.02.2026-to-28.02.2026.pdf",
+    "202603": "https://backend.delhimetrorail.com/documents/10633/LIST-CONTRACTS-AWARDED-FROM-01.03.2026-to-28.03.2026.pdf",
+    "major": "https://kiosk.delhimetrorail.com/pages/en/dmrcs-major-contractors",
+    "DC06": "https://backend.delhimetrorail.com/documents/8810/WEC-DC-06.pdf"
   },
   "contracts": [
     {
@@ -553,6 +559,4197 @@
       "crore": 447.42,
       "source": "2025",
       "page": 7
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "MC1A",
+      "contractor": "Kumagai Gumi, Skanska International Civil Engineering, Hindustan Construction and Itochu",
+      "scope": "Vishwa Vidyalaya–ISBT · civil works and ventilation",
+      "awarded": null,
+      "crore": null,
+      "source": "major",
+      "page": null,
+      "category": "Civil",
+      "note": "DMRC major contractors list. Award date and value unavailable."
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "MC1B",
+      "contractor": "Dyckerhoff & Windmann, Shimizu, Larsen & Toubro, Samsung and IRCON",
+      "scope": "ISBT–Central Secretariat · civil works and ventilation",
+      "awarded": null,
+      "crore": null,
+      "source": "major",
+      "page": null,
+      "category": "Civil",
+      "note": "DMRC major contractors list. Award date and value unavailable."
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "RS1",
+      "contractor": "Mitsubishi Corporation, KOROS and Mitsubishi Electric",
+      "scope": "Phase I rail and metro corridors · trains",
+      "awarded": null,
+      "crore": null,
+      "source": "major",
+      "page": null,
+      "category": "Rolling stock",
+      "otherLines": [
+        "metros/delhi/yellow-line"
+      ],
+      "note": "DMRC major contractors list. Award date and value unavailable."
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "SYS1",
+      "contractor": "Alstom Transport India and France, Alcatel Portugal and Sumitomo",
+      "scope": "Phase I rail and metro corridors · signalling and communications",
+      "awarded": null,
+      "crore": null,
+      "source": "major",
+      "page": null,
+      "category": "Signalling & telecom",
+      "otherLines": [
+        "metros/delhi/yellow-line"
+      ],
+      "note": "DMRC major contractors list. Award date and value unavailable."
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "SYS2",
+      "contractor": "IRCON International, Corba and ELIOP",
+      "scope": "Phase I metro corridor · traction and power control",
+      "awarded": null,
+      "crore": null,
+      "source": "major",
+      "page": null,
+      "category": "Electrical & mechanical",
+      "note": "DMRC major contractors list. Award date and value unavailable."
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "SYS4",
+      "contractor": "Alcatel CGA Transport",
+      "scope": "Phase I rail and metro corridors · fare collection",
+      "awarded": null,
+      "crore": null,
+      "source": "major",
+      "page": null,
+      "category": "Signalling & telecom",
+      "otherLines": [
+        "metros/delhi/yellow-line"
+      ],
+      "note": "DMRC major contractors list. Award date and value unavailable."
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "RC-7A",
+      "contractor": "ABB and Best & Crompton Engineering",
+      "scope": "Phase I rail corridor · electrification and power control",
+      "awarded": null,
+      "crore": null,
+      "source": "major",
+      "page": null,
+      "category": "Electrical & mechanical",
+      "note": "DMRC major contractors list. Award date and value unavailable."
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "RC3",
+      "contractor": "IRCON International and MVM Rail",
+      "scope": "Phase I rail corridor · ballastless track",
+      "awarded": null,
+      "crore": null,
+      "source": "major",
+      "page": null,
+      "category": "Track",
+      "note": "DMRC major contractors list. Award date and value unavailable."
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-07B(R)",
+      "contractor": "Canon Fasteners",
+      "scope": "Kashmere Gate · ancillary building",
+      "awarded": "2015-06-18",
+      "crore": 10.06,
+      "source": "2015",
+      "page": 3,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-07C",
+      "contractor": "ABC Builders",
+      "scope": "Lal Quila · ancillary building",
+      "awarded": "2015-05-01",
+      "crore": 2.68,
+      "source": "2015",
+      "page": 3,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-13",
+      "contractor": "H.R. Builders (Engineers & Builders)",
+      "scope": "Vinod Nagar depot · earthworks and boundary",
+      "awarded": "2012-03-12",
+      "crore": 20.6,
+      "source": "2015",
+      "page": 4,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-14",
+      "contractor": "Arvind Techno Engineers Pvt. Ltd.",
+      "scope": "Mukundpur · station, viaduct and depot access",
+      "awarded": "2013-01-02",
+      "crore": 123.4,
+      "source": "2015",
+      "page": 4,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-25",
+      "contractor": "Sadbhav Engineering Limited",
+      "scope": "Mukundpur depot · boundary, culvert and site preparation",
+      "awarded": "2012-06-22",
+      "crore": 33.55,
+      "source": "2015",
+      "page": 6,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-28",
+      "contractor": "L & T Ltd.",
+      "scope": "Shakurpur, Punjabi Bagh and ESI Hospital area · elevated structures",
+      "awarded": "2012-08-31",
+      "crore": 377.42,
+      "source": "2015",
+      "page": 6,
+      "category": "Civil",
+      "note": "The register also names Sadar Bazar and Shankar Vihar under CC-29."
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-32",
+      "contractor": "ITD-ITD Cem JV",
+      "scope": "Palam and IGI Domestic Airport · tunnels and stations",
+      "awarded": "2013-01-16",
+      "crore": 752.0,
+      "source": "2015",
+      "page": 7,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-33",
+      "contractor": "Quality Buildcon Pvt. Ltd",
+      "scope": "Ajronda · depot and workshop",
+      "awarded": "2012-11-08",
+      "crore": 31.02,
+      "source": "2015",
+      "page": 7,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-34",
+      "contractor": "HCC-Samsung JV",
+      "scope": "Janakpuri West–Palam (excluding Palam) · tunnels, three stations and interchange",
+      "awarded": "2013-02-07",
+      "crore": 865.98,
+      "source": "2015",
+      "page": 7,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CC-35",
+      "contractor": "K.R. Anand",
+      "scope": "Badli depot · site preparation",
+      "awarded": "2013-02-19",
+      "crore": 15.48,
+      "source": "2015",
+      "page": 8,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-36",
+      "contractor": "Richa Industries Ltd.",
+      "scope": "Ajronda depot · steel structures",
+      "awarded": "2013-05-07",
+      "crore": 11.3,
+      "source": "2015",
+      "page": 8,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-37",
+      "contractor": "Sam (India) Built Well Pvt. Ltd",
+      "scope": "Mukundpur depot and workshop · civil works",
+      "awarded": "2013-01-14",
+      "crore": 74.67,
+      "source": "2015",
+      "page": 8,
+      "category": "Civil",
+      "note": "The package column lists CC-37. The description says CC-57."
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-38",
+      "contractor": "MBL System JV",
+      "scope": "Kalindi Kunj depot and workshop · civil works",
+      "awarded": "2013-01-16",
+      "crore": 85.23,
+      "source": "2015",
+      "page": 8,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "CC-39",
+      "contractor": "K.R. Anand",
+      "scope": "Bahadurgarh depot · site preparation",
+      "awarded": "2013-01-09",
+      "crore": 15.54,
+      "source": "2015",
+      "page": 9,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-40",
+      "contractor": "KCC-QBPL (JV)",
+      "scope": "Vinod Nagar depot · civil works",
+      "awarded": "2013-02-26",
+      "crore": 111.15,
+      "source": "2015",
+      "page": 9,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-44",
+      "contractor": "D. Thakkar Construction Ltd.",
+      "scope": "Mukundpur depot · road underpass",
+      "awarded": "2013-07-25",
+      "crore": 7.6,
+      "source": "2015",
+      "page": 9,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-52",
+      "contractor": "Jindal Buildsys Ltd.",
+      "scope": "Shakurpur–Moti Bagh · steel roofs for eight stations",
+      "awarded": "2013-11-01",
+      "crore": 18.72,
+      "source": "2015",
+      "page": 10,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-53",
+      "contractor": "DBM Geotechnics & Construction Pvt. Ltd",
+      "scope": "Mukundpur depot · piling",
+      "awarded": "2013-08-19",
+      "crore": 16.58,
+      "source": "2015",
+      "page": 11,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "CC-57",
+      "contractor": "Sadbhav Engineering Limited",
+      "scope": "Bahadurgarh depot · civil works",
+      "awarded": "2013-12-05",
+      "crore": 50.96,
+      "source": "2015",
+      "page": 11,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-58",
+      "contractor": "Richa Industries Limited",
+      "scope": "Mukundpur depot · steel buildings",
+      "awarded": "2014-09-18",
+      "crore": 19.96,
+      "source": "2015",
+      "page": 11,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-59",
+      "contractor": "Fedders Lloyd Corporation Ltd",
+      "scope": "Kalindi Kunj depot · steel buildings",
+      "awarded": "2014-05-30",
+      "crore": 34.22,
+      "source": "2015",
+      "page": 11,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "CC-61",
+      "contractor": "Modern Prefab Systems Pvt. Ltd",
+      "scope": "Bahadurgarh depot · steel structures",
+      "awarded": "2014-05-06",
+      "crore": 10.96,
+      "source": "2015",
+      "page": 12,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-62",
+      "contractor": "Modern Prefab Systems Pvt. Ltd",
+      "scope": "Karkarduma Court–Gokulpuri · seven station roofs",
+      "awarded": "2014-02-21",
+      "crore": 16.17,
+      "source": "2015",
+      "page": 12,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-64R",
+      "contractor": "Vijay Nirman Company Pvt. Ltd",
+      "scope": "Karkarduma Court and Maujpur · stations and viaduct",
+      "awarded": "2014-04-30",
+      "crore": 119.47,
+      "source": "2015",
+      "page": 12,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-65",
+      "contractor": "Pioneer Fabricators (P) Ltd",
+      "scope": "Sarai–YMCA · steel structures for nine stations",
+      "awarded": "2014-03-06",
+      "crore": 23.79,
+      "source": "2015",
+      "page": 12,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-68",
+      "contractor": "Kumar Marble Udyog – Quality Buildcon Private Limited - JV",
+      "scope": "NHPC Chowk and Mewala Maharajpur · station finishes and services",
+      "awarded": "2014-04-02",
+      "crore": 16.04,
+      "source": "2015",
+      "page": 13,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-73",
+      "contractor": "Sharma Kalypso Pvt. Ltd",
+      "scope": "Sarai, Sector 27A and Badkhal Mor · station finishes and services",
+      "awarded": "2014-04-25",
+      "crore": 26.1,
+      "source": "2015",
+      "page": 14,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/grey-line",
+      "package": "CC-76",
+      "contractor": "Pioneer Fabricators (P) Ltd.",
+      "scope": "Mundka–Bahadurgarh and Dwarka–Najafgarh · steel structures",
+      "awarded": "2014-12-03",
+      "crore": 18.24,
+      "source": "2015",
+      "page": 14,
+      "category": "Civil",
+      "otherLines": [
+        "metros/delhi/green-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-79R",
+      "contractor": "Quality Buildcon Pvt. Ltd.",
+      "scope": "Okhla Phase III · elevated station and services",
+      "awarded": "2014-10-10",
+      "crore": 76.04,
+      "source": "2015",
+      "page": 14,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-82",
+      "contractor": "S P Singla Constructions Pvt. Ltd.",
+      "scope": "Botanical Garden–Yamuna · viaduct and two stations",
+      "awarded": "2014-11-14",
+      "crore": 184.87,
+      "source": "2015",
+      "page": 15,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-83",
+      "contractor": "Era Buildsys Limited",
+      "scope": "Mayur Vihar I–Shiv Vihar · ten station roofs",
+      "awarded": "2014-09-19",
+      "crore": 24.05,
+      "source": "2015",
+      "page": 15,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-86R",
+      "contractor": "CICO- YFC (Joint Venture)",
+      "scope": "Vinod Nagar · double-deck stabling yard and ramps",
+      "awarded": "2015-01-16",
+      "crore": 145.71,
+      "source": "2015",
+      "page": 16,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-90",
+      "contractor": "Afcons Infrastructure Ltd.",
+      "scope": "Jasola Vihar · elevated stabling line and utilities",
+      "awarded": "2015-01-19",
+      "crore": 184.38,
+      "source": "2015",
+      "page": 16,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-92",
+      "contractor": "Modern Prefab Systems Pvt. Ltd.",
+      "scope": "Kalindi Kunj–Sadar Bazar · eight station roofs",
+      "awarded": "2014-12-08",
+      "crore": 14.47,
+      "source": "2015",
+      "page": 17,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CC-93",
+      "contractor": "JRC Grid Engineers Pvt. Ltd.",
+      "scope": "Badli depot · access and drainage works",
+      "awarded": "2015-02-02",
+      "crore": 92.8,
+      "source": "2015",
+      "page": 17,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-97",
+      "contractor": "Modern Prefab Systems Pvt. Ltd.",
+      "scope": "Vinod Nagar depot · steel buildings",
+      "awarded": "2015-03-10",
+      "crore": 15.78,
+      "source": "2015",
+      "page": 18,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-98",
+      "contractor": "Raunaq International Limited",
+      "scope": "Janakpuri West–Kalindi Kunj depot · water supply",
+      "awarded": "2015-06-01",
+      "crore": 25.66,
+      "source": "2015",
+      "page": 18,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-99",
+      "contractor": "K. R. Anand",
+      "scope": "Kalindi Kunj depot · water supply and electrical works",
+      "awarded": "2015-07-22",
+      "crore": 12.64,
+      "source": "2015",
+      "page": 18,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CT-1A",
+      "contractor": "Ircon International Limited",
+      "scope": "Mukundpur–Lajpat Nagar · main line and Mukundpur depot track",
+      "awarded": "2015-02-17",
+      "crore": 197.67,
+      "source": "2015",
+      "page": 20,
+      "category": "Track"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CT-1B",
+      "contractor": "Consortium of Alstom Transport India Limited and Alstom Transport S.A.",
+      "scope": "Lajpat Nagar–Shiv Vihar · main line and Vinod Nagar depot track",
+      "awarded": "2014-12-15",
+      "crore": 195.58,
+      "source": "2015",
+      "page": 21,
+      "category": "Track"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CT-2R",
+      "contractor": "Kalindee-VNC JV",
+      "scope": "Janakpuri West–Kalindi Kunj and Central Secretariat–Kashmere Gate · track and Kalindi Kunj depot",
+      "awarded": "2014-04-25",
+      "crore": 265.12,
+      "source": "2015",
+      "page": 21,
+      "category": "Track",
+      "otherLines": [
+        "metros/delhi/violet-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CT-4",
+      "contractor": "IRCON International Limited",
+      "scope": "Badarpur–Faridabad and Jahangirpuri–Badli · main line and depot track",
+      "awarded": "2013-09-11",
+      "crore": 71.85,
+      "source": "2015",
+      "page": 21,
+      "category": "Track",
+      "otherLines": [
+        "metros/delhi/yellow-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CT-9",
+      "contractor": "Patil Rail Infrastructure Pvt. Ltd.",
+      "scope": "Faridabad extension · rail fastenings",
+      "awarded": "2014-01-17",
+      "crore": 22.15,
+      "source": "2015",
+      "page": 22,
+      "category": "Track"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "CT-11",
+      "contractor": "Larsen & Toubro Limited",
+      "scope": "Mundka–Bahadurgarh and Dwarka–Najafgarh · track and depots",
+      "awarded": "2015-08-04",
+      "crore": 108.73,
+      "source": "2015",
+      "page": 22,
+      "category": "Track",
+      "otherLines": [
+        "metros/delhi/grey-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CT-13",
+      "contractor": "East Metals AG",
+      "scope": "Botanical Garden, Ballabhgarh, Ghaziabad and Noida extensions · hardened rails",
+      "awarded": "2015-11-02",
+      "crore": 33.96,
+      "source": "2015",
+      "page": 22,
+      "category": "Track",
+      "otherLines": [
+        "metros/delhi/violet-line",
+        "metros/delhi/red-line",
+        "metros/delhi/blue-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CT-15",
+      "contractor": "Patil Rail Infrastructure Pvt. Ltd.",
+      "scope": "Botanical Garden, Ballabhgarh, Ghaziabad and Noida extensions · rail fastenings",
+      "awarded": "2015-11-06",
+      "crore": 46.29,
+      "source": "2015",
+      "page": 22,
+      "category": "Track",
+      "otherLines": [
+        "metros/delhi/violet-line",
+        "metros/delhi/red-line",
+        "metros/delhi/blue-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CT-18",
+      "contractor": "PCM Strescon Overseas Ventures Ltd.",
+      "scope": "Escorts Mujesar–Ballabhgarh · ballastless track",
+      "awarded": "2015-11-17",
+      "crore": 10.37,
+      "source": "2015",
+      "page": 23,
+      "category": "Track"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CT-24",
+      "contractor": "EMRAIL SDN. BHD.- PCM Cement Concrete (Pvt.) Ltd.JV",
+      "scope": "Kalindi Kunj–Botanical Garden · ballastless track",
+      "awarded": "2015-12-08",
+      "crore": 11.28,
+      "source": "2015",
+      "page": 23,
+      "category": "Track"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CS-08-Lot-2",
+      "contractor": "KTK – AIKON Consortium",
+      "scope": "Pink and Magenta lines · half-height platform gates",
+      "awarded": "2015-05-14",
+      "crore": 131.32,
+      "source": "2015",
+      "page": 26,
+      "category": "Signalling & telecom",
+      "otherLines": [
+        "metros/delhi/magenta-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-07D",
+      "contractor": "K. R. Anand",
+      "scope": "Lal Quila · remaining station finishes",
+      "awarded": "2016-02-12",
+      "crore": 8.41,
+      "source": "2017",
+      "page": 1,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-18A(R)",
+      "contractor": "Pawan kumar",
+      "scope": "Bhikaji Cama Place–South Extension · roads, footpaths and drains",
+      "awarded": "2017-05-24",
+      "crore": 8.87,
+      "source": "2017",
+      "page": 1,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-18N",
+      "contractor": "Mody Decora & Stones Pvt. Ltd.",
+      "scope": "Sarojini Nagar · remaining station finishes",
+      "awarded": "2017-04-13",
+      "crore": 8.61,
+      "source": "2017",
+      "page": 2,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-18AC",
+      "contractor": "Quality Buildcon Pvt. Ltd.",
+      "scope": "South Extension · remaining structural works",
+      "awarded": "2017-04-21",
+      "crore": 14.07,
+      "source": "2017",
+      "page": 2,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-18J",
+      "contractor": "SS SS Constructions Pvt. Ltd.",
+      "scope": "Bhikaji Cama Place · remaining station finishes",
+      "awarded": "2017-04-07",
+      "crore": 6.27,
+      "source": "2017",
+      "page": 2,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-18M",
+      "contractor": "M K Constructions",
+      "scope": "South Extension · remaining station finishes",
+      "awarded": "2017-04-07",
+      "crore": 8.37,
+      "source": "2017",
+      "page": 2,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-18V",
+      "contractor": "SS SS Constructions Pvt. Ltd.",
+      "scope": "INA · remaining station finishes",
+      "awarded": "2017-04-05",
+      "crore": 8.59,
+      "source": "2017",
+      "page": 2,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-23A",
+      "contractor": "Kumar Marble Udyog",
+      "scope": "Panchsheel Park · remaining station finishes",
+      "awarded": "2017-01-17",
+      "crore": 7.5,
+      "source": "2017",
+      "page": 2,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-23B",
+      "contractor": "Garg Builders",
+      "scope": "Chirag Delhi · remaining station finishes",
+      "awarded": "2017-01-24",
+      "crore": 8.94,
+      "source": "2017",
+      "page": 2,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-23C",
+      "contractor": "G.S Engineers & Contractors",
+      "scope": "Nehru Enclave station · remaining finishes",
+      "awarded": "2017-01-12",
+      "crore": 6.52,
+      "source": "2017",
+      "page": 2,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-23D",
+      "contractor": "TSN Infrastructure Pvt Ltd.",
+      "scope": "Kalkaji Mandir station · remaining finishes",
+      "awarded": "2016-12-23",
+      "crore": 5.04,
+      "source": "2017",
+      "page": 2,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-23E",
+      "contractor": "BIT Infratech",
+      "scope": "Greater Kailash station · remaining finishes",
+      "awarded": "2016-12-23",
+      "crore": 7.05,
+      "source": "2017",
+      "page": 2,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-23G",
+      "contractor": "ABC-GMPL (JV)",
+      "scope": "Chirag Delhi · station access",
+      "awarded": "2017-01-17",
+      "crore": 4.13,
+      "source": "2017",
+      "page": 3,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-32A(R)",
+      "contractor": "Dharamraj Contracts India Pvt. Ltd.",
+      "scope": "IGI Domestic Airport · Terminal 1 subway and tunnel",
+      "awarded": "2017-04-27",
+      "crore": 39.99,
+      "source": "2017",
+      "page": 3,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-83A",
+      "contractor": "Richa Industries Ltd.",
+      "scope": "Mayur Vihar–Anand Vihar · station steelwork",
+      "awarded": "2017-03-31",
+      "crore": 16.73,
+      "source": "2017",
+      "page": 3,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-95",
+      "contractor": "Metcon India Reality and Infrastructure Pvt. Ltd.",
+      "scope": "Punjabi Bagh, Rajouri Garden and Dhaula Kuan · interchange walkways",
+      "awarded": "2016-01-11",
+      "crore": 55.07,
+      "source": "2017",
+      "page": 3,
+      "category": "Civil",
+      "note": "Acceptance amended 29 January 2016."
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CC-104",
+      "contractor": "L. R. Sharma & Co.",
+      "scope": "Noida City Centre–Sector 62 · utility diversion",
+      "awarded": "2016-02-11",
+      "crore": 5.91,
+      "source": "2017",
+      "page": 4,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "CC-106",
+      "contractor": "Bansal associates",
+      "scope": "Tikri Border–Bahadurgarh Bypass · road and drainage works",
+      "awarded": "2016-07-18",
+      "crore": 7.48,
+      "source": "2017",
+      "page": 4,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-109",
+      "contractor": "Pragati Construction Consultants",
+      "scope": "Bhikaji Cama Place · structural works above station",
+      "awarded": "2017-04-12",
+      "crore": 10.67,
+      "source": "2017",
+      "page": 4,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CC-111R",
+      "contractor": "Fedders Lloyd Corporation Ltd",
+      "scope": "Shahid Nagar–New Bus Adda · eight station roofs",
+      "awarded": "2017-05-29",
+      "crore": 26.8,
+      "source": "2017",
+      "page": 5,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/grey-line",
+      "package": "CC-112",
+      "contractor": "S. D. Construction Co.",
+      "scope": "Najafgarh depot · civil and road works",
+      "awarded": "2016-10-14",
+      "crore": 6.2,
+      "source": "2017",
+      "page": 5,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-113",
+      "contractor": "Jindal Buildsys Ltd.",
+      "scope": "Jasola Vihar · solar plant structure",
+      "awarded": "2016-10-27",
+      "crore": 9.36,
+      "source": "2017",
+      "page": 5,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-115",
+      "contractor": "Pioneer Fabricators (P) Ltd.",
+      "scope": "Faridabad–Ballabhgarh · NCB station structures",
+      "awarded": "2017-02-01",
+      "crore": 20.02,
+      "source": "2017",
+      "page": 5,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CC-116",
+      "contractor": "Fedders Lloyd Corporation Ltd",
+      "scope": "Noida Sector 34–Electronic City · station steelwork",
+      "awarded": "2016-10-27",
+      "crore": 14.03,
+      "source": "2017",
+      "page": 5,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CC-117",
+      "contractor": "Richa Industries Ltd.",
+      "scope": "Badli depot · prefabricated buildings",
+      "awarded": "2017-04-24",
+      "crore": 17.4,
+      "source": "2017",
+      "page": 6,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "CC-119",
+      "contractor": "Venus Buildtech India Pvt. Ltd.",
+      "scope": "Mundka–Bahadurgarh · vehicle access and drainage",
+      "awarded": "2017-04-17",
+      "crore": 5.74,
+      "source": "2017",
+      "page": 6,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/grey-line",
+      "package": "CC-121",
+      "contractor": "Ghaziabad Mechfab Pvt. Ltd.",
+      "scope": "Najafgarh depot · steelwork",
+      "awarded": "2017-06-16",
+      "crore": 5.51,
+      "source": "2017",
+      "page": 6,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CC-129",
+      "contractor": "YFC Projects Private Limited",
+      "scope": "Noida extension · elevated stabling depot",
+      "awarded": "2017-11-29",
+      "crore": 134.85,
+      "source": "2017",
+      "page": 7,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CT-17",
+      "contractor": "Voestalpine VAE GmbH-Voestalpine VAE VKN India Pvt. Ltd. (Consortium)",
+      "scope": "Ballabhgarh and Noida extensions · turnouts and crossovers including Greater Noida",
+      "awarded": "2016-06-10",
+      "crore": 16.55,
+      "source": "2017",
+      "page": 10,
+      "category": "Track",
+      "otherLines": [
+        "metros/delhi/blue-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CT-21",
+      "contractor": "Rahee-PCT (JV)",
+      "scope": "Vinod Nagar, Bahadurgarh and Badli depots · embedded rails",
+      "awarded": "2016-01-12",
+      "crore": 6.34,
+      "source": "2017",
+      "page": 11,
+      "category": "Track",
+      "otherLines": [
+        "metros/delhi/green-line",
+        "metros/delhi/yellow-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CT-25R",
+      "contractor": "Kalindee Rail Nirman (Engineers) Ltd.",
+      "scope": "Dilshad Garden–Ghaziabad and Noida City Centre–Sector 62 · elevated track",
+      "awarded": "2016-09-15",
+      "crore": 53.0,
+      "source": "2017",
+      "page": 12,
+      "category": "Track",
+      "otherLines": [
+        "metros/delhi/blue-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CT-29",
+      "contractor": "Rahee Infratech Limited",
+      "scope": "Badli depot · track",
+      "awarded": "2017-06-08",
+      "crore": 19.24,
+      "source": "2017",
+      "page": 12,
+      "category": "Track"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CT-31",
+      "contractor": "Rahee Infratech Limited",
+      "scope": "Delhi Gate–Kashmere Gate · track works",
+      "awarded": "2016-03-23",
+      "crore": 9.93,
+      "source": "2017",
+      "page": 12,
+      "category": "Track"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "GS01-A",
+      "contractor": "Alstom Transport India Limited",
+      "scope": "Yellow Line · onboard equipment for 14 trains",
+      "awarded": "2016-03-15",
+      "crore": 34.73,
+      "source": "2017",
+      "page": 15,
+      "category": "Rolling stock",
+      "note": "Amended 22 March 2016."
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "GS01",
+      "contractor": "Consortium of Alstom Transport India Ltd & Alstom Transport SA, France",
+      "scope": "Dilshad Garden–New Bus Adda · signalling and train control",
+      "awarded": "2016-10-28",
+      "crore": 123.43,
+      "source": "2017",
+      "page": 15,
+      "category": "Signalling & telecom"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CS-10",
+      "contractor": "Siemens Ltd., India",
+      "scope": "Noida City Centre–Electronic City · signalling and train control",
+      "awarded": "2016-09-14",
+      "crore": 78.16,
+      "source": "2017",
+      "page": 15,
+      "category": "Signalling & telecom",
+      "note": "Excludes tax."
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CS-12B",
+      "contractor": "Consortium of ABS India Pvt. Ltd. & Carrycon india Ltd.",
+      "scope": "Ghaziabad and Noida extensions · telephones and power",
+      "awarded": "2016-08-22",
+      "crore": 9.38,
+      "source": "2017",
+      "page": 15,
+      "category": "Signalling & telecom",
+      "otherLines": [
+        "metros/delhi/blue-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CS-18",
+      "contractor": "Consortium of Online Micro & International Trenching.",
+      "scope": "Pink and Magenta lines · fibre optic cables",
+      "awarded": "2017-01-18",
+      "crore": 6.14,
+      "source": "2017",
+      "page": 15,
+      "category": "Signalling & telecom",
+      "otherLines": [
+        "metros/delhi/magenta-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CS-26",
+      "contractor": "Indra Sistemas S.A.",
+      "scope": "Noida and Ghaziabad extensions · fare collection",
+      "awarded": "2016-11-25",
+      "crore": 34.14,
+      "source": "2017",
+      "page": 15,
+      "category": "Signalling & telecom",
+      "otherLines": [
+        "metros/delhi/red-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/grey-line",
+      "package": "CE-22",
+      "contractor": "Canon Fastener",
+      "scope": "Najafgarh depot extension · building systems",
+      "awarded": "2018-03-08",
+      "crore": 8.7,
+      "source": "2018",
+      "page": 2,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "CC-43A(R)",
+      "contractor": "Quality Buildcon Pvt. Ltd.",
+      "scope": "Bahadurgarh · depot access portals",
+      "awarded": "2018-05-01",
+      "crore": 18.14,
+      "source": "2018",
+      "page": 3,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CC-133",
+      "contractor": "AKASVA INFRASTRUCTURE Pvt. Ltd. - SAFETY FIRST (JV)",
+      "scope": "CC-15 and CC-82 viaducts · noise barriers",
+      "awarded": "2018-11-28",
+      "crore": 6.83,
+      "source": "2018",
+      "page": 4,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-132R",
+      "contractor": "SAS Infratech JV",
+      "scope": "Netaji Subhash Place · subway to market",
+      "awarded": "2019-01-01",
+      "crore": 9.95,
+      "source": "2019",
+      "page": 1,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "CC-136",
+      "contractor": "Som Projects Pvt. Ltd.",
+      "scope": "Punjabi Bagh · Green Line platform and footbridge to Pink Line",
+      "awarded": "2019-08-21",
+      "crore": 46.77,
+      "source": "2019",
+      "page": 5,
+      "category": "Civil",
+      "otherLines": [
+        "metros/delhi/pink-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/grey-line",
+      "package": "CE-26",
+      "contractor": "Siemens Ltd., India",
+      "scope": "Dhansa Bus Stand and Dwarka Sector 25 · traction and substations",
+      "awarded": "2019-08-01",
+      "crore": null,
+      "source": "2019",
+      "page": 6,
+      "category": "Electrical & mechanical",
+      "otherLines": [
+        "metros/delhi/airport-express-line"
+      ],
+      "note": "Register terms · INR 35,66,33,457.91 + EURO 19,22,975.98"
+    },
+    {
+      "line": "metros/delhi/grey-line",
+      "package": "CE-23",
+      "contractor": "ETA-Tricolite JV",
+      "scope": "Dhansa Bus Stand and Dwarka Sector 25 · ventilation and building systems",
+      "awarded": "2019-09-13",
+      "crore": null,
+      "source": "2019",
+      "page": 6,
+      "category": "Electrical & mechanical",
+      "otherLines": [
+        "metros/delhi/airport-express-line"
+      ],
+      "note": "Register terms · INR 100,91,30,270.51 + USD 20,50,415.12"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CT-33RRR",
+      "contractor": "Paras Railtech Pvt. Ltd.",
+      "scope": "Noida Electronic City · depot track",
+      "awarded": "2019-09-26",
+      "crore": 15.95,
+      "source": "2019",
+      "page": 6,
+      "category": "Track"
+    },
+    {
+      "line": "metros/delhi/airport-express-line",
+      "package": "CS-53",
+      "contractor": "Consortium of Siemens Ltd. India and Siemens Mobility GmbH",
+      "scope": "Dwarka Sector 21–Sector 25 · signalling, train control and depot points",
+      "awarded": "2021-03-30",
+      "crore": 33.06,
+      "source": "2021",
+      "page": 2,
+      "category": "Signalling & telecom"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DE-03",
+      "contractor": "ETA Engineering Pvt. Ltd.",
+      "scope": "Krishna Park Extension · ventilation and station systems",
+      "awarded": "2021-06-17",
+      "crore": 48.08,
+      "source": "2021",
+      "page": 3,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/airport-express-line",
+      "package": "CT-37",
+      "contractor": "Vossloh Fastening Systems India Private Limited",
+      "scope": "New Delhi–Dwarka Sector 21 · rail clamps",
+      "awarded": "2021-06-25",
+      "crore": 15.25,
+      "source": "2021",
+      "page": 3,
+      "category": "Track"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "DC-27",
+      "contractor": "Himcon Engineers (I) Pvt. Ltd.",
+      "scope": "Mukundpur depot · redevelopment for Pink and Magenta lines",
+      "awarded": "2021-08-12",
+      "crore": 62.64,
+      "source": "2021",
+      "page": 5,
+      "category": "Civil",
+      "otherLines": [
+        "metros/delhi/magenta-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CS-55",
+      "contractor": "Medha Servo Drives Private Limited",
+      "scope": "Shastri Park depot · training track systems",
+      "awarded": "2021-08-03",
+      "crore": 11.84,
+      "source": "2021",
+      "page": 7,
+      "category": "Signalling & telecom"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CS-56",
+      "contractor": "Alstom Transport India Ltd.",
+      "scope": "Red Line · signalling integration",
+      "awarded": "2021-07-05",
+      "crore": 90.27,
+      "source": "2021",
+      "page": 7,
+      "category": "Signalling & telecom"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CS-57",
+      "contractor": "Bharat Electronics Limited, Kotdwara",
+      "scope": "Rithala–New Bus Adda · automatic train supervision",
+      "awarded": "2021-08-04",
+      "crore": 11.63,
+      "source": "2021",
+      "page": 7,
+      "category": "Signalling & telecom"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "DE-14",
+      "contractor": "KEC International Limited",
+      "scope": "Maujpur–Majlis Park · overhead power and depot upgrade",
+      "awarded": "2021-10-08",
+      "crore": 68.98,
+      "source": "2021",
+      "page": 9,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "DT-05",
+      "contractor": "Paras Railtech Pvt. Ltd.",
+      "scope": "Maujpur–Majlis Park · track and fastenings",
+      "awarded": "2022-11-16",
+      "crore": 67.67,
+      "source": "2022",
+      "page": 10,
+      "category": "Track"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DT-06",
+      "contractor": "Voestalpine VAE VKN India Pvt. Ltd.",
+      "scope": "Janakpuri West–RK Ashram · turnouts and crossovers",
+      "awarded": "2022-11-07",
+      "crore": 26.69,
+      "source": "2022",
+      "page": 10,
+      "category": "Track"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "DT-07",
+      "contractor": "Voestalpine VAE VKN India Pvt. Ltd.",
+      "scope": "Maujpur–Majlis Park and Tughlakabad–Aerocity · turnouts and crossovers",
+      "awarded": "2022-11-07",
+      "crore": 18.22,
+      "source": "2022",
+      "page": 10,
+      "category": "Track",
+      "otherLines": [
+        "metros/delhi/golden-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CCE-81/2021",
+      "contractor": "Pragati Construction Consultants",
+      "scope": "Blue Line · six station renovations",
+      "awarded": "2023-02-03",
+      "crore": 10.31,
+      "source": "2023",
+      "page": 1,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DE-09",
+      "contractor": "Consortium of ETA Engineering Private Limited, India & Polycab India Ltd., India",
+      "scope": "Magenta extension · ventilation and building systems at six stations",
+      "awarded": "2023-02-15",
+      "crore": 247.46,
+      "source": "2023",
+      "page": 1,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DE-11",
+      "contractor": "Consortium of ETA Engineering Private Limited, India & Polycab India Ltd., India",
+      "scope": "Golden Line · ventilation and building systems at four stations",
+      "awarded": "2023-02-15",
+      "crore": 172.66,
+      "source": "2023",
+      "page": 1,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DS-06",
+      "contractor": "ALSTOM Transport India Ltd.",
+      "scope": "Aerocity–Tughlakabad · signalling and train control",
+      "awarded": "2023-02-20",
+      "crore": 222.14,
+      "source": "2023",
+      "page": 1,
+      "category": "Signalling & telecom"
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DE-10",
+      "contractor": "Consortium of EFKON India Private Limited and Ed. Zublin AG",
+      "scope": "Golden Line · station, viaduct and flyover systems",
+      "awarded": "2023-05-04",
+      "crore": 369.88,
+      "source": "2023",
+      "page": 3,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DS-05R",
+      "contractor": "Autometers Alliance Limited",
+      "scope": "Phase IV elevated stations · backup power for three corridors",
+      "awarded": "2023-04-24",
+      "crore": 24.09,
+      "source": "2023",
+      "page": 3,
+      "category": "Signalling & telecom",
+      "otherLines": [
+        "metros/delhi/pink-line",
+        "metros/delhi/magenta-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CC-145",
+      "contractor": "Galvano India Pvt Ltd.",
+      "scope": "Noida City Centre–Electronic City · pier and span works",
+      "awarded": "2023-07-24",
+      "crore": 20.92,
+      "source": "2023",
+      "page": 5,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DS-08",
+      "contractor": "KTK Group Co., Ltd., China",
+      "scope": "Aerocity–Tughlakabad, Mukundpur–Maujpur and Janakpuri West–RK Ashram · platform doors",
+      "awarded": "2023-07-31",
+      "crore": 236.25,
+      "source": "2023",
+      "page": 5,
+      "category": "Signalling & telecom",
+      "otherLines": [
+        "metros/delhi/pink-line",
+        "metros/delhi/magenta-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DE-08",
+      "contractor": "Kalpataru Projects International Limited",
+      "scope": "Magenta extension and Golden Line · traction power and control",
+      "awarded": "2024-01-23",
+      "crore": 279.26,
+      "source": "2024",
+      "page": 1,
+      "category": "Electrical & mechanical",
+      "otherLines": [
+        "metros/delhi/golden-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DT-02R",
+      "contractor": "Jindal Steel & Power Limited",
+      "scope": "Magenta and Pink extensions and Golden Line · hardened rails",
+      "awarded": "2024-03-12",
+      "crore": 155.87,
+      "source": "2024",
+      "page": 1,
+      "category": "Track",
+      "otherLines": [
+        "metros/delhi/pink-line",
+        "metros/delhi/golden-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DT-10R",
+      "contractor": "Paras Railtech Pvt. Ltd.",
+      "scope": "Aerocity–Tughlakabad · track and buffer stops",
+      "awarded": "2025-03-07",
+      "crore": 125.38,
+      "source": "2025",
+      "page": 3,
+      "category": "Track"
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "D2E-12",
+      "contractor": "A. K. INFRAPROJECTS PVT. LTD.",
+      "scope": "Inderlok, Ashok Park Main and Saket G Block–Sangam Vihar · overhead electrification",
+      "awarded": "2025-09-19",
+      "crore": 35.65,
+      "source": "2025",
+      "page": 12,
+      "category": "Electrical & mechanical",
+      "otherLines": [
+        "metros/delhi/green-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/golden-11-line",
+      "package": "DT-19",
+      "contractor": "Texmaco Rail & Engineering Limited",
+      "scope": "Saket G, Sarita Vihar depot and Noida Electronic City · track",
+      "awarded": "2025-11-14",
+      "crore": 15.07,
+      "source": "2025",
+      "page": 20,
+      "category": "Track",
+      "otherLines": [
+        "metros/delhi/golden-line",
+        "metros/delhi/blue-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/golden-11-line",
+      "package": "D2T-05",
+      "contractor": "Vossloh Cogifer Turnouts India Private Limited",
+      "scope": "Saket corridor, Yamuna Bank depot, Magenta extension and Golden Line · track switches",
+      "awarded": "2025-12-03",
+      "crore": 23.94,
+      "source": "2025",
+      "page": 21,
+      "category": "Track",
+      "otherLines": [
+        "metros/delhi/blue-line",
+        "metros/delhi/magenta-line",
+        "metros/delhi/golden-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "D2C-06",
+      "contractor": "Kalpataru-SOMA Joint Venture",
+      "scope": "Inderlok–Indraprastha extension · tunnels and four stations from Dayabasti to Jhandewalan",
+      "awarded": "2026-03-16",
+      "crore": 1522.0,
+      "source": "202603",
+      "page": 1,
+      "category": "Civil",
+      "note": "The award register identifies this corridor as a Line 5 extension."
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "D2E-UD-01",
+      "contractor": "Creative Entrepreneurs LLP",
+      "scope": "Rithala–Kundli · utility diversion in Delhi",
+      "awarded": "2026-03-30",
+      "crore": 17.21,
+      "source": "202603",
+      "page": 1,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CCDD1R",
+      "contractor": "Systra",
+      "scope": "Pink Line · detailed design",
+      "awarded": "2011-08-23",
+      "crore": 32.99,
+      "source": "2015",
+      "page": 1,
+      "category": "Design"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CCDD2",
+      "contractor": "Ayesa",
+      "scope": "Magenta Line · detailed design",
+      "awarded": "2011-06-21",
+      "crore": 30.74,
+      "source": "2015",
+      "page": 1,
+      "category": "Design"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "TELE-02/2020(R)",
+      "contractor": "Heinrich Corporation India Pvt Ltd.",
+      "scope": "Rithala–Dilshad Garden · passenger displays and announcements",
+      "awarded": "2021-12-28",
+      "crore": 9.19,
+      "source": "2021",
+      "page": 10,
+      "category": "Signalling & telecom"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "Tele-10/2025",
+      "contractor": "EFKON India Private Limited",
+      "scope": "Jahangirpuri–Millennium City Centre · digital CCTV",
+      "awarded": "2025-11-27",
+      "crore": 27.44,
+      "source": "2025",
+      "page": 20,
+      "category": "Signalling & telecom"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DC-12",
+      "contractor": "K.R. Anand",
+      "scope": "Krishna Park Extension–Derawal Nagar and Majlis Park–Maujpur · water supply systems",
+      "awarded": "2022-08-05",
+      "crore": 22.21,
+      "source": "2022",
+      "page": 7,
+      "category": "Civil",
+      "otherLines": [
+        "metros/delhi/pink-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DEUD-08",
+      "contractor": "Vishal Enterprises",
+      "scope": "Keshopur–Derawal Nagar · electrical diversions",
+      "awarded": "2022-08-22",
+      "crore": 11.08,
+      "source": "2022",
+      "page": 7,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CCDD-14",
+      "contractor": "Ayesa Ingenieria Y Arquitectura SAU",
+      "scope": "Noida City Centre–Sector 62 · design consultancy",
+      "awarded": "2015-09-29",
+      "crore": 2.9,
+      "source": "2015",
+      "page": 1,
+      "category": "Design"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-45R",
+      "contractor": "Jindal Buildsys Ltd.",
+      "scope": "Sarai–YMCA · nine station roofs",
+      "awarded": "2013-11-01",
+      "crore": 19.12,
+      "source": "2015",
+      "page": 10,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CC-88",
+      "contractor": "Fontus Water Pvt. Ltd",
+      "scope": "Pink and Magenta underground stations · sewage treatment plants and maintenance",
+      "awarded": "2014-12-18",
+      "crore": 8.24,
+      "source": "2015",
+      "page": 16,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/magenta-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "Elect/O&M/01(R)/2017",
+      "contractor": "Voltas Limited",
+      "scope": "Udyog Bhawan–Saket and Central Secretariat–Jangpura · climate system maintenance",
+      "awarded": "2017-11-22",
+      "crore": 19.95,
+      "source": "2017",
+      "page": 21,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/violet-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "ELECT/O&M/02/2017",
+      "contractor": "Blue Star Limited",
+      "scope": "Yellow and Blue lines · climate system maintenance at 14 stations",
+      "awarded": "2018-03-08",
+      "crore": 11.17,
+      "source": "2018",
+      "page": 2,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/blue-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "DE-01-Lot-1",
+      "contractor": "Sudhir Power Projects Limited",
+      "scope": "Majlis Park–Maujpur and Janakpuri West–RK Ashram · electrical and mechanical works",
+      "awarded": "2021-03-05",
+      "crore": 123.07,
+      "source": "2021",
+      "page": 1,
+      "category": "Electrical & mechanical",
+      "otherLines": [
+        "metros/delhi/magenta-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CP-01/2021",
+      "contractor": "Pandrol Rahee Technologies Pvt. Ltd.",
+      "scope": "Yellow and Violet lines · vibration-reducing track fastenings",
+      "awarded": "2021-08-11",
+      "crore": 16.71,
+      "source": "2021",
+      "page": 7,
+      "category": "Track",
+      "otherLines": [
+        "metros/delhi/violet-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "BMS Upgradation-01",
+      "contractor": "EFKON India Private Limited",
+      "scope": "Yellow and Blue lines · building management upgrades",
+      "awarded": "2021-12-31",
+      "crore": 20.96,
+      "source": "2021",
+      "page": 10,
+      "category": "Electrical & mechanical",
+      "otherLines": [
+        "metros/delhi/blue-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CAMC2022-1",
+      "contractor": "Blue Star Limited",
+      "scope": "Kalkaji Mandir–Vasant Vihar · ventilation and station systems maintenance",
+      "awarded": "2023-03-29",
+      "crore": 13.24,
+      "source": "2023",
+      "page": 3,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CAMC2022-2",
+      "contractor": "ETA Engineering Pvt. Ltd.",
+      "scope": "IGI Domestic Airport–Janakpuri West · ventilation and station systems maintenance",
+      "awarded": "2023-06-02",
+      "crore": 6.93,
+      "source": "2023",
+      "page": 3,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DT-09",
+      "contractor": "Patil Rail infrastructure Pvt. Ltd.",
+      "scope": "Aerocity–Tughlakabad · track fastenings",
+      "awarded": "2024-01-04",
+      "crore": 52.16,
+      "source": "2024",
+      "page": 1,
+      "category": "Track"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DT-08",
+      "contractor": "Texmaco Rail & Engineering Limited",
+      "scope": "Magenta extension · ballastless track",
+      "awarded": "2024-01-04",
+      "crore": 117.08,
+      "source": "2024",
+      "page": 1,
+      "category": "Track"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DT-04",
+      "contractor": "Patil Rail Infrastructure Pvt. Ltd.",
+      "scope": "Janakpuri West–RK Ashram · track fastenings",
+      "awarded": "2024-02-12",
+      "crore": 70.71,
+      "source": "2024",
+      "page": 1,
+      "category": "Track"
+    },
+    {
+      "line": "metros/delhi/airport-express-line",
+      "package": "IICC/DW-01",
+      "contractor": "TK Elevator India Private Limited",
+      "scope": "Yashobhoomi · moving walkways to convention centre",
+      "awarded": "2024-09-23",
+      "crore": 73.44,
+      "source": "2024",
+      "page": 6,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "DMRC/WWS-02/2024",
+      "contractor": "Good Year Security Service",
+      "scope": "Blue and Vaishali branch, Pink, Magenta, Grey and Airport Express · station security",
+      "awarded": "2024-08-22",
+      "crore": 28.97,
+      "source": "2024",
+      "page": 7,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/blue-branch-line",
+        "metros/delhi/pink-line",
+        "metros/delhi/magenta-line",
+        "metros/delhi/grey-line",
+        "metros/delhi/airport-express-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "TRAIN-OPS-02/2023",
+      "contractor": "JMD Consultants",
+      "scope": "Kashmere Gate, Qutab Minar and Badarpur Border crew control · train operations",
+      "awarded": "2024-07-10",
+      "crore": 96.28934242,
+      "source": "2024",
+      "page": 7,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/violet-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "TRAIN-OPS-03/2023",
+      "contractor": "Nuvision Commercial and Escort Services (NCES)",
+      "scope": "Shahdara and Mundka crew control · train operations",
+      "awarded": "2024-08-07",
+      "crore": 65.096875913,
+      "source": "2024",
+      "page": 7,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/green-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "RSW/NJFD/143",
+      "contractor": "RITES Limited, r2P Asia-Pacific and ACT Fiberglass consortium",
+      "scope": "Blue Line · retrofit of 22 RS-1 trains",
+      "awarded": "2024-11-05",
+      "crore": 87.58,
+      "source": "2024",
+      "page": 9,
+      "category": "Rolling stock"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "Tele-06/2024",
+      "contractor": "Heinrich Corporation India Pvt. Ltd.",
+      "scope": "Yellow Line · passenger announcements and displays",
+      "awarded": "2024-12-03",
+      "crore": 13.65,
+      "source": "2024",
+      "page": 9,
+      "category": "Signalling & telecom"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "SPC-002",
+      "contractor": "RT Vision Technologies Pvt. Ltd.",
+      "scope": "Yellow Line · platform door maintenance",
+      "awarded": "2025-01-03",
+      "crore": 12.75,
+      "source": "2025",
+      "page": 1,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "DMRC/TVS-01/2024",
+      "contractor": "Nuvision Commercial & Escort Services (NCES)",
+      "scope": "Yellow, Blue and Vaishali branch, Green, Grey and Airport Express · ticket vending",
+      "awarded": "2025-04-28",
+      "crore": 172.82,
+      "source": "2025",
+      "page": 4,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/blue-line",
+        "metros/delhi/blue-branch-line",
+        "metros/delhi/green-line",
+        "metros/delhi/grey-line",
+        "metros/delhi/airport-express-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "DMRC/TVS-02/2024",
+      "contractor": "JMD Consultants",
+      "scope": "Red, Violet, Pink (west) and Magenta · ticket vending",
+      "awarded": "2025-05-02",
+      "crore": 151.49,
+      "source": "2025",
+      "page": 5,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/violet-line",
+        "metros/delhi/pink-line",
+        "metros/delhi/magenta-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DMRC/TVS-03/2024",
+      "contractor": "SKM Contractor & Services Pvt. Ltd.",
+      "scope": "Magenta extension and Golden Line · ticket vending",
+      "awarded": "2025-06-26",
+      "crore": 44.97,
+      "source": "2025",
+      "page": 6,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/golden-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "RSW/KPD-140",
+      "contractor": "Timken India Limited",
+      "scope": "Yellow, Blue and Vaishali branch · train axle bearing refurbishment",
+      "awarded": "2025-06-20",
+      "crore": 15.06,
+      "source": "2025",
+      "page": 6,
+      "category": "Rolling stock",
+      "otherLines": [
+        "metros/delhi/blue-line",
+        "metros/delhi/blue-branch-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/airport-express-line",
+      "package": "O&M/BEMS/AEL/2025/01",
+      "contractor": "Brady Services Pvt. Ltd.",
+      "scope": "Airport Express, Grey Line and Noida staff quarters · building and ventilation maintenance",
+      "awarded": "2025-08-27",
+      "crore": 15.59,
+      "source": "2025",
+      "page": 11,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/grey-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "DMRC/RS/MKD/2025/03",
+      "contractor": "Voith Turbo Private limited",
+      "scope": "Mukundpur, Vinod Nagar, Kalindi Kunj and Najafgarh · train drive gear and wheel overhaul",
+      "awarded": "2026-03-25",
+      "crore": 11.24,
+      "source": "202603",
+      "page": 2,
+      "category": "Rolling stock",
+      "otherLines": [
+        "metros/delhi/magenta-line",
+        "metros/delhi/grey-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CC-74",
+      "contractor": "P.G & Associates",
+      "scope": "Violet Line · repairs and rectification",
+      "awarded": "2014-08-11",
+      "crore": 1.89,
+      "source": "2015",
+      "page": 14,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CEUD-01",
+      "contractor": "R.S. Infraprojects Pvt. Ltd.",
+      "scope": "Vinod Nagar East and Amity Noida · transmission line modifications",
+      "awarded": "2014-09-19",
+      "crore": 7.47,
+      "source": "2015",
+      "page": 24,
+      "category": "Electrical & mechanical",
+      "otherLines": [
+        "metros/delhi/magenta-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CEUD-02",
+      "contractor": "Aquarian Enterprises",
+      "scope": "YMCA–Ballabhgarh · power cable diversion",
+      "awarded": "2014-10-15",
+      "crore": 8.04,
+      "source": "2015",
+      "page": 24,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CEUD-03",
+      "contractor": "Aquarian Enterprises",
+      "scope": "Arthala and Hindon River–New Bus Adda · transmission line modifications",
+      "awarded": "2015-02-11",
+      "crore": 5.51,
+      "source": "2015",
+      "page": 24,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CEUD-04",
+      "contractor": "D.K Traders",
+      "scope": "Dilshad Garden–Hindon River · electrical diversions",
+      "awarded": "2015-03-05",
+      "crore": 5.59,
+      "source": "2015",
+      "page": 24,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CEUD-05",
+      "contractor": "Vishal Enterprises",
+      "scope": "Hindon River–New Bus Adda · electrical diversions",
+      "awarded": "2015-03-20",
+      "crore": 6.07,
+      "source": "2015",
+      "page": 24,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "DCDD-01(R)",
+      "contractor": "Ayesa Ingenieria y Arquitectura S.A.U JV / Consortium with Fountainhead and Ayesa India Private Limited",
+      "scope": "Inderlok–Indraprastha and Majlis Park–RK Ashram · detailed design",
+      "awarded": "2018-10-11",
+      "crore": 37.64,
+      "source": "2018",
+      "page": 3,
+      "category": "Design",
+      "otherLines": [
+        "metros/delhi/magenta-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/golden-line",
+      "package": "DCDD-02",
+      "contractor": "AECOM Singapore Pte. Ltd. Consortium with Tandon Consultants Pvt. Ltd. and AECOM India Pvt. Ltd.",
+      "scope": "Tughlakabad–Saket–IGI Airport and Lajpat Nagar–Saket G · detailed design",
+      "awarded": "2018-11-12",
+      "crore": 38.82,
+      "source": "2018",
+      "page": 3,
+      "category": "Design",
+      "otherLines": [
+        "metros/delhi/golden-11-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "DCDD-03",
+      "contractor": "Egis Rail SA in Consortium with Egis India Consulting Engineers Pvt. Ltd",
+      "scope": "Rithala–Narela, Janakpuri–Majlis Park and Majlis Park–Maujpur · detailed design",
+      "awarded": "2018-12-20",
+      "crore": 25.9,
+      "source": "2018",
+      "page": 4,
+      "category": "Design",
+      "otherLines": [
+        "metros/delhi/magenta-line",
+        "metros/delhi/pink-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CE-28",
+      "contractor": "Consortium of Sudhir Power Projects Limited & Sudhir Power Limited",
+      "scope": "Noida stabling line · electrical, fire and ventilation systems",
+      "awarded": "2019-05-24",
+      "crore": 7.05,
+      "source": "2019",
+      "page": 3,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "DEUD-03",
+      "contractor": "Gupta Traders",
+      "scope": "Majlis Park–Yamuna bank · electrical diversions",
+      "awarded": "2019-12-24",
+      "crore": 5.23,
+      "source": "2019",
+      "page": 8,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "DE-02-Lot-2",
+      "contractor": "Salasar Techno Engineering Ltd.",
+      "scope": "Ajronda and Sarita Vihar depots · overhead power and controls",
+      "awarded": "2021-02-02",
+      "crore": 23.97,
+      "source": "2021",
+      "page": 1,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "DE-12",
+      "contractor": "Sudhir Power Projects Limited",
+      "scope": "Ajronda and Sarita Vihar depots · mechanical, electrical and fire systems",
+      "awarded": "2021-08-19",
+      "crore": 18.21,
+      "source": "2021",
+      "page": 6,
+      "category": "Electrical & mechanical"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "SIC-001",
+      "contractor": "Alstom Transport India Limited",
+      "scope": "Red and Yellow lines · interlocking support and spares",
+      "awarded": "2022-01-28",
+      "crore": 111.52,
+      "source": "2022",
+      "page": 2,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/yellow-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "MMI/Civil/04",
+      "contractor": "M I A Construction Pvt. Ltd.",
+      "scope": "Station access at Shastri Nagar, Shastri Park, Shahdara, Jahangirpuri, Dwarka Mor, Nawada, Uttam Nagar West, Janakpuri East, Karol Bagh and Nehru Place",
+      "awarded": "2022-08-16",
+      "crore": 19.0,
+      "source": "2022",
+      "page": 7,
+      "category": "Civil",
+      "otherLines": [
+        "metros/delhi/yellow-line",
+        "metros/delhi/blue-line",
+        "metros/delhi/violet-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CAMC-2023-1",
+      "contractor": "KONE Elevator India Pvt. Ltd",
+      "scope": "Yellow and Pink lines · maintenance of 146 lifts",
+      "awarded": "2023-06-22",
+      "crore": 47.95,
+      "source": "2023",
+      "page": 3,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/pink-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CAMC-2023-2",
+      "contractor": "OTIS Elevator Company (India) Limited",
+      "scope": "Pink Line · maintenance of 215 escalators",
+      "awarded": "2023-07-04",
+      "crore": 54.39,
+      "source": "2023",
+      "page": 5,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/airport-express-line",
+      "package": "DIAL/DW-01",
+      "contractor": "YFC Constructive JV",
+      "scope": "IGI Airport · subway between Terminals 3 and 2",
+      "awarded": "2023-11-30",
+      "crore": 25.23,
+      "source": "2023",
+      "page": 6,
+      "category": "Civil"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "MMI/Civil/05",
+      "contractor": "Chaudhary Construction Company Private Limited",
+      "scope": "Station access at Chandni Chowk, Laxmi Nagar and Inderlok (interchange line unspecified)",
+      "awarded": "2023-12-22",
+      "crore": 8.68,
+      "source": "2023",
+      "page": 6,
+      "category": "Civil",
+      "otherLines": [
+        "metros/delhi/blue-branch-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "iCBTC-02",
+      "contractor": "Baba Projects Pvt. Ltd.",
+      "scope": "Shastri Park–Shahdara · signalling, depot and test lab",
+      "awarded": "2024-08-14",
+      "crore": 27.848888195,
+      "source": "2024",
+      "page": 7,
+      "category": "Signalling & telecom"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "SOC-001",
+      "contractor": "Alstom Transport India Limited, India",
+      "scope": "Red and Yellow lines · onboard signalling support for 103 trains",
+      "awarded": "2025-08-14",
+      "crore": 115.26,
+      "source": "2025",
+      "page": 11,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/yellow-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CHK-W-02/2015",
+      "contractor": "KSJ Dynamic Security Private Limited Consortium",
+      "scope": "Dilshad Garden–Pratap Nagar · station cleaning",
+      "awarded": "2016-08-03",
+      "crore": 19.49,
+      "source": "2017",
+      "page": 17,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CHK-W-03/2015",
+      "contractor": "Godwari Farms & Services",
+      "scope": "Rithala–Shastri Nagar · station cleaning",
+      "awarded": "2016-11-24",
+      "crore": 17.12,
+      "source": "2017",
+      "page": 17,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CHK-W-08/2015",
+      "contractor": "Service Master Clean Ltd.",
+      "scope": "Noida Sector 15–City Centre · station cleaning",
+      "awarded": "2016-12-23",
+      "crore": 10.15,
+      "source": "2017",
+      "page": 18,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CHK-W-09/2015",
+      "contractor": "KSJ Dynamic Security Private Limited Consortium",
+      "scope": "Rajendra Place–New Ashok Nagar · station cleaning",
+      "awarded": "2017-07-24",
+      "crore": 22.13,
+      "source": "2017",
+      "page": 18,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CHK-W-10/2015",
+      "contractor": "Nimbus Harbor Facilities Management Pvt. Ltd.",
+      "scope": "Uttam Nagar East–Patel Nagar · station cleaning",
+      "awarded": "2017-07-31",
+      "crore": 18.17,
+      "source": "2017",
+      "page": 18,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CHK-W-11/2015",
+      "contractor": "Nimbus Harbor Facilities Management Pvt. Ltd.",
+      "scope": "Dwarka Sector 21–Uttam Nagar West · station cleaning",
+      "awarded": "2017-07-31",
+      "crore": 17.12,
+      "source": "2017",
+      "page": 18,
+      "category": "Operations & maintenance",
+      "note": "Amended 19 December 2017."
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "CHK-W-13R/2015",
+      "contractor": "Trendsetters Facilities and Technical Services Pvt. Ltd.",
+      "scope": "Inderlok–Paschim Vihar East · station cleaning",
+      "awarded": "2017-09-15",
+      "crore": 14.1,
+      "source": "2017",
+      "page": 19,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CHK-W-08/2016",
+      "contractor": "Acme Excellent Management Pvt. Ltd.",
+      "scope": "Jahangirpuri–Chandni Chowk · station cleaning",
+      "awarded": "2017-08-18",
+      "crore": 29.56,
+      "source": "2017",
+      "page": 19,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CHK-W-06/2016",
+      "contractor": "Acme Excellent Management Pvt. Ltd.",
+      "scope": "Chawri Bazar–AIIMS · station cleaning",
+      "awarded": "2017-10-13",
+      "crore": 30.53,
+      "source": "2017",
+      "page": 19,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CHK-W-01/2017",
+      "contractor": "V Inspirer Facility Management Pvt. Ltd. Consortium",
+      "scope": "Majlis Park–Durgabai Deshmukh South Campus · station cleaning",
+      "awarded": "2018-02-23",
+      "crore": 18.35,
+      "source": "2018",
+      "page": 2,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "RSWC/MKD-03",
+      "contractor": "Acme Excellent Management Pvt. Ltd.",
+      "scope": "Mukundpur and Vinod Nagar · train and depot cleaning",
+      "awarded": "2018-03-14",
+      "crore": 22.61,
+      "source": "2018",
+      "page": 2,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "RSWC/SPD-170",
+      "contractor": "KSJ Dynamic Security Pvt. Ltd. Consortium",
+      "scope": "Shastri Park · train and depot cleaning",
+      "awarded": "2018-03-23",
+      "crore": 15.07,
+      "source": "2018",
+      "page": 2,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CHK-W-05/2016",
+      "contractor": "Sudarshan Facilities Pvt. Ltd.",
+      "scope": "Guru Dronacharya–HUDA City Centre · station cleaning",
+      "awarded": "2018-04-18",
+      "crore": 11.86,
+      "source": "2018",
+      "page": 6,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CHK-W-15/2015",
+      "contractor": "V Inspirer Facility Management Pvt. Ltd. Consortium",
+      "scope": "ITO–Kailash Colony · station cleaning",
+      "awarded": "2018-04-18",
+      "crore": 12.07,
+      "source": "2018",
+      "page": 6,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CHK-W-07/2017",
+      "contractor": "KSJ Dynamic Security Pvt. Ltd. Consortium",
+      "scope": "Vasant Vihar–Janakpuri West · station cleaning",
+      "awarded": "2018-04-25",
+      "crore": 18.17,
+      "source": "2018",
+      "page": 6,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "CHK-W-14/2015",
+      "contractor": "V Inspirer Facility Management Pvt. Ltd. Consortium",
+      "scope": "Paschim Vihar West–Mundka · station cleaning",
+      "awarded": "2018-04-27",
+      "crore": 12.68,
+      "source": "2018",
+      "page": 6,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CHK-W-16/2015",
+      "contractor": "KSJ Dynamic Security Pvt. Ltd. Consortium",
+      "scope": "Nehru Place–Badarpur · station cleaning",
+      "awarded": "2018-05-18",
+      "crore": 13.52,
+      "source": "2018",
+      "page": 7,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/airport-express-line",
+      "package": "CHK-W-10/2016",
+      "contractor": "V Inspirer Facility Management Pvt. Ltd. Consortium",
+      "scope": "New Delhi–IGI Airport · station cleaning",
+      "awarded": "2018-05-30",
+      "crore": 8.34,
+      "source": "2018",
+      "page": 7,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/blue-branch-line",
+      "package": "CHK-W-12/2015",
+      "contractor": "Civic International Social Service Organisation",
+      "scope": "Laxmi Nagar–Vaishali · station cleaning",
+      "awarded": "2018-06-07",
+      "crore": 15.29,
+      "source": "2018",
+      "page": 7,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CHK-W-10/2017",
+      "contractor": "ACME Excellent Management Pvt. Ltd.",
+      "scope": "Sarai–Ballabhgarh · station cleaning",
+      "awarded": "2018-06-15",
+      "crore": 19.05,
+      "source": "2018",
+      "page": 7,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CHK-W-02/2017",
+      "contractor": "Induction Corporate solutions Private Limited",
+      "scope": "Krishna Nagar–Shiv Vihar · station cleaning",
+      "awarded": "2018-07-19",
+      "crore": 14.23,
+      "source": "2018",
+      "page": 7,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CHK-W-07R/2016",
+      "contractor": "Reliable Concrete Corporation",
+      "scope": "Green Park–Arjangarh · station cleaning",
+      "awarded": "2018-08-21",
+      "crore": 19.49,
+      "source": "2018",
+      "page": 7,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CHK-W-08/2017",
+      "contractor": "MS Support Services Pvt. Ltd.",
+      "scope": "Nehru Enclave–Munirka · station cleaning",
+      "awarded": "2018-04-23",
+      "crore": 15.94,
+      "source": "2018",
+      "page": 8,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CHK-W-03/2017",
+      "contractor": "Civic International Social Service Organisation",
+      "scope": "Moti Bagh–Mayur Vihar I · station cleaning",
+      "awarded": "2018-07-18",
+      "crore": 21.76,
+      "source": "2018",
+      "page": 8,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CHK-W-04/2017",
+      "contractor": "Civic International Social Service Organisation",
+      "scope": "Mayur Vihar Pocket I–Karkarduma Court · station cleaning",
+      "awarded": "2018-09-11",
+      "crore": 15.5,
+      "source": "2018",
+      "page": 8,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "CHK-W-05/2017",
+      "contractor": "MS Support Services Pvt. Ltd.",
+      "scope": "Mundka Industrial Area–City Park · station cleaning",
+      "awarded": "2018-05-22",
+      "crore": 13.27,
+      "source": "2018",
+      "page": 8,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CHK-W-06R/2017",
+      "contractor": "KSJ Dynamic Security Pvt. Ltd. Consortium",
+      "scope": "Shaheed Nagar–New Bus Adda · station cleaning",
+      "awarded": "2018-11-12",
+      "crore": 15.21,
+      "source": "2018",
+      "page": 8,
+      "category": "Operations & maintenance",
+      "note": "Amendment dated 4 January 2019 in the 2019 register."
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "RSW/KPD-097",
+      "contractor": "KSJ Dynamic Security Pvt. Ltd. Consortium",
+      "scope": "Khyber Pass and Sultanpur · train and depot cleaning",
+      "awarded": "2018-11-12",
+      "crore": 29.61,
+      "source": "2018",
+      "page": 8,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CHK-W-09/2017",
+      "contractor": "CIS Bureaus Facility Services Pvt. Ltd.",
+      "scope": "Noida Sector 34–Electronic City and Dwarka–Najafgarh · station cleaning",
+      "awarded": "2019-01-10",
+      "crore": 18.2,
+      "source": "2019",
+      "page": 2,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/grey-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CAMC-01R/2019",
+      "contractor": "Krishna Refrigeration",
+      "scope": "Kashmere Gate–Janpath · tunnel ventilation and climate system maintenance",
+      "awarded": "2019-08-14",
+      "crore": 10.2,
+      "source": "2019",
+      "page": 6,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "RSWC/SPD-180",
+      "contractor": "Corporate Housekeeping Services (India) Pvt. Ltd.",
+      "scope": "Shastri Park · train and depot cleaning",
+      "awarded": "2021-08-16",
+      "crore": 25.69,
+      "source": "2021",
+      "page": 8,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "DMRC/RSW/KPD-114",
+      "contractor": "King Security Guards Services Private Limited",
+      "scope": "Yellow Line · cleaning of trains and three depots",
+      "awarded": "2021-12-24",
+      "crore": 34.49,
+      "source": "2021",
+      "page": 10,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "DMRC/CHK-Ops-01/2021",
+      "contractor": "KSJ Dynamic Security Pvt Ltd",
+      "scope": "Rajendra Place–New Ashok Nagar and Mandi House on Violet · station cleaning",
+      "awarded": "2022-03-10",
+      "crore": 34.5,
+      "source": "2022",
+      "page": 2,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/violet-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "DMRC/CHK-OPS-02/2021",
+      "contractor": "Godawari Farms and Services",
+      "scope": "Pratap Nagar–Dilshad Garden excluding Kashmere Gate · station cleaning",
+      "awarded": "2022-03-28",
+      "crore": 23.77,
+      "source": "2022",
+      "page": 2,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "DMRC/CHK-Ops-03/2021",
+      "contractor": "MS Support Services Pvt. Ltd.",
+      "scope": "Uttam Nagar East–Patel Nagar · station cleaning",
+      "awarded": "2022-03-17",
+      "crore": 27.86,
+      "source": "2022",
+      "page": 3,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "DMRC/CHK-Ops-04/2021",
+      "contractor": "KSJ Dynamic Security Pvt. Ltd.",
+      "scope": "Dwarka Sector 21–Uttam Nagar West including Airport Express at Sector 21 · station cleaning",
+      "awarded": "2022-03-22",
+      "crore": 29.42,
+      "source": "2022",
+      "page": 3,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/airport-express-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "DMRC/CHK-Ops-05/2021",
+      "contractor": "MS Support Services Pvt. Ltd.",
+      "scope": "Samaypur Badli–Chandni Chowk and Violet at Kashmere Gate · station cleaning",
+      "awarded": "2022-03-25",
+      "crore": 42.0,
+      "source": "2022",
+      "page": 3,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/violet-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "DMRC/CHK-Ops-06/2021",
+      "contractor": "KSJ Dynamic Security Pvt. Ltd.",
+      "scope": "Chawri Bazar–AIIMS and Violet at Central Secretariat · station cleaning",
+      "awarded": "2022-03-28",
+      "crore": 33.1,
+      "source": "2022",
+      "page": 3,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/violet-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "DMRC/CHK-Ops-07/2021",
+      "contractor": "KSJ Dynamic Security Pvt. Ltd.",
+      "scope": "Inderlok–Paschim Vihar East and Kirti Nagar branch · station cleaning",
+      "awarded": "2022-03-16",
+      "crore": 17.78,
+      "source": "2022",
+      "page": 4,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DMRC/CHK-Ops-08/2021",
+      "contractor": "MS Support Services Pvt. Ltd.",
+      "scope": "Botanical Garden–Kalkaji Mandir · station cleaning",
+      "awarded": "2022-03-25",
+      "crore": 24.31,
+      "source": "2022",
+      "page": 4,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "DMRC/CHK-Ops-09/2021",
+      "contractor": "KSJ Dynamic Security Pvt. Ltd.",
+      "scope": "Rithala–Shastri Nagar · station cleaning",
+      "awarded": "2022-04-21",
+      "crore": 21.29,
+      "source": "2022",
+      "page": 5,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "DMRC/CHK-Ops-10/2021",
+      "contractor": "Vogue Security Solutions Pvt. Ltd.",
+      "scope": "Noida Sector 15–City Centre · station cleaning",
+      "awarded": "2022-06-21",
+      "crore": 14.6,
+      "source": "2022",
+      "page": 6,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "DMRC/CHK-Ops-11/2021",
+      "contractor": "MS Support Services Pvt. Ltd.",
+      "scope": "Majlis Park–Durgabai Deshmukh South Campus · station cleaning",
+      "awarded": "2022-07-26",
+      "crore": 33.64,
+      "source": "2022",
+      "page": 8,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DMRC/CHK-Ops-04/2022",
+      "contractor": "Nimbus Harbor Facilities Management Pvt. Ltd.",
+      "scope": "Nehru Enclave–Munirka · station cleaning",
+      "awarded": "2022-08-23",
+      "crore": 23.46,
+      "source": "2022",
+      "page": 8,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DMRC/CHK-Ops-05/2022",
+      "contractor": "ACME Excellent Management Pvt. Ltd.",
+      "scope": "Nehru Enclave–Munirka · station cleaning",
+      "awarded": "2022-09-23",
+      "crore": 24.63,
+      "source": "2022",
+      "page": 8,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "DMRC/CHK-Ops-06/2022",
+      "contractor": "Vogue Security Solutions Pvt. Ltd.",
+      "scope": "Mundka Industrial Area–Brigadier Hoshiar Singh · station cleaning",
+      "awarded": "2022-09-29",
+      "crore": 17.05,
+      "source": "2022",
+      "page": 9,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "DMRC/CHK-Ops-01R/2022",
+      "contractor": "King Security Guards Services Pvt. Ltd.",
+      "scope": "Guru Dronacharya–HUDA City Centre · station cleaning",
+      "awarded": "2022-10-19",
+      "crore": 13.92,
+      "source": "2022",
+      "page": 10,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "DMRC/CHK-Ops-02R/2022",
+      "contractor": "Vogue Security Solutions Private Limited",
+      "scope": "Paschim Vihar West–Mundka · station cleaning",
+      "awarded": "2022-10-19",
+      "crore": 19.25,
+      "source": "2022",
+      "page": 10,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DMRC/CHK-Ops-03R/2022",
+      "contractor": "ACME Excellent Management Private Limited",
+      "scope": "Vasant Vihar–Janakpuri West and Dwarka–Dhansa Bus Stand · station cleaning",
+      "awarded": "2022-11-11",
+      "crore": 35.11,
+      "source": "2022",
+      "page": 11,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/grey-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "DMRC/CHK-Ops-07/2022",
+      "contractor": "Acme Excellent Management Pvt. Ltd.",
+      "scope": "Nehru Place–Badarpur Border · station cleaning",
+      "awarded": "2022-10-19",
+      "crore": 20.5,
+      "source": "2022",
+      "page": 11,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/blue-branch-line",
+      "package": "DMRC/CHK-Ops-08/2022",
+      "contractor": "Nimbus Harbor Facilities Management Pvt. Ltd.",
+      "scope": "Laxmi Nagar–Vaishali · station cleaning",
+      "awarded": "2022-12-06",
+      "crore": 20.3,
+      "source": "2022",
+      "page": 11,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/airport-express-line",
+      "package": "DMRC/CHK-Ops-09/2022",
+      "contractor": "Nimbus Harbor Facilities Management Pvt. Ltd.",
+      "scope": "New Delhi–Airport · station cleaning",
+      "awarded": "2022-10-26",
+      "crore": 15.09,
+      "source": "2022",
+      "page": 11,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "DMRC/CHK-Ops-10/2022",
+      "contractor": "King Security Guards Services Private Limited",
+      "scope": "Sarai–Raja Nahar Singh · station cleaning",
+      "awarded": "2022-12-15",
+      "crore": 23.74,
+      "source": "2022",
+      "page": 11,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "DMRC/CHK-Ops-11/2022",
+      "contractor": "King Security Guards Services Pvt. Ltd",
+      "scope": "Moti Bagh–Mayur Vihar I · station cleaning",
+      "awarded": "2022-12-24",
+      "crore": 27.56,
+      "source": "2022",
+      "page": 11,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "DMRC/RSMDD-15",
+      "contractor": "Q Security Services",
+      "scope": "Mundka and Bahadurgarh · train and depot cleaning",
+      "awarded": "2023-01-09",
+      "crore": 9.88,
+      "source": "2023",
+      "page": 2,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "DMRC/CHK-Ops-12/2022",
+      "contractor": "Nimbus Harbor Facilities Management Private Limited",
+      "scope": "Green Park–Arjangarh · station cleaning",
+      "awarded": "2023-01-13",
+      "crore": 22.58,
+      "source": "2023",
+      "page": 2,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/grey-line",
+      "package": "DMRC/RSW/NJFD/139",
+      "contractor": "M S Vigilant Security Placement Detective Services Private Limited",
+      "scope": "Najafgarh · train and depot cleaning",
+      "awarded": "2023-03-14",
+      "crore": 21.97,
+      "source": "2023",
+      "page": 2,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CAMC 2022-4",
+      "contractor": "Voltas Ltd.",
+      "scope": "Twelve underground stations · climate system maintenance",
+      "awarded": "2023-05-23",
+      "crore": 15.16,
+      "source": "2023",
+      "page": 3,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "DMRC/CHK-Ops-13/2022",
+      "contractor": "Vogue Security Solutions Private Limited",
+      "scope": "Krishna Nagar–Shiv Vihar · station cleaning",
+      "awarded": "2023-04-14",
+      "crore": 20.21,
+      "source": "2023",
+      "page": 4,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "DMRC/CHK-OPS-14/2022",
+      "contractor": "Vogue Security Solutions Private Limited",
+      "scope": "Mayur Vihar Pocket I–Karkarduma Court · station cleaning",
+      "awarded": "2023-05-08",
+      "crore": 23.37,
+      "source": "2023",
+      "page": 4,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "DMRC/CHK-Ops-15/2022",
+      "contractor": "King Security Guards Services Private Limited",
+      "scope": "Shaheed Nagar–Shaheed Sthal · station cleaning",
+      "awarded": "2023-04-24",
+      "crore": 18.69,
+      "source": "2023",
+      "page": 4,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "DMRC/RSW/YBD-08R",
+      "contractor": "VPSSR Facilities",
+      "scope": "Yamuna Bank · train and depot cleaning",
+      "awarded": "2023-05-08",
+      "crore": 20.6,
+      "source": "2023",
+      "page": 4,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "DMRC/RS/AJD/SVD-15",
+      "contractor": "VPSSR Facilities",
+      "scope": "Ajronda and Sarita Vihar · train and depot cleaning",
+      "awarded": "2023-07-25",
+      "crore": 21.93,
+      "source": "2023",
+      "page": 5,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "DMRC/RS/O&M/01/2023R",
+      "contractor": "Alstom Transport India Limited, India",
+      "scope": "Badli depot · outsourced operations",
+      "awarded": "2025-07-25",
+      "crore": 422.1,
+      "source": "2025",
+      "page": 7,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "DMRC/CFS-01R/2024",
+      "contractor": "KSJ DYNAMIC SECURITY PRIVATE LIMITED",
+      "scope": "Red, Yellow (KG–HCC) and Violet lines · passenger assistance",
+      "awarded": "2025-07-25",
+      "crore": 64.85,
+      "source": "2025",
+      "page": 7,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/yellow-line",
+        "metros/delhi/violet-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "RSW/KKD/13",
+      "contractor": "Good Year Security Services",
+      "scope": "Kalindi Kunj · train and depot cleaning",
+      "awarded": "2025-08-12",
+      "crore": 16.51,
+      "source": "2025",
+      "page": 11,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CAMC/02/2025/ECS",
+      "contractor": "Blue Star Limited",
+      "scope": "Shastri Park · climate system maintenance",
+      "awarded": "2025-09-26",
+      "crore": 11.13,
+      "source": "2025",
+      "page": 12,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "RSWC/SPD-202",
+      "contractor": "Godawari Farms and Services",
+      "scope": "Shastri Park · train and depot cleaning",
+      "awarded": "2025-11-21",
+      "crore": 36.18,
+      "source": "2025",
+      "page": 20,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "RSW/KPD-150",
+      "contractor": "Urmila International Services Private Limited",
+      "scope": "Yellow Line · cleaning of trains and depots",
+      "awarded": "2026-02-19",
+      "crore": 39.44,
+      "source": "202602",
+      "page": 1,
+      "category": "Operations & maintenance"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "DMRC/CFS-01/2025",
+      "contractor": "Bimla Enterprises",
+      "scope": "Samaypur Badli–Civil Lines, Dwarka Sector 8–Electronic City, Vaishali branch, Airport Express and Maujpur–Majlis Park · passenger assistance",
+      "awarded": "2026-03-18",
+      "crore": null,
+      "source": "202603",
+      "page": 1,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/blue-line",
+        "metros/delhi/blue-branch-line",
+        "metros/delhi/airport-express-line",
+        "metros/delhi/pink-line"
+      ],
+      "note": "Register terms · INR 68,31,69,085/-"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "DMRC/CFS-02/2025",
+      "contractor": "Cyclops Security and Allied Services Private Limited",
+      "scope": "Green, Pink, Magenta, Grey and Golden corridors · passenger assistance",
+      "awarded": "2026-03-30",
+      "crore": 69.64,
+      "source": "202603",
+      "page": 1,
+      "category": "Operations & maintenance",
+      "otherLines": [
+        "metros/delhi/pink-line",
+        "metros/delhi/magenta-line",
+        "metros/delhi/grey-line",
+        "metros/delhi/golden-line"
+      ]
+    },
+    {
+      "line": "metros/delhi/airport-express-line",
+      "package": "CPD-04R",
+      "contractor": "Macsen Consultancy India Pvt. Ltd. (SPC)",
+      "scope": "Dhaula Kuan · property development",
+      "awarded": "2015-09-08",
+      "crore": null,
+      "source": "2015",
+      "page": 27,
+      "category": "Property & facilities",
+      "note": "Register terms · Lease fee Rs.829/- per square meter per month"
+    },
+    {
+      "line": "metros/delhi/airport-express-line",
+      "package": "CPD-05R",
+      "contractor": "Macsen Consultancy India Pvt. Ltd. (SPC)",
+      "scope": "Dhaula Kuan · property development",
+      "awarded": "2015-09-08",
+      "crore": null,
+      "source": "2015",
+      "page": 27,
+      "category": "Property & facilities",
+      "note": "Register terms · Lease fee Rs.829/- per square meter per month"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CPD-06",
+      "contractor": "Pioneer Marktrade (P) Ltd.",
+      "scope": "Tis Hazari · property development",
+      "awarded": "2015-09-22",
+      "crore": null,
+      "source": "2015",
+      "page": 27,
+      "category": "Property & facilities",
+      "note": "Register terms · Lease fee Rs.582/- per square meter per month"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CPD-26R",
+      "contractor": "Eldeco Infrastructure & Properties Ltd.",
+      "scope": "Malviya Nagar · property development",
+      "awarded": "2017-02-13",
+      "crore": null,
+      "source": "2017",
+      "page": 16,
+      "category": "Property & facilities",
+      "note": "Register terms · Lease fee Rs.212/- per square meter per month"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CPD-39",
+      "contractor": "Pacific Development Corporation Limited",
+      "scope": "Netaji Subhash Place · property development",
+      "awarded": "2017-05-19",
+      "crore": null,
+      "source": "2017",
+      "page": 16,
+      "category": "Property & facilities",
+      "note": "Register terms · Lease fee Rs.1174/- per square meter per month"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CPD-41",
+      "contractor": "PP Buildwell Private Limited",
+      "scope": "Netaji Subhash Place · property development",
+      "awarded": "2017-06-02",
+      "crore": null,
+      "source": "2017",
+      "page": 16,
+      "category": "Property & facilities",
+      "note": "Register terms · Lease fee Rs.786/- per square meter per month"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CPD-37R",
+      "contractor": "Pacific Development Corporation Limited",
+      "scope": "Dwarka Sector 21 · property development",
+      "awarded": "2018-02-17",
+      "crore": null,
+      "source": "2018",
+      "page": 2,
+      "category": "Property & facilities",
+      "otherLines": [
+        "metros/delhi/airport-express-line"
+      ],
+      "note": "Register terms · Rs. 5 Crore as fixed upfront fee + Rs. 600 Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CPD-51",
+      "contractor": "BR Chawla",
+      "scope": "Okhla NSIC · property development",
+      "awarded": "2018-10-31",
+      "crore": null,
+      "source": "2018",
+      "page": 5,
+      "category": "Property & facilities",
+      "note": "Register terms · Rs. 29 Lakhs as fixed upfront fee + Rs. 567.00 Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CPD-49",
+      "contractor": "V Inspirer Facility Management Pvt. Ltd Consortium [Consortium of V Inspirer Facility Management Pvt. Ltd (76%) & KSJ Dynamic Security Pvt. Ltd (24%)]",
+      "scope": "HUDA City Centre · facilities management",
+      "awarded": "2018-12-07",
+      "crore": 5.96,
+      "source": "2018",
+      "page": 5,
+      "category": "Property & facilities"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CPD-48",
+      "contractor": "Pacific Development Corporation Ltd.",
+      "scope": "Jasola Apollo · property development",
+      "awarded": "2019-01-16",
+      "crore": null,
+      "source": "2019",
+      "page": 1,
+      "category": "Property & facilities",
+      "note": "Register terms · Rs. 30 Crores as fixed upfront fee + Rs. 399.38 Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CPD-53",
+      "contractor": "M A Enterprises",
+      "scope": "ESI Hospital · property development",
+      "awarded": "2019-01-09",
+      "crore": null,
+      "source": "2019",
+      "page": 2,
+      "category": "Property & facilities",
+      "note": "Register terms · Rs. 64 Lakhs as fixed upfront fee + Rs. 1083.90 Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CPD-10R3",
+      "contractor": "HPG Consulting India Pvt. Ltd.",
+      "scope": "Dwarka Sector 8 · property development",
+      "awarded": "2019-05-10",
+      "crore": null,
+      "source": "2019",
+      "page": 3,
+      "category": "Property & facilities",
+      "note": "Register terms · Rs. 561/- Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CPD-36R2",
+      "contractor": "Induction Corporate Solutions Pvt. Ltd.",
+      "scope": "Haiderpur Badli · property development",
+      "awarded": "2019-09-24",
+      "crore": null,
+      "source": "2019",
+      "page": 6,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1.02 Crores/- as fixed upfront fee + Rs. 396/- Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CPD-67",
+      "contractor": "Bansal Corporation Limited",
+      "scope": "Old Faridabad · property development",
+      "awarded": "2019-10-07",
+      "crore": null,
+      "source": "2019",
+      "page": 8,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 2.00 Crores/- as fixed upfront fee + Rs. 387/- Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CPD-64R",
+      "contractor": "ANS Constructions Pvt. Ltd.",
+      "scope": "Tughlakabad · property development",
+      "awarded": "2019-10-09",
+      "crore": null,
+      "source": "2019",
+      "page": 8,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 2.65 Crores/- as fixed upfront fee + Rs. 452/- Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CPD-53R",
+      "contractor": "Rcube Projects Pvt. Ltd.",
+      "scope": "ESI Hospital · property development",
+      "awarded": "2019-10-16",
+      "crore": null,
+      "source": "2019",
+      "page": 8,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1.00 Crore/- as fixed upfront fee + Rs. 651/- Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CPD-78R",
+      "contractor": "RCUBE Projects Pvt Ltd.",
+      "scope": "Bata Chowk · property development",
+      "awarded": "2021-02-22",
+      "crore": null,
+      "source": "2021",
+      "page": 1,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 2.26 Crores as fixed upfront fee + Rs. 336/- Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CPD-06R",
+      "contractor": "Ahir Enterprises",
+      "scope": "Tis Hazari · property development",
+      "awarded": "2021-04-16",
+      "crore": null,
+      "source": "2021",
+      "page": 3,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 78 Lakhs as fixed upfront fee + Rs.690/- Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CPD-69R",
+      "contractor": "Aesthetic Living Merchants Private Limited",
+      "scope": "South Extension · property development",
+      "awarded": "2021-05-28",
+      "crore": null,
+      "source": "2021",
+      "page": 3,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 2.01 Crores as fixed upfront fee + Rs. 1801/- Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CPD-86",
+      "contractor": "Ahir Enterprises",
+      "scope": "Chhattarpur · property development",
+      "awarded": "2021-06-10",
+      "crore": null,
+      "source": "2021",
+      "page": 3,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1.50 Crores as fixed upfront fee + Rs. 1926/- Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CPD-82R",
+      "contractor": "Sam India Abhimanyu in consortium with Infinity Spaces And LLP",
+      "scope": "Karkarduma · property development",
+      "awarded": "2021-09-15",
+      "crore": null,
+      "source": "2021",
+      "page": 7,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 7.25 Crores as fixed upfront fee + Rs. 513.90/- Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CPD-75",
+      "contractor": "CIS Global Infratech Private Limited",
+      "scope": "Kashmere Gate, Lal Quila, Jama Masjid and Delhi Gate · property development",
+      "awarded": "2021-08-06",
+      "crore": null,
+      "source": "2021",
+      "page": 7,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 47.76 lacs as fixed upfront fee + Rs. 1009.50/- Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CPD-09R3",
+      "contractor": "Sam India Abhimanyu Housing in consortium with JMD ABODE and BANQUETS PVT. LTD. and INFINITY SPACES LLP",
+      "scope": "Neelam Chowk Ajronda · property development",
+      "awarded": "2021-10-06",
+      "crore": null,
+      "source": "2021",
+      "page": 10,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1.92 Crores as fixed upfront fee + Rs. 336/- Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CPD-60R3",
+      "contractor": "Aggarwal Plaza Private Limited",
+      "scope": "Punjabi Bagh West · property development",
+      "awarded": "2022-08-16",
+      "crore": null,
+      "source": "2022",
+      "page": 8,
+      "category": "Property & facilities",
+      "note": "Amended 25 August 2022. Register terms · INR 1.60 Crores as fixed upfront fee + Rs. 828/- Per Sq. mtr. Per month"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CPD-76R1",
+      "contractor": "Spirit Infrastructure Pvt. Ltd.",
+      "scope": "Badkhal Mor · property development",
+      "awarded": "2023-02-20",
+      "crore": null,
+      "source": "2023",
+      "page": 2,
+      "category": "Property & facilities",
+      "note": "Register terms · Lease Rs. 401 per sqm per month"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CPD-88R",
+      "contractor": "CLML Vehicles Pvt. Ltd.",
+      "scope": "Sector 28 · property development",
+      "awarded": "2023-02-20",
+      "crore": null,
+      "source": "2023",
+      "page": 2,
+      "category": "Property & facilities",
+      "note": "Register terms · Lease Rs. 455 per sqm per month"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CPD-77R",
+      "contractor": "Aggarwal Plaza Pvt. Ltd.",
+      "scope": "Mewala Maharajpur · property development",
+      "awarded": "2023-04-10",
+      "crore": null,
+      "source": "2023",
+      "page": 3,
+      "category": "Property & facilities",
+      "note": "Register terms · Rs. 414 per sq. mtr. per month"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CPD-108",
+      "contractor": "Omkar Bansal",
+      "scope": "Botanical Garden · property development",
+      "awarded": "2023-11-14",
+      "crore": null,
+      "source": "2023",
+      "page": 7,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1200 per sqm per month"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CPD-111",
+      "contractor": "BEL CIBO Hospitality Pvt Ltd.",
+      "scope": "Kirti Nagar · property development",
+      "awarded": "2023-11-28",
+      "crore": null,
+      "source": "2023",
+      "page": 7,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1801 per sqm per month"
+    },
+    {
+      "line": "metros/delhi/airport-express-line",
+      "package": "CPD-105R",
+      "contractor": "Homestay in JV with DND Infra Private Limited",
+      "scope": "New Delhi · property development",
+      "awarded": "2024-03-01",
+      "crore": null,
+      "source": "2024",
+      "page": 2,
+      "category": "Property & facilities",
+      "note": "Register terms · Rs. 426.21 per Sqm per month"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CPD-113-H",
+      "contractor": "ANSH Infomedia Pvt. Ltd.",
+      "scope": "Dwarka Sector 12 · package H",
+      "awarded": "2024-01-09",
+      "crore": null,
+      "source": "2024",
+      "page": 2,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1501.51 per square meter per month"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CPD-118",
+      "contractor": "AANJANEYA ORNAMENTS",
+      "scope": "Okhla NSIC · unit leasing",
+      "awarded": "2024-02-16",
+      "crore": null,
+      "source": "2024",
+      "page": 2,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 41,25,960.00 per month"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CPD-119-A",
+      "contractor": "Sanasunu Hospitality Private Limited",
+      "scope": "Escorts Mujesar · package A",
+      "awarded": "2024-02-14",
+      "crore": null,
+      "source": "2024",
+      "page": 2,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 635.09 per square meter per month"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CPD-119-B",
+      "contractor": "Sanasunu Hospitality Private Limited",
+      "scope": "South Extension · package B",
+      "awarded": "2024-02-14",
+      "crore": null,
+      "source": "2024",
+      "page": 2,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1089.09 per square meter per month"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CPD-128-D",
+      "contractor": "Bhagwan Dass Arora & Co. Pvt. Ltd.",
+      "scope": "East Vinod Nagar · package D",
+      "awarded": "2024-06-07",
+      "crore": null,
+      "source": "2024",
+      "page": 4,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 897.00 per square meter per month"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CPD-128-E",
+      "contractor": "Raj Kumar Khanna and Sons",
+      "scope": "Dwarka Sector 10 · package E",
+      "awarded": "2024-06-07",
+      "crore": null,
+      "source": "2024",
+      "page": 4,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1151.00 per square meter per month"
+    },
+    {
+      "line": "metros/delhi/airport-express-line",
+      "package": "CPD-130",
+      "contractor": "JV of Prithvindu Buildcon & Estates Pvt Ltd. and Savita Retail Stores Pvt Ltd.",
+      "scope": "Dhaula Kuan · property development",
+      "awarded": "2024-06-10",
+      "crore": null,
+      "source": "2024",
+      "page": 4,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1350.00 per square meter per month"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CPD-129",
+      "contractor": "Pyare Lal Coir Products Pvt. Ltd.",
+      "scope": "Mayur Vihar Extension · property development",
+      "awarded": "2024-06-20",
+      "crore": null,
+      "source": "2024",
+      "page": 4,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 858.00 per square meter per month"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CPD-132-K",
+      "contractor": "Vivaan Desh Nirman Private Limited",
+      "scope": "Sarai I · package K",
+      "awarded": "2024-06-20",
+      "crore": null,
+      "source": "2024",
+      "page": 4,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 558.00 per square meter per month"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CPD-132-G",
+      "contractor": "Vivaan Desh Nirman Private Limited",
+      "scope": "Sarai II · package G",
+      "awarded": "2024-06-20",
+      "crore": null,
+      "source": "2024",
+      "page": 4,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 558.00 per square meter per month"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CPD-111R",
+      "contractor": "Indraprastha Automobiles Pvt. Ltd.",
+      "scope": "Kirti Nagar · property development",
+      "awarded": "2024-05-17",
+      "crore": null,
+      "source": "2024",
+      "page": 4,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 969.48 per Sqm per month"
+    },
+    {
+      "line": "metros/delhi/pink-line",
+      "package": "CPD-136",
+      "contractor": "PSP Construction Company",
+      "scope": "Shalimar Bagh · property development",
+      "awarded": "2024-12-17",
+      "crore": null,
+      "source": "2024",
+      "page": 9,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1269 per sqm per month"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CPD-139",
+      "contractor": "PVS Multiplex India Private Limited",
+      "scope": "Millennium City Centre Gurugram · property development",
+      "awarded": "2025-01-07",
+      "crore": null,
+      "source": "2025",
+      "page": 1,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1111 per sqm per month"
+    },
+    {
+      "line": "metros/delhi/airport-express-line",
+      "package": "CPD-130R",
+      "contractor": "PMS-PAPL JV (Pranetra Manpower Solutions and Prathvi Associates)",
+      "scope": "Dhaula Kuan · property development",
+      "awarded": "2025-04-09",
+      "crore": null,
+      "source": "2025",
+      "page": 4,
+      "category": "Property & facilities",
+      "note": "Register terms · INR1395.00"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CPD-141",
+      "contractor": "Guru Kripa Bartan Bhandar",
+      "scope": "Sarai · property development",
+      "awarded": "2025-04-23",
+      "crore": null,
+      "source": "2025",
+      "page": 4,
+      "category": "Property & facilities",
+      "note": "Register terms · INR560.00"
+    },
+    {
+      "line": "metros/delhi/violet-line",
+      "package": "CPD-142R",
+      "contractor": "Sky International",
+      "scope": "Sarai · property development",
+      "awarded": "2025-05-29",
+      "crore": null,
+      "source": "2025",
+      "page": 5,
+      "category": "Property & facilities",
+      "note": "Register terms · INR424.00"
+    },
+    {
+      "line": "metros/delhi/blue-branch-line",
+      "package": "CPD-145",
+      "contractor": "Vijay Logistics Limited",
+      "scope": "Anand Vihar · property development",
+      "awarded": "2025-07-17",
+      "crore": null,
+      "source": "2025",
+      "page": 7,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 751 per sqm per month"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CPD-137R",
+      "contractor": "GLOBEDGE EXIM PRIVATE LIMITED",
+      "scope": "Okhla NSIC · property development",
+      "awarded": "2025-07-30",
+      "crore": null,
+      "source": "2025",
+      "page": 7,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1276 per sqm per month"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CPD-148",
+      "contractor": "KAKS AND BILLS PVT. LTD.",
+      "scope": "Indraprastha · property development",
+      "awarded": "2025-07-30",
+      "crore": null,
+      "source": "2025",
+      "page": 7,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1651 per sqm per month"
+    },
+    {
+      "line": "metros/delhi/green-line",
+      "package": "CPD-83R1",
+      "contractor": "Vijay Logistics Limited",
+      "scope": "Mundka depot · property development",
+      "awarded": "2025-09-04",
+      "crore": null,
+      "source": "2025",
+      "page": 12,
+      "category": "Property & facilities",
+      "note": "Register terms · Rs 51 per sqm per month"
+    },
+    {
+      "line": "metros/delhi/blue-line",
+      "package": "CPD-153",
+      "contractor": "Vijay Transport Corporation (Prop. Ravinder Singh Dhaka)",
+      "scope": "Uttam Nagar East · property development",
+      "awarded": "2026-02-02",
+      "crore": null,
+      "source": "202602",
+      "page": 1,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1150 per sqm per month"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CPD-135R1",
+      "contractor": "Ayush Services & Consultancy",
+      "scope": "Azadpur · property development",
+      "awarded": "2026-02-09",
+      "crore": null,
+      "source": "202602",
+      "page": 1,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 411 per sqm per month"
+    },
+    {
+      "line": "metros/delhi/yellow-line",
+      "package": "CPD-P-01/2025",
+      "contractor": "Lakhvinder Singh",
+      "scope": "Millennium City Centre Gurugram · licensing",
+      "awarded": "2026-02-03",
+      "crore": null,
+      "source": "202602",
+      "page": 1,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 284.10 per sqm per month"
+    },
+    {
+      "line": "metros/delhi/airport-express-line",
+      "package": "CPD-FMS-NDRS-05",
+      "contractor": "Florida Facilities Management Pvt. Ltd.",
+      "scope": "New Delhi · facilities management",
+      "awarded": "2026-03-17",
+      "crore": null,
+      "source": "202603",
+      "page": 1,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 10,13,50,307.62/-"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "CPD-156",
+      "contractor": "B. R. Chawla",
+      "scope": "Deepali Chowk · property development",
+      "awarded": "2026-03-17",
+      "crore": null,
+      "source": "202603",
+      "page": 1,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 1602/- per sqm per month"
+    },
+    {
+      "line": "metros/delhi/red-line",
+      "package": "CPD-152",
+      "contractor": "Vijay Transport Corporation",
+      "scope": "Jhilmil · property development",
+      "awarded": "2026-03-13",
+      "crore": null,
+      "source": "202603",
+      "page": 2,
+      "category": "Property & facilities",
+      "note": "Register terms · INR 665 per sqm per month"
+    },
+    {
+      "line": "metros/delhi/magenta-line",
+      "package": "DC-06",
+      "contractor": "HCC–VCCL JV (Hindustan Construction and Vensar Construction)",
+      "scope": "Krishna Park Extension · station, twin tunnels, ramp and subway",
+      "awarded": "2020-01-06",
+      "crore": 489,
+      "source": "DC06",
+      "page": 1,
+      "category": "Civil",
+      "note": "DMRC work experience certificate. Revised value ₹504.97 crore."
+    }
+  ],
+  "unassigned": [
+    {
+      "package": "CT-3R",
+      "contractor": "Voestalpine Schienen Gmbh",
+      "scope": "Phase III · hardened rails",
+      "category": "Track",
+      "awarded": "2013-06-21",
+      "terms": "INR 56.75 crore",
+      "source": "2015",
+      "page": 21
+    },
+    {
+      "package": "CT-5",
+      "contractor": "Vossloh Cogifer",
+      "scope": "Phase III · turnouts and crossovers",
+      "category": "Track",
+      "awarded": "2013-06-20",
+      "terms": "INR 76.92 crore",
+      "source": "2015",
+      "page": 21
+    },
+    {
+      "package": "CT-7",
+      "contractor": "Vossloh Fastening Systems Gmbh",
+      "scope": "Phase III · fastening systems",
+      "category": "Track",
+      "awarded": "2014-06-04",
+      "terms": "INR 7.81 crore",
+      "source": "2015",
+      "page": 21
+    },
+    {
+      "package": "CT-12",
+      "contractor": "Mitsui & Co. Ltd.",
+      "scope": "Phase III · hardened rails",
+      "category": "Track",
+      "awarded": "2015-06-23",
+      "terms": "INR 28.63 crore",
+      "source": "2015",
+      "page": 22
+    },
+    {
+      "package": "CE-19",
+      "contractor": "Consortium of Cranex and IFE",
+      "scope": "Phase III · moving walkways",
+      "category": "Electrical & mechanical",
+      "awarded": "2015-07-09",
+      "terms": "INR 42.64 crore",
+      "source": "2015",
+      "page": 25
+    },
+    {
+      "package": "CS25",
+      "contractor": "Consortium of Agrahari Communications & Momentum Techsys Pvt. Ltd.",
+      "scope": "Phase III · fare collection at 53 stations",
+      "category": "Signalling & telecom",
+      "awarded": "2015-08-10",
+      "terms": "INR 9.63 crore",
+      "source": "2015",
+      "page": 27
+    },
+    {
+      "package": "CT-20",
+      "contractor": "Plasser & Theurer",
+      "scope": "Track tamping equipment and parts",
+      "category": "Track",
+      "awarded": "2016-02-10",
+      "terms": "0.31 Crore Euros",
+      "source": "2017",
+      "page": 11
+    },
+    {
+      "package": "CT-30R",
+      "contractor": "LORAM Maintenance of Way Inc",
+      "scope": "Rail grinding equipment and parts",
+      "category": "Track",
+      "awarded": "2016-12-29",
+      "terms": "INR 46.70 crore",
+      "source": "2017",
+      "page": 12
+    },
+    {
+      "package": "CE/SPV-05",
+      "contractor": "Vivaan Solar Pvt. Ltd.",
+      "scope": "Staff housing · rooftop solar",
+      "category": "Electrical & mechanical",
+      "awarded": "2017-12-18",
+      "terms": "INR 12.10 crore",
+      "source": "2017",
+      "page": 14
+    },
+    {
+      "package": "O&M/A-28",
+      "contractor": "Thales Communications & Security S.A.S.",
+      "scope": "Fare collection upgrades",
+      "category": "Signalling & telecom",
+      "awarded": "2016-03-16",
+      "terms": "INR 3.69 crore",
+      "source": "2017",
+      "page": 15
+    },
+    {
+      "package": "DMRC/TVS-01/2017-Lot-1",
+      "contractor": "Nuvision Commercial & Escort Services",
+      "scope": "Ticket vending",
+      "category": "Operations & maintenance",
+      "awarded": "2017-11-09",
+      "terms": "INR 52.06 crore",
+      "source": "2017",
+      "page": 19
+    },
+    {
+      "package": "DMRC/TVS-01/2017-Lot-2",
+      "contractor": "JMD Consultants",
+      "scope": "Ticket vending",
+      "category": "Operations & maintenance",
+      "awarded": "2017-11-09",
+      "terms": "INR 34.32 crore",
+      "source": "2017",
+      "page": 19
+    },
+    {
+      "package": "DMRC/TVS-02/2017-Lot-1",
+      "contractor": "Nuvision Commercial & Escort Services",
+      "scope": "Ticket vending",
+      "category": "Operations & maintenance",
+      "awarded": "2017-11-09",
+      "terms": "INR 52.18 crore",
+      "source": "2017",
+      "page": 20
+    },
+    {
+      "package": "DMRC/TVS-02/2017-Lot-2",
+      "contractor": "JMD Consultants",
+      "scope": "Ticket vending",
+      "category": "Operations & maintenance",
+      "awarded": "2017-11-09",
+      "terms": "INR 36.56 crore",
+      "source": "2017",
+      "page": 20
+    },
+    {
+      "package": "CFS-01/2017-Lot-1",
+      "contractor": "Bedi & Bedi Associates",
+      "scope": "Passenger assistance",
+      "category": "Operations & maintenance",
+      "awarded": "2017-08-11",
+      "terms": "INR 22.38 crore",
+      "source": "2017",
+      "page": 20
+    },
+    {
+      "package": "CFS-01/2017-Lot-2",
+      "contractor": "Kore Security Services",
+      "scope": "Passenger assistance",
+      "category": "Operations & maintenance",
+      "awarded": "2017-08-11",
+      "terms": "INR 15.49 crore",
+      "source": "2017",
+      "page": 20
+    },
+    {
+      "package": "WWS-01/2017",
+      "contractor": "KORE Security Services",
+      "scope": "Station security",
+      "category": "Operations & maintenance",
+      "awarded": "2018-03-20",
+      "terms": "INR 26.56 crore",
+      "source": "2018",
+      "page": 2
+    },
+    {
+      "package": "CE/SPV-06",
+      "contractor": "Hero Solar Energy Private Limited",
+      "scope": "Solar power at DMRC sites",
+      "category": "Electrical & mechanical",
+      "awarded": "2018-07-02",
+      "terms": "INR 53.60 crore",
+      "source": "2018",
+      "page": 4
+    },
+    {
+      "package": "CFS-01/2018",
+      "contractor": "Kore Security Services",
+      "scope": "Passenger assistance",
+      "category": "Operations & maintenance",
+      "awarded": "2019-04-01",
+      "terms": "INR 31.47 crore",
+      "source": "2019",
+      "page": 4
+    },
+    {
+      "package": "LMC-01/2019",
+      "contractor": "Uber India Systems Private Limited",
+      "scope": "App-based last-mile cabs",
+      "category": "Operations & maintenance",
+      "awarded": "2019-06-14",
+      "terms": "0.05 + GST (Annual Rent Per Year for 210 Locations)",
+      "source": "2019",
+      "page": 4
+    },
+    {
+      "package": "TELE-01/2020",
+      "contractor": "RailTel Corporation of India Limited",
+      "scope": "Station IP/MPLS communications network",
+      "category": "Signalling & telecom",
+      "awarded": "2021-03-12",
+      "terms": "INR 7.22 crore",
+      "source": "2021",
+      "page": 2
+    },
+    {
+      "package": "DMRC/RSW/KPD-109",
+      "contractor": "Sidwal Refrigeration Industries Pvt Ltd",
+      "scope": "Train air conditioning overhaul",
+      "category": "Rolling stock",
+      "awarded": "2021-03-01",
+      "terms": "INR 30.08 crore",
+      "source": "2021",
+      "page": 2
+    },
+    {
+      "package": "DE-07",
+      "contractor": "Johnson Lifts Private Limited",
+      "scope": "Phase IV · escalator leasing",
+      "category": "Electrical & mechanical",
+      "awarded": "2021-08-10",
+      "terms": "INR 651.23 crore",
+      "source": "2021",
+      "page": 6
+    },
+    {
+      "package": "OFW-01",
+      "contractor": "Punjab National Bank",
+      "scope": "Coin supply and cash collection",
+      "category": "Operations & maintenance",
+      "awarded": "2021-08-27",
+      "terms": "INR 12.17 crore",
+      "source": "2021",
+      "page": 8
+    },
+    {
+      "package": "DE-06",
+      "contractor": "Johnson Lifts Private Limited",
+      "scope": "Phase IV · lift leasing",
+      "category": "Electrical & mechanical",
+      "awarded": "2022-01-17",
+      "terms": "INR 216.87 crore",
+      "source": "2022",
+      "page": 1
+    },
+    {
+      "package": "DE-04",
+      "contractor": "KEC International Limited",
+      "scope": "Phase IV · power substations and cabling",
+      "category": "Electrical & mechanical",
+      "awarded": "2022-03-28",
+      "terms": "INR 267.98 crore",
+      "source": "2022",
+      "page": 1
+    },
+    {
+      "package": "DS24",
+      "contractor": "Consortium of Revenue Collection Systems France SAS and Paytm Payments Bank limited",
+      "scope": "Fare collection upgrades for Phases I–III",
+      "category": "Signalling & telecom",
+      "awarded": "2022-01-06",
+      "terms": "Eq. INR 335.31 (EURO 31,40,219 USD 23,65,571 INR 2,89,49,02,682)",
+      "source": "2022",
+      "page": 2
+    },
+    {
+      "package": "DS-14",
+      "contractor": "Consortium of Motorola Solutions India Private Limited and Motorola Solutions Asia Pacific Limited",
+      "scope": "Phase IV priority corridors · radio",
+      "category": "Signalling & telecom",
+      "awarded": "2022-06-22",
+      "terms": "INR 81.16 crore",
+      "source": "2022",
+      "page": 5
+    },
+    {
+      "package": "DS-12",
+      "contractor": "Bharat Electronics Ltd.",
+      "scope": "Phase IV priority corridors · telephone system",
+      "category": "Signalling & telecom",
+      "awarded": "2023-02-09",
+      "terms": "INR 34.74 crore",
+      "source": "2023",
+      "page": 1
+    },
+    {
+      "package": "DS-16",
+      "contractor": "Tata Advanced Systems Limited",
+      "scope": "Phase IV priority corridors · CCTV",
+      "category": "Signalling & telecom",
+      "awarded": "2023-02-06",
+      "terms": "Eq. INR 46.76 Cr.",
+      "source": "2023",
+      "page": 1
+    },
+    {
+      "package": "RSWC/SPD-186",
+      "contractor": "Consortium of Autometers Alliance Ltd and 2XM Consult Pty. Ltd.",
+      "scope": "RS-1 train retrofits",
+      "category": "Rolling stock",
+      "awarded": "2023-03-22",
+      "terms": "INR 80.12 crore",
+      "source": "2023",
+      "page": 2
+    },
+    {
+      "package": "OEW-01/2022",
+      "contractor": "JV of Powerguru Infratech Private Limited & Krishna Refrigeration",
+      "scope": "Overhead conductor repositioning",
+      "category": "Electrical & mechanical",
+      "awarded": "2023-02-28",
+      "terms": "INR 11.14 crore",
+      "source": "2023",
+      "page": 2
+    },
+    {
+      "package": "CAMC-2022-3",
+      "contractor": "Johnsons Lifts Pvt Ltd",
+      "scope": "Phase III · maintenance of 291 lifts",
+      "category": "Operations & maintenance",
+      "awarded": "2023-03-28",
+      "terms": "INR 92.76 crore",
+      "source": "2023",
+      "page": 3
+    },
+    {
+      "package": "DS-11R",
+      "contractor": "HFCL Limited",
+      "scope": "Phase IV priority corridors · fibre optic transmission",
+      "category": "Signalling & telecom",
+      "awarded": "2023-05-30",
+      "terms": "INR 68.57 crore",
+      "source": "2023",
+      "page": 3
+    },
+    {
+      "package": "DS-15",
+      "contractor": "Autometers Alliance Limited",
+      "scope": "Phase IV priority corridors · information displays, announcements and clocks",
+      "category": "Signalling & telecom",
+      "awarded": "2023-05-02",
+      "terms": "INR 48.55 crore",
+      "source": "2023",
+      "page": 3
+    },
+    {
+      "package": "DCS-1B",
+      "contractor": "PADECO-Mott Macdonald- Hill-Barsyl Consortium in Sub Con with Mott Macdonald Private Ltd -Prabhavi",
+      "scope": "Phase IV implementation consultancy",
+      "category": "Design",
+      "awarded": "2023-10-13",
+      "terms": "Eq. INR 117.57",
+      "source": "2023",
+      "page": 6
+    },
+    {
+      "package": "Tele03/2023",
+      "contractor": "Sinewave Power Technologies Pvt. Ltd.",
+      "scope": "Backup power maintenance at stations",
+      "category": "Operations & maintenance",
+      "awarded": "2024-02-21",
+      "terms": "INR 25.92 crore",
+      "source": "2024",
+      "page": 3
+    },
+    {
+      "package": "CAMC-2023-3",
+      "contractor": "RAAL Esclators Pvt. Ltd.",
+      "scope": "Phase III · maintenance of 252 escalators",
+      "category": "Operations & maintenance",
+      "awarded": "2024-04-22",
+      "terms": "INR 56.99 crore",
+      "source": "2024",
+      "page": 4
+    },
+    {
+      "package": "EOM/2024-01",
+      "contractor": "Shyam Indus Power Solution Pvt. Ltd",
+      "scope": "Cable replacement on elevated corridors",
+      "category": "Electrical & mechanical",
+      "awarded": "2024-07-12",
+      "terms": "INR 24.88 Crores",
+      "source": "2024",
+      "page": 6
+    },
+    {
+      "package": "DE/SPV-05",
+      "contractor": "APM Projects Pvt. Ltd.",
+      "scope": "Phase IV · solar generation",
+      "category": "Electrical & mechanical",
+      "awarded": "2024-07-24",
+      "terms": "INR 4.40 per kWh",
+      "source": "2024",
+      "page": 6
+    },
+    {
+      "package": "EOM/2024-2",
+      "contractor": "Shyam Indus Power Solutions Private Limited",
+      "scope": "Copper cable replacement",
+      "category": "Electrical & mechanical",
+      "awarded": "2024-09-17",
+      "terms": "INR 18.45 crore",
+      "source": "2024",
+      "page": 6
+    },
+    {
+      "package": "DT-13B",
+      "contractor": "CJ DARCL Logistics Limited",
+      "scope": "Rail transport from Raigarh to Delhi",
+      "category": "Track",
+      "awarded": "2024-07-05",
+      "terms": "INR 11.69 crore",
+      "source": "2024",
+      "page": 8
+    },
+    {
+      "package": "Tele-04/2024",
+      "contractor": "Praruh Pvt Ltd",
+      "scope": "Transmission upgrade to IP-MPLS",
+      "category": "Signalling & telecom",
+      "awarded": "2024-10-17",
+      "terms": "Rs.16.36",
+      "source": "2024",
+      "page": 9
+    },
+    {
+      "package": "AFC-07/2024",
+      "contractor": "Aurionpro Solutions Limited",
+      "scope": "Phases I–III · fare gates",
+      "category": "Signalling & telecom",
+      "awarded": "2024-12-04",
+      "terms": "Rs.39.09",
+      "source": "2024",
+      "page": 9
+    },
+    {
+      "package": "OH/ESC/O&M/2025/01",
+      "contractor": "Johnson Lifts Pvt. Ltd.",
+      "scope": "Escalator overhauls",
+      "category": "Operations & maintenance",
+      "awarded": "2025-08-13",
+      "terms": "INR 31.77 crore",
+      "source": "2025",
+      "page": 11
+    },
+    {
+      "package": "RSW/KKD/11",
+      "contractor": "Brady Services Private Limited",
+      "scope": "Train equipment maintenance across depots",
+      "category": "Rolling stock",
+      "awarded": "2025-09-18",
+      "terms": "INR 17.38 Cr.",
+      "source": "2025",
+      "page": 12
     }
   ]
 }

@@ -1,0 +1,432 @@
+{
+  "metros/delhi/red-line": {
+    "direction": "Rithala → Shaheed Sthal",
+    "stops": [
+      [
+        "Rithala",
+        "DCDD-03",
+        "D2E-UD-01",
+        "CS-57",
+        "TELE-02/2020(R)",
+        "CHK-W-03/2015",
+        "DMRC/CHK-Ops-09/2021",
+        "DMRC/CFS-01R/2024"
+      ],
+      ["Netaji Subhash Place", "CPD-41"],
+      ["Shastri Nagar", "MMI/Civil/04"],
+      ["Pratap Nagar", "CHK-W-02/2015", "DMRC/CHK-OPS-02/2021"],
+      ["Tis Hazari", "CPD-06", "CPD-06R"],
+      [
+        "Shastri Park",
+        "iCBTC-02",
+        "CS-55",
+        "RSWC/SPD-170",
+        "RSWC/SPD-180",
+        "CAMC/02/2025/ECS",
+        "RSWC/SPD-202"
+      ],
+      ["Shahdara crew control", "TRAIN-OPS-03/2023"],
+      ["Jhilmil", "CPD-152"],
+      [
+        "Dilshad Garden",
+        "CEUD-04",
+        "CC-87",
+        "CT-13",
+        "CT-15",
+        "CT-25R",
+        "GS01",
+        "CS-12B",
+        "CS-26"
+      ],
+      ["Shaheed Nagar", "CC-111R", "CHK-W-06R/2017", "DMRC/CHK-Ops-15/2022"],
+      ["Arthala", "CEUD-03"],
+      ["Hindon River", "CEUD-05"]
+    ]
+  },
+  "metros/delhi/yellow-line": {
+    "direction": "Samaypur Badli → Millennium City Centre",
+    "stops": [
+      [
+        "Samaypur Badli",
+        "CC-02",
+        "CC-63",
+        "CC-35",
+        "CC-93",
+        "CT-4",
+        "CC-117",
+        "CT-21",
+        "CT-29",
+        "DMRC/CHK-Ops-05/2021",
+        "DMRC/RS/O&M/01/2023R",
+        "DMRC/CFS-01/2025"
+      ],
+      ["Haiderpur Badli Mor", "CPD-36R2"],
+      ["Jahangirpuri", "MMI/Civil/04", "Tele-10/2025", "CHK-W-08/2016"],
+      ["Azadpur", "CPD-135R1"],
+      ["GTB Nagar", "ELECT/O&M/02/2017", "BMS Upgradation-01"],
+      ["Vishwa Vidyalaya", "MC1A"],
+      ["Kashmere Gate", "MC1B", "DMRC/CFS-01R/2024", "TRAIN-OPS-02/2023"],
+      ["Chandni Chowk", "MMI/Civil/05"],
+      ["Chawri Bazar", "CHK-W-06/2016", "DMRC/CHK-Ops-06/2021"],
+      ["Udyog Bhawan", "Elect/O&M/01(R)/2017"],
+      ["Green Park", "CHK-W-07R/2016", "DMRC/CHK-Ops-12/2022"],
+      ["Malviya Nagar", "CPD-26R"],
+      ["Chhattarpur", "CPD-86"],
+      ["Guru Dronacharya", "CHK-W-05/2016", "DMRC/CHK-Ops-01R/2022"],
+      ["Millennium City Centre", "CPD-49", "CPD-139", "CPD-P-01/2025"]
+    ]
+  },
+  "metros/delhi/blue-line": {
+    "direction": "Dwarka Sector 21 → Noida Electronic City",
+    "stops": [
+      [
+        "Dwarka Sector 21",
+        "ELECT/O&M/02/2017",
+        "CHK-W-11/2015",
+        "DMRC/CHK-Ops-04/2021",
+        "CPD-37R"
+      ],
+      ["Dwarka Sector 8", "CPD-10R3", "DMRC/CFS-01/2025"],
+      ["Dwarka Sector 10", "CPD-128-E"],
+      ["Dwarka Sector 12", "CPD-113-H"],
+      ["Dwarka Mor", "MMI/Civil/04"],
+      ["Uttam Nagar East", "CHK-W-10/2015", "DMRC/CHK-Ops-03/2021", "CPD-153"],
+      ["Kirti Nagar", "CPD-111", "CPD-111R"],
+      ["Rajendra Place", "CHK-W-09/2015", "DMRC/CHK-Ops-01/2021"],
+      ["Barakhambha Road", "BMS Upgradation-01"],
+      ["Indraprastha", "CPD-148"],
+      ["Yamuna Bank", "D2T-05", "DMRC/RSW/YBD-08R"],
+      ["Mayur Vihar Extension", "CPD-129"],
+      ["Noida Sector 15", "CHK-W-08/2015", "DMRC/CHK-Ops-10/2021"],
+      ["Botanical Garden", "CPD-108"],
+      [
+        "Noida City Centre",
+        "CC-94",
+        "CCDD-14",
+        "CT-13",
+        "CT-15",
+        "CC-104",
+        "CT-17",
+        "CT-25R",
+        "CS-10",
+        "CS-12B",
+        "CS-26",
+        "CC-145"
+      ],
+      ["Noida Sector 34", "CC-116", "CHK-W-09/2017"],
+      ["Noida Electronic City", "CE-28", "CC-129", "CT-33RRR", "DT-19"]
+    ]
+  },
+  "metros/delhi/blue-branch-line": {
+    "direction": "Yamuna Bank → Vaishali",
+    "stops": [
+      ["Yamuna Bank", "blue-branch-afcons-2009-10", "DMRC/CFS-01/2025"],
+      ["Laxmi Nagar", "MMI/Civil/05", "CHK-W-12/2015", "DMRC/CHK-Ops-08/2022"],
+      ["Anand Vihar", "CPD-145"]
+    ]
+  },
+  "metros/delhi/green-line": {
+    "direction": "Inderlok → Brigadier Hoshiar Singh",
+    "stops": [
+      [
+        "Inderlok",
+        "DCDD-01(R)",
+        "D2C-06",
+        "D2E-12",
+        "CHK-W-13R/2015",
+        "DMRC/CHK-Ops-07/2021"
+      ],
+      ["Kirti Nagar branch", "DMRC/CFS-02/2025"],
+      ["Punjabi Bagh", "CC-136"],
+      ["Paschim Vihar West", "CHK-W-14/2015", "DMRC/CHK-Ops-02R/2022"],
+      [
+        "Mundka",
+        "CC-47",
+        "CC-76",
+        "TRAIN-OPS-03/2023",
+        "CT-11",
+        "CC-119",
+        "CPD-83R1"
+      ],
+      ["Mundka Industrial Area", "CHK-W-05/2017", "DMRC/CHK-Ops-06/2022"],
+      ["Tikri Border", "CC-106"],
+      ["Bahadurgarh", "CC-43", "CC-39", "CC-57", "CC-61", "CT-21", "CC-43A(R)"]
+    ]
+  },
+  "metros/delhi/violet-line": {
+    "direction": "Kashmere Gate → Raja Nahar Singh",
+    "stops": [
+      [
+        "Kashmere Gate",
+        "CC-07",
+        "CC-07B(R)",
+        "CT-2R",
+        "CT-31",
+        "CAMC-01R/2019",
+        "DMRC/CHK-Ops-05/2021",
+        "DMRC/CFS-01R/2024",
+        "CPD-75"
+      ],
+      ["Lal Quila", "CC-07C", "CC-07D"],
+      ["Jama Masjid", "CC-05"],
+      ["ITO", "CHK-W-15/2015"],
+      ["Mandi House", "CC-01", "DMRC/CHK-Ops-01/2021"],
+      ["Central Secretariat", "Elect/O&M/01(R)/2017", "DMRC/CHK-Ops-06/2021"],
+      ["Nehru Place", "MMI/Civil/04", "CHK-W-16/2015", "DMRC/CHK-Ops-07/2022"],
+      ["Sarita Vihar depot", "DE-02-Lot-2", "DE-12"],
+      ["Jasola Apollo", "CPD-48"],
+      ["Tughlakabad", "CPD-64R"],
+      [
+        "Badarpur",
+        "TRAIN-OPS-02/2023",
+        "CC-06",
+        "CC-10",
+        "CC-11",
+        "CT-4",
+        "CT-9"
+      ],
+      [
+        "Sarai",
+        "CC-45R",
+        "CC-16",
+        "CC-65",
+        "CC-73",
+        "CHK-W-10/2017",
+        "DMRC/CHK-Ops-10/2022",
+        "CPD-132-K",
+        "CPD-132-G",
+        "CPD-141",
+        "CPD-142R"
+      ],
+      ["NHPC Chowk", "CC-68"],
+      ["Mewala Maharajpur", "CPD-77R"],
+      ["Sector 28", "CPD-88R"],
+      ["Badkhal Mor", "CPD-76R1"],
+      ["Old Faridabad", "CPD-67"],
+      ["Neelam Chowk Ajronda", "CC-33", "CC-36", "CPD-09R3"],
+      ["Bata Chowk", "CPD-78R"],
+      [
+        "Escorts Mujesar",
+        "CEUD-02",
+        "CC-77",
+        "CT-13",
+        "CT-15",
+        "CT-18",
+        "CT-17",
+        "CPD-119-A"
+      ],
+      ["NCB", "CC-115"]
+    ]
+  },
+  "metros/delhi/pink-line": {
+    "direction": "Majlis Park → INA → Maujpur → Shiv Vihar · ring closure last",
+    "stops": [
+      [
+        "Majlis Park",
+        "CC-14",
+        "CC-25",
+        "CC-37",
+        "CC-44",
+        "CC-53",
+        "CC-58",
+        "CT-1A",
+        "DC-27",
+        "CHK-W-01/2017",
+        "DMRC/CHK-Ops-11/2021",
+        "DMRC/CFS-02/2025"
+      ],
+      ["Azadpur", "CC-04"],
+      ["Shalimar Bagh", "CC-30", "CPD-136"],
+      ["Netaji Subhash Place", "CC-132R", "CPD-39"],
+      ["Shakurpur", "CC-28", "CC-52"],
+      ["Punjabi Bagh West", "CC-95", "CC-136", "CPD-60R3"],
+      ["ESI Hospital", "CPD-53", "CPD-53R"],
+      ["Naraina Vihar", "CC-20"],
+      ["Delhi Cantt", "CC-17"],
+      ["Moti Bagh", "CHK-W-03/2017", "DMRC/CHK-Ops-11/2022"],
+      ["Bhikaji Cama Place", "CC-18", "CC-18A(R)", "CC-18J", "CC-109"],
+      ["Sarojini Nagar", "CC-18N"],
+      ["INA", "CC-18V"],
+      ["South Extension", "CC-18AC", "CC-18M", "CPD-69R", "CPD-119-B"],
+      ["Lajpat Nagar", "CC-24", "CT-1B"],
+      ["Hazrat Nizamuddin", "CC-19R"],
+      ["Yamuna crossing", "CC-03"],
+      ["Mayur Vihar I", "CC-83A", "CC-26R", "CC-83"],
+      [
+        "Mayur Vihar Pocket I",
+        "CC-125R2",
+        "CHK-W-04/2017",
+        "DMRC/CHK-OPS-14/2022"
+      ],
+      ["East Vinod Nagar", "CEUD-01", "CPD-128-D"],
+      ["Vinod Nagar depot", "CC-13", "CC-40", "CC-86R", "CC-97", "CT-21"],
+      ["Karkarduma", "CPD-82R"],
+      ["Karkarduma Court", "CC-62", "CC-64R"],
+      ["Krishna Nagar", "CC-12", "CHK-W-02/2017", "DMRC/CHK-Ops-13/2022"],
+      ["Johri Enclave", "CC-41"],
+      [
+        "Maujpur → Majlis Park",
+        "DCDD-03",
+        "DEUD-03",
+        "DE-01-Lot-1",
+        "DC-02",
+        "DC-11",
+        "DE-14",
+        "DT-05",
+        "DT-07",
+        "DS-05R",
+        "DS-08",
+        "DT-02R",
+        "DC-12",
+        "DMRC/CFS-01/2025"
+      ]
+    ]
+  },
+  "metros/delhi/magenta-line": {
+    "direction": "Botanical Garden → Janakpuri West → RK Ashram Marg",
+    "stops": [
+      [
+        "Botanical Garden",
+        "CC-82",
+        "CT-13",
+        "CT-15",
+        "CT-24",
+        "CC-133",
+        "DMRC/CHK-Ops-08/2021",
+        "DMRC/CFS-02/2025"
+      ],
+      ["Amity Noida", "CEUD-01"],
+      ["Yamuna crossing", "CC-08"],
+      [
+        "Kalindi Kunj",
+        "CC-15",
+        "CC-38",
+        "CC-59",
+        "CC-92",
+        "CC-98",
+        "CC-99",
+        "CT-2R",
+        "RSW/KKD/13"
+      ],
+      ["Jasola Vihar", "CC-90", "CC-113"],
+      ["Okhla NSIC", "CC-79R", "CPD-51", "CPD-118", "CPD-137R"],
+      ["Kalkaji Mandir", "CAMC2022-1", "CC-23", "CC-23D"],
+      [
+        "Nehru Enclave",
+        "CC-23C",
+        "CHK-W-08/2017",
+        "DMRC/CHK-Ops-04/2022",
+        "DMRC/CHK-Ops-05/2022"
+      ],
+      ["Greater Kailash", "CC-23E"],
+      ["Chirag Delhi", "CC-23B", "CC-23G"],
+      ["Panchsheel Park", "CC-23A"],
+      ["Hauz Khas", "CC-27"],
+      ["Vasant Vihar", "CHK-W-07/2017", "DMRC/CHK-Ops-03R/2022"],
+      ["Shankar Vihar", "CC-29"],
+      ["Terminal 1", "CAMC2022-2", "CC-32", "CC-32A(R)"],
+      ["Dashrath Puri", "CC-34"],
+      [
+        "Janakpuri West",
+        "DCDD-03",
+        "DE-01-Lot-1",
+        "DT-04",
+        "DT-06",
+        "DE-09",
+        "DS-05R",
+        "DS-08",
+        "DE-08",
+        "DT-02R",
+        "D2T-05"
+      ],
+      ["Krishna Park Extension", "DC-06", "DT-08", "DE-03", "DC-12"],
+      ["Keshopur", "DC-01", "DC-01A", "DC-10A-R", "DEUD-08"],
+      ["Deepali Chowk", "CPD-156"],
+      ["Madhuban Chowk", "DC-10B-R"],
+      ["Mukundpur depot", "DC-27"],
+      ["Majlis Park", "DCDD-01(R)"],
+      ["Derawal Nagar", "DC-05"]
+    ]
+  },
+  "metros/delhi/grey-line": {
+    "direction": "Dwarka → Dhansa Bus Stand",
+    "stops": [
+      [
+        "Dwarka",
+        "CC-50",
+        "CC-76",
+        "CT-11",
+        "CHK-W-09/2017",
+        "DMRC/CHK-Ops-03R/2022",
+        "DMRC/CFS-02/2025"
+      ],
+      [
+        "Najafgarh",
+        "CC-66",
+        "CC-126",
+        "CC-112",
+        "CC-121",
+        "CE-22",
+        "CE-23",
+        "DMRC/RSW/NJFD/139"
+      ],
+      ["Dhansa Bus Stand", "CE-26"]
+    ]
+  },
+  "metros/delhi/airport-express-line": {
+    "direction": "New Delhi → Yashobhoomi Dwarka Sector 25",
+    "stops": [
+      [
+        "New Delhi",
+        "CT-37",
+        "CHK-W-10/2016",
+        "DMRC/CHK-Ops-09/2022",
+        "DMRC/CFS-01/2025",
+        "CPD-105R",
+        "CPD-FMS-NDRS-05"
+      ],
+      ["Dhaula Kuan", "CPD-04R", "CPD-05R", "CPD-130", "CPD-130R"],
+      ["IGI Airport", "DIAL/DW-01", "AMEL-C3"],
+      [
+        "Dwarka Sector 21",
+        "CC-127",
+        "CE-23",
+        "CS-53",
+        "DMRC/CHK-Ops-04/2021",
+        "CPD-37R"
+      ],
+      ["Dwarka Sector 25", "IICC/DW-01", "CE-26"]
+    ]
+  },
+  "metros/delhi/golden-line": {
+    "direction": "Delhi Aerocity → Tughlakabad",
+    "stops": [
+      [
+        "Delhi Aerocity",
+        "DCDD-02",
+        "DT-09",
+        "DC-08",
+        "DC-08A",
+        "DT-07",
+        "DS-06",
+        "DS-08",
+        "DE-08",
+        "DT-02R",
+        "DT-10R",
+        "DMRC/CFS-02/2025"
+      ],
+      ["Chhattarpur", "DC-09", "DC-09A"],
+      ["Saket G Block", "DC-04", "DC-29", "D2E-12", "DS-05R"],
+      ["Ambedkar Nagar", "DC-04BR"],
+      ["Maa Anandmayee Marg", "DC-07", "DC-07A"],
+      ["Sarita Vihar depot link", "DT-19"]
+    ]
+  },
+  "metros/delhi/golden-11-line": {
+    "direction": "Lajpat Nagar → Saket G Block",
+    "stops": [
+      ["Lajpat Nagar", "DCDD-02", "D2C-02", "D2T-05"],
+      ["Saket G Block", "DT-19"]
+    ]
+  }
+}

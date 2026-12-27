@@ -15,7 +15,8 @@ const context = (id, sourceLayer, type, paint, extra = {}) => ({
 const boost = ["number", ["feature-state","boost"],0]
 const routeWidth=zoom(3,["*",2,["+",1,boost]],8,["*",3.8,["+",1,boost]],16,["*",8,["+",1,boost]])
 const lineColor = fallback => ["coalesce", ["get","color"], fallback];
-const metroStop = ["has","color"];
+const highSpeedStop = ["==", ["get", "highSpeed"], true];
+const metroStop = ["all", ["has", "color"], ["!", highSpeedStop]];
 const transfer = ["==",["get","interchange"],true];
 const route = (id, color, dash) => ({
   id,
@@ -230,16 +231,16 @@ export function atlasStyle(origin) {
       },
       {
         id: "station-names",
-        filter: ["any",["!",metroStop],[">=",["zoom"],11.5],["all",transfer,[">=",["zoom"],10.5]]],
+        filter: ["any", highSpeedStop, ["all", ["!",metroStop], [">=",["zoom"],8]], [">=",["zoom"],11.5],["all",transfer,[">=",["zoom"],10.5]]],
         source: "stations",
         type: "symbol",
-        minzoom: 8,
+        minzoom: 5.5,
         layout: {
           "text-field": ["get", "name"],
           "text-font": font,
           "text-size": 12,
-          "text-anchor": "bottom",
-          "text-offset": [0, -0.65],
+          "text-anchor": ["case", highSpeedStop, "left", "bottom"],
+          "text-offset": ["case", highSpeedStop, ["literal", [0.75, 0]], ["literal", [0, -0.65]]],
         },
         paint: labelPaint,
       },

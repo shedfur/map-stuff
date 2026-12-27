@@ -6,7 +6,7 @@ const verify = process.argv.includes("--check");
 // Run only the generators' validation paths, without imports or KMZ writes.
 process.argv.splice(2, Infinity, "--check");
 const data = { projects: [], components: [], layers: [] };
-for (const name of ["dme", "upeida", "dmrc"]) {
+for (const name of ["dme", "upeida", "dmrc", "mahsr"]) {
   const { snapshot } = await import(`./${name}.mjs`);
   for (const key of Object.keys(data)) data[key].push(...snapshot[key]);
 }

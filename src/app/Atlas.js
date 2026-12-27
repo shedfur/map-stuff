@@ -1,3 +1,4 @@
+import cities from "../../data/cities.json";
 import inventory from "../../data/upeida.json";
 import { notFound, redirect } from "next/navigation";
 import { readPublicCatalog } from "./lib/publicAtlas";
@@ -5,13 +6,36 @@ import { catalog, presets, scopeFor } from "./lib/catalog.mjs";
 import TopBar from "./components/TopBar";
 import MapContainer from "./mapcontainer";
 
+const majorCities = new Set([
+  "Mumbai",
+  "Bengaluru",
+  "Hyderabad",
+  "Chennai",
+  "Kolkata",
+  "Jaipur",
+  "Lucknow",
+  "Nagpur",
+  "Ahmedabad",
+  "Guwahati",
+  "Patna",
+  "Srinagar",
+  "Chandigarh",
+  "Raipur",
+  "Bhopal",
+  "Visakhapatnam",
+  "Kochi",
+]);
+const landmarks = Array.from(majorCities, (name) =>
+  cities.find((c) => c[0] === name)?.slice(0, 3),
+).filter(Boolean);
 export const dynamic = "force-dynamic";
 export default async function Atlas({ path }) {
   let data;
   let offline = false;
   try {
     data = await readPublicCatalog({
-      includeContracts: path.startsWith("metros/delhi"),
+      includeContracts:
+        !path || path === "metros" || path.startsWith("metros/delhi"),
     });
   } catch (error) {
     if (process.env.NODE_ENV !== "development" || error.code !== "ENOTFOUND")
@@ -75,9 +99,11 @@ export default async function Atlas({ path }) {
         (p.category === first && (!scope.item || p._id === scope.item._id)),
   );
   const items = projects.map((p) =>
-    ids.has(p._id)
-      ? { ...p, archive: "/upeida/" + p._id.split("/")[1] + ".kmz" }
-      : p,
+    p._id === "high-speed-rail/mahsr"
+      ? { ...p, archive: "/mahsr.kmz" }
+      : ids.has(p._id)
+        ? { ...p, archive: "/upeida/" + p._id.split("/")[1] + ".kmz" }
+        : p,
   );
   if (scope.item) scope.item = items[0];
   const components = data.components.filter(
@@ -85,13 +111,45 @@ export default async function Atlas({ path }) {
       projects.some((p) => p._id === c.project) &&
       (!scope.part || scope.part._id === c._id),
   );
+  const byProject = new Map();
+  for (const layer of data.layers) {
+    if (!byProject.has(layer.project)) byProject.set(layer.project, []);
+    byProject.get(layer.project).push(layer);
+  }
+  const navigation = data.categories
+    .map((c) => ({
+      id: c._id,
+      name: c.name,
+      items: data.projects
+        .filter((project) => project.category === c._id)
+        .map((project) => {
+          const segments = byProject.get(project._id) || [];
+          return {
+            id: project._id,
+            name: project.name,
+            upeida: ids.has(project._id),
+            proposed:
+              segments.length > 0 &&
+              segments.every((l) => l.status === "proposed"),
+            states: [
+              ...new Set(
+                segments.flatMap((l) => Object.keys(l.metrics?.regions || {})),
+              ),
+            ],
+            lines:
+              c._id === "metros" || c._id === "high-speed-rail"
+                ? data.components
+                    .filter((line) => line.project === project._id)
+                    .map((line) => ({ id: line._id, name: line.name }))
+                : [],
+          };
+        }),
+    }))
+    .filter((c) => c.items.length)
+    .sort((a, b) => a.name.localeCompare(b.name));
   return (
     <>
-      <TopBar
-        categories={data.categories}
-        active={first}
-        snapshot={data.snapshot}
-      />
+      {directory && <TopBar navigation={navigation} />}
       {offline && (
         <div
           role="alert"
@@ -103,11 +161,13 @@ export default async function Atlas({ path }) {
       )}
       <MapContainer
         key={path}
+        landmarks={landmarks}
+        navigation={navigation}
+        snapshot={data.snapshot}
         directory={directory}
         categories={data.categories}
         projects={items}
         components={components}
-        contracts={data.contracts}
         {...scope}
       />
     </>

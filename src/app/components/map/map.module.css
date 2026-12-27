@@ -168,7 +168,101 @@
   }
 }
 
-.legend[data-metro] .completedSwatch { background: white; height: 3px; }
-.legend[data-metro] .ucSwatch { background: none; border-top: 3px dashed white; height: 0; }
-.legend[data-metro] .proposedSwatch { background: none; border-top: 3px dotted white; height: 0; }
-.legend[data-metro] .stationSwatch { border: 2px solid #22334a; outline: 1px solid white; }
+.legend[data-metro] .completedSwatch {
+  background: white;
+  height: 3px;
+}
+.legend[data-metro] .ucSwatch {
+  background: none;
+  border-top: 3px dashed white;
+  height: 0;
+}
+.legend[data-metro] .proposedSwatch {
+  background: none;
+  border-top: 3px dotted white;
+  height: 0;
+}
+.legend[data-metro] .stationSwatch {
+  border: 2px solid #22334a;
+  outline: 1px solid white;
+}
+
+.frame .legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  width: auto;
+  max-width: calc(100% - 38px);
+  bottom: 24px;
+  right: 18px;
+  padding: 10px 14px;
+  background: #fffffff2;
+  color: #213e4e;
+  border: 1px solid #dae4e7;
+  box-shadow: 0 3px 12px #20384915;
+  border-radius: 11px;
+  gap: 14px;
+}
+.frame .legendTitle {
+  display: none;
+}
+.frame .legendItem {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 550;
+  gap: 6px;
+}
+.frame .legendSwatch {
+  height: 4px;
+}
+.frame .legend[data-metro] .completedSwatch {
+  background: #30475a;
+}
+.frame .legend[data-metro] .ucSwatch,
+.frame .legend[data-metro] .proposedSwatch {
+  border-color: #30475a;
+  height: 0;
+}
+.frame .legendItem:last-child {
+  display: none;
+}
+.map :global(.maplibregl-ctrl-top-right .maplibregl-ctrl-group) {
+  margin: 16px 16px 0 0;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #20384920;
+  overflow: hidden;
+}
+.map :global(.maplibregl-ctrl-group button) {
+  width: 36px;
+  height: 36px;
+}
+@container (max-width:760px) {
+  .frame .legend {
+    bottom: 30px;
+    right: 8px;
+    gap: 8px;
+    padding: 8px;
+    max-width: calc(100% - 16px);
+  }
+  .frame .legendItem {
+    font-size: 10px;
+    gap: 4px;
+  }
+  .map :global(.maplibregl-ctrl-top-right .maplibregl-ctrl-group) {
+    margin: 10px 8px 0 0;
+  }
+}
+.map button.metroPin {
+  background: #143a52;
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 18px;
+  border: 2px solid white;
+  box-shadow: 0 3px 10px #192f4c40;
+  cursor: pointer;
+}
+.metroPin[hidden] {
+  display: none;
+}

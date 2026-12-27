@@ -21,7 +21,9 @@ try {
   await client.connect();
   const db = client.db();
   assert.equal(db.databaseName, local ? "atlas_demo" : "test");
-  const lines = [...new Set(rows.map((r) => r.line))];
+  const lines = [
+    ...new Set(rows.flatMap((r) => [r.line, ...(r.otherLines || [])])),
+  ];
   assert.equal(
     await db
       .collection("components")

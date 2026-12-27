@@ -10,6 +10,7 @@ From the repository root run `node scripts/context.mjs` for the live skill list,
 - [India basemap](skills/atlas-basemap/SKILL.md) covers boundaries, geographic indexes and PMTiles.
 - [Corridor research](skills/atlas-corridors/SKILL.md) covers evidence, package mapping, KMZ and local integration.
 - [Metro networks](skills/atlas-metros/SKILL.md) covers line alignments, stations, interchanges and extensions.
+- [High-speed rail](skills/atlas-high-speed-rail/SKILL.md) covers main tracks, stations and civil and systems contracts.
 - [Data import](skills/atlas-import/SKILL.md) covers KML, KMZ, geometry and research snapshots.
 - [Map viewer](skills/atlas-map/SKILL.md) covers MapLibre, filtering, sharing and performance.
 - [Admin publishing](skills/atlas-publish/SKILL.md) covers drafts, revisions, conflicts and restoration.

@@ -96,7 +96,9 @@ test("line archives combine to the full network without changing geometry or sta
 
 test("DMRC contract records have line links and traceable evidence", () => {
   const { contracts, sources } = read("contracts");
-  const paths = new Set(lines.map(([slug]) => "metros/delhi/" + slug + "-line"));
+  const paths = new Set(
+    lines.map(([slug]) => "metros/delhi/" + slug + "-line"),
+  );
   assert.deepEqual(new Set(contracts.map((c) => c.line)), paths);
   const codes = new Set();
   for (const c of contracts) {
@@ -108,12 +110,73 @@ test("DMRC contract records have line links and traceable evidence", () => {
     }
     if (c.page) {
       assert.ok(c.package && Number.isInteger(c.page) && c.page > 0);
-      assert.ok(c.crore > 0);
+      assert.ok(
+        c.crore > 0 || (c.crore === null && c.note?.includes("Register terms")),
+      );
       assert.equal(new Date(c.awarded).toISOString().slice(0, 10), c.awarded);
     } else {
       assert.ok(c.note);
       assert.equal(c.awarded, null);
       assert.equal(c.crore, null);
     }
+  }
+});
+
+import { disciplines, lineAwards } from "../src/app/lib/metroContracts.mjs";
+
+test("Delhi awards follow work type and first location on each linked route", () => {
+  const { contracts } = read("contracts"),
+    routes = read("contract-order");
+  const paths = lines.map(([s]) => "metros/delhi/" + s + "-line");
+  assert.deepEqual(Object.keys(routes), paths);
+  for (const c of contracts) {
+    const links = [c.line, ...(c.otherLines || [])];
+    assert.equal(new Set(links).size, links.length);
+    for (const path of links) assert.ok(paths.includes(path));
+    assert.ok(disciplines.includes(c.category || "Civil"));
+  }
+  for (const path of paths) {
+    const route = routes[path],
+      rows = lineAwards([...contracts].reverse(), path, route);
+    const codes = route.stops.flatMap(([, ...codes]) => codes);
+    assert.equal(new Set(codes).size, codes.length);
+    assert.equal(rows.filter((c) => c.station).length, codes.length, path);
+    assert.ok(rows.every((c) => c.line === path));
+    assert.deepEqual(rows, lineAwards(contracts, path, route));
+    for (let i = 1; i < rows.length; i++) {
+      const a = rows[i - 1],
+        b = rows[i];
+      if (a.category === b.category)
+        assert.ok((a.index ?? Infinity) <= (b.index ?? Infinity));
+      else
+        assert.ok(
+          disciplines.indexOf(a.category) < disciplines.indexOf(b.category),
+        );
+    }
+  }
+  const locate = (index, code) =>
+    lineAwards(contracts, paths[index], routes[paths[index]]).find(
+      (c) => c.package === code,
+    )?.station;
+  assert.equal(locate(0, "TRAIN-OPS-03/2023"), "Shahdara crew control");
+  assert.equal(locate(4, "TRAIN-OPS-03/2023"), "Mundka");
+  assert.equal(locate(7, "DC-06"), "Krishna Park Extension");
+});
+
+test("Unassigned awards stay out of line lists and retain register evidence", () => {
+  const { unassigned, contracts, sources } = read("contracts");
+  const ids = new Set(contracts.map((c) => c.package));
+  for (const row of unassigned) {
+    assert.ok(!row.line && !row.otherLines);
+    assert.ok(row.package && !ids.has(row.package));
+    ids.add(row.package);
+    assert.ok(
+      disciplines.includes(row.category) &&
+        row.contractor &&
+        row.scope &&
+        row.terms,
+    );
+    assert.equal(new Date(row.awarded).toISOString().slice(0, 10), row.awarded);
+    assert.ok(sources[row.source]?.startsWith("https://") && row.page > 0);
   }
 });

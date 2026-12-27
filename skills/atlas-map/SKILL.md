@@ -12,3 +12,7 @@ State filters keep whole intersecting routes but measure only in-state distance.
 Run `node --test tests/insights.test.mjs tests/basemap.test.mjs`. With WebGL 2 check a shared deep link, rapid filter changes, hover and Escape, theme changes and small-screen fit. Check admin preview too for shared style edits.
 
 The shared renderer limits zoom-out to 0.15 zoom levels beyond the fitted India bounds. Check the minus control, viewport resizing and shared camera URLs when changing fit or padding.
+
+For Delhi Metro, keep contractors on the numbered line. The network directory lists routes only. Check the directory title and an actual route click at desktop and phone widths. For a shared interchange ask the user to select a route before showing awards. Verify a firm opens only its contracts for that line. A line award does not establish exact segment boundaries.
+
+For the local navigation redesign consult the [proposed interaction plan](../../docs/atlas-redesign.md). Distinguish proposed behavior from the running app. Compare selection via menu, map, search and URL, including Back and touch-only navigation. Test with a large catalog without loading every project's geometry to populate a menu.
