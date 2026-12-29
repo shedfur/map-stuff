@@ -12,7 +12,7 @@ Planning draft. The examples use the current catalog. Counts and labels should c
                                                                           [ ⌂ ]
                           Full-width map
 
- [━━ Open   ┄┄ Under construction   ··· Proposed]                 [Compare] [⋯]
+ [━━ Open   ┄┄ Under construction   ··· Proposed]                 [⋯]
 ```
 
 Use the logo and home control to restore the national view. Omit the country breadcrumb, Overview, Projects, permanent drawer, raw layer count and empty categories. Preserve the existing India zoom limit. Keep the catalog at /projects for bookmarks and make it reachable through search. Keep map attribution visible. Show a short notice when the catalog is a snapshot, with technical diagnostics in the admin view.
@@ -23,7 +23,7 @@ Use a quiet light basemap, dark navy text, white surfaces, thin borders and one 
 
 ## 2. Browse from the header
 
-**Expressways** opens a single wide panel over the map. The first action is **Show all expressways on map**. Follow with all 14 current roads, using a clear proposed label where applicable. Include **UPEIDA** as a collection shortcut. Keep all roads discoverable even when they belong to a collection. Show a short state or endpoint subtitle when it disambiguates similar names. As the catalog grows, use a bounded, scrollable list, a local search field and a state filter. Keep one result per road, even when it crosses multiple states.
+**Expressways** opens a single wide panel over the map. The first action is **Show all expressways on map**. Follow with all 14 current roads, using a clear proposed label where applicable. Include **UPEIDA** as a collection shortcut. Keep all roads discoverable even when they belong to a collection. Show a short state or endpoint subtitle when it disambiguates similar names. As the catalog grows, use a bounded, scrollable list and a local search field. Keep one result per road, even when it crosses multiple states.
 
 **Metros** opens a two-column panel. With one network its lines are immediately visible. With many, use the selected network or the most recently viewed network and make its name explicit. Selecting the network heading fits all its lines.
 
@@ -82,10 +82,9 @@ Example from the catalog — DND Maharani Bagh to Jaitpur Pushta Road, 0–9 km,
 | --- | --- |
 | Explore | The selected route's summary, visible immediately |
 | Packages | Road sections by place and builder. Keep official package codes searchable |
-| Layers | Filters for category, state and status. Map style for basemap and station visibility |
+| Layers | Filters for category and status. Map style for basemap and station visibility |
 | Updates | Dated construction history or opening history within the selected feature |
 | Year slider | “View map by year” under Filters with a persistent year chip and “Today” reset |
-| Compare | Map tool that starts with the selected route, where applicable |
 | KMZ and sources | Sources and downloads at the bottom of the card |
 | Visible layer count | Omit it. Show a useful error or an actionable empty state when needed |
 
@@ -95,7 +94,7 @@ Search should recognize aliases such as DMRC, DME and UPEIDA, route names, contr
 
 1. Build the header and responsive map shell behind a local preview. Use the full catalog as the navigation source, independent of the current route. Reuse the existing search endpoint. Keep existing public paths and query parameters.
 2. Connect map clicks, search, navigation and browser history to shared selection behavior. Move filters and style controls out of the detail panel.
-3. Build the metro, station, expressway and section cards. Preserve current geometry loading, historical filters, share links, comparisons, downloads and admin previews.
+3. Build the metro, station, expressway and section cards. Preserve current geometry loading, historical filters, share links, downloads and admin previews.
 4. Review the preview at 360, 768 and 1440 px with a mouse, touch and keyboard. Check long names, an empty category, slow geometry, missing evidence, overlapping routes and hundreds of synthetic catalog entries. Keep synthetic records out of production.
 
 **Acceptance tasks** — From home, open Magenta Line with one committed desktop selection after hovering Metros. Find DC-05 and its source. Switch lines at Kashmere Gate. Find the builder for DND-01 by clicking the map and by search. Filter proposed roads in Uttar Pradesh, share the result, then clear the filters. Confirm that Back restores the prior map view and that no interaction depends on hover. These are proposed checks, not observed user testing results.

@@ -43,6 +43,25 @@ export default function Details({
       <fieldset className={s.fields} disabled={busy}>
         {input("name", "Name")}
         {input("shortName", "Short name")}
+        {kind === "project" && (
+          <>
+            {input("authority", "Authority (optional, e.g. NHAI)")}
+            <label className={s.label}>
+              Project structure
+              <select
+                name="role"
+                className={s.input}
+                disabled={!!row?._id}
+                defaultValue={
+                  row?.role || (parent === "metros" ? "network" : "route")
+                }
+              >
+                <option value="route">Route with packages</option>
+                <option value="network">Network with routes</option>
+              </select>
+            </label>
+          </>
+        )}
         {row ? (
           <small>Public path /{row._id}</small>
         ) : (

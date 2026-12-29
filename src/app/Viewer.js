@@ -11,11 +11,8 @@ import { useGeometry } from "./lib/useGeometry";
 import directions from "../../data/dmrc-contract-order.json";
 import { railSource, railSourceTitle } from "./lib/railSources.mjs";
 import rail from "../../data/mahsr.json";
-import bounds from "../../data/states.json";
 import s from "./mapcontainer.module.css";
 const MapView = dynamic(() => import("./components/map/map"), { ssr: false });
-const regions = Object.keys(bounds).filter((n) => !n.startsWith("DISPUTED"));
-const label = (n) => n.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase());
 const colors = ["#08735a", "#c86d12", "#3167d8"];
 const distance = (n) => n.toLocaleString("en-IN", { maximumFractionDigits: 1 });
 const title = (rows, id) => rows.find((r) => r._id === id)?.name || id;
@@ -162,8 +159,8 @@ function Search() {
     </div>
   );
 }
-function Metrics({ rows, state, categories, operatingKm }) {
-  const m = summarize(rows, state);
+function Metrics({ rows, categories, operatingKm }) {
+  const m = summarize(rows);
   return (
     <div className={s.metrics}>
       {operatingKm ? (
@@ -726,170 +723,6 @@ function Feed({ events }) {
     </div>
   );
 }
-function ComparisonCard({
-  field,
-  id,
-  atlas,
-  theme,
-  zoom,
-  moved,
-  year,
-  initial,
-}) {
-  const state = field === "state" ? id : "";
-  const rows = useMemo(
-    () =>
-      unique(
-        atYear(atlas.layers, year).filter((l) =>
-          state ? l.metrics?.regions?.[state] : l.project === id,
-        ),
-      ),
-    [atlas, state, id, year],
-  );
-  const { data, loading, error, retry } = useGeometry(rows);
-  const projects = atlas.projects.filter((p) =>
-    rows.some((l) => l.project === p._id),
-  );
-  return (
-    <div>
-      <div style={{ height: "32vh" }}>
-        <MapView
-          key={id + theme}
-          mapdata={data || []}
-          camera={initial}
-          fit={!loading && !state}
-          regionBounds={bounds[state]}
-          state={state}
-          theme={theme}
-          zoom={zoom}
-          moved={moved}
-        />
-      </div>
-      {error && <button onClick={retry}>Retry</button>}
-      <Metrics rows={rows} state={state} categories={atlas.categories} />
-      {!state && <Info row={projects[0]} />}
-      <Feed events={updates({ projects, layers: rows })} />
-    </div>
-  );
-}
-function Compare({ params, theme, year, close, share, initialProject }) {
-  const [atlas, set] = useState(null),
-    [field, mode] = useState(
-      params.get("compare") === "state" ? "state" : "project",
-    ),
-    [ids, choose] = useState([
-      params.get("a") || initialProject,
-      params.get("b"),
-    ]),
-    [sync, lock] = useState(params.get("sync") !== "0"),
-    [zoom, change] = useState(null);
-  const views = useRef([
-    camera(params.get("left")),
-    camera(params.get("right")),
-  ]);
-  useEffect(() => {
-    fetch("/api/atlas")
-      .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((data) => {
-        if (data.projects.length < 2 && !params.has("compare")) mode("state");
-        set(data);
-      })
-      .catch(() => set(false));
-  }, [params]);
-  const options =
-    field === "state"
-      ? [...regions]
-          .sort(
-            (a, b) =>
-              Number(!!atlas?.layers?.some((l) => l.metrics?.regions?.[b])) -
-              Number(!!atlas?.layers?.some((l) => l.metrics?.regions?.[a])),
-          )
-          .map((_id) => ({ _id, name: label(_id) }))
-      : atlas?.projects || [];
-  const pair = ids.map((id, i) =>
-    options.some((o) => o._id === id)
-      ? id
-      : ids[1 - i]
-        ? options.find((o) => o._id !== ids[1 - i])?._id
-        : options[i]?._id,
-  );
-  return (
-    <div className={s.compare}>
-      <div className={s.tools}>
-        <button onClick={close}>← Map</button>
-        <h2>Compare {year || "today"}</h2>
-        <select
-          aria-label="Compare by"
-          value={field}
-          onChange={(e) => {
-            mode(e.target.value);
-            choose([null, null]);
-            views.current = [];
-            change(null);
-          }}
-        >
-          <option value="project">Projects</option>
-          <option value="state">States</option>
-        </select>
-        <label>
-          <input type="checkbox" checked={sync} onChange={() => lock(!sync)} />{" "}
-          Sync zoom
-        </label>
-        <button
-          onClick={() =>
-            share({
-              compare: field,
-              a: pair[0],
-              b: pair[1],
-              sync: +sync,
-              left: views.current[0],
-              right: views.current[1],
-            })
-          }
-        >
-          Share
-        </button>
-      </div>
-      {atlas === false ? (
-        "Comparison unavailable"
-      ) : !atlas ? (
-        "Loading…"
-      ) : options.length < 2 ? (
-        "Two projects are needed. Choose States to compare regions."
-      ) : (
-        <div className={s.pair}>
-          {pair.map((id, i) => (
-            <div key={i}>
-              <select
-                aria-label={i ? "Second selection" : "First selection"}
-                value={id}
-                onChange={(e) => {
-                  views.current[i] = null;
-                  choose(pair.map((x, j) => (i === j ? e.target.value : x)));
-                }}
-              >
-                {options.map((o) => (
-                  <option key={o._id} value={o._id}>
-                    {o.name}
-                  </option>
-                ))}
-              </select>
-              <ComparisonCard
-                {...{ id, atlas, theme, field, year }}
-                initial={views.current[i]}
-                zoom={sync ? zoom : null}
-                moved={(v) => {
-                  views.current[i] = v;
-                  change(v[2]);
-                }}
-              />
-            </div>
-          ))}
-        </div>
-      )}
-    </div>
-  );
-}
 export default function Viewer({
   landmarks = [],
   navigation = [],
@@ -922,12 +755,7 @@ export default function Viewer({
       ? params.get("theme")
       : "light",
   );
-  const [state, region] = useState(
-    regions.includes(params.get("state")) ? params.get("state") : "",
-  );
-  const [picking, pickState] = useState(false),
-    [hits, select] = useState(params.getAll("layer")),
-    [compare, compareMode] = useState(params.has("compare"));
+  const [hits, select] = useState(params.getAll("layer"));
   const [collapsed, fold] = useState(false),
     [height, resize] = useState(46),
     [filters, setFilters] = useState(false),
@@ -964,7 +792,7 @@ export default function Viewer({
     panel.current?.scrollTo(0, 0);
   }, [dmrc, requestedContract]);
   const metroLine = metroLines.get(part?._id);
-  const collection = category?.shortName === "UPEIDA";
+  const collection = category?.authority;
   const packageHref = (id) => "/" + id + "?theme=" + theme;
   const years = events
     .filter((e) => e.status)
@@ -980,11 +808,7 @@ export default function Viewer({
     }, 1200);
     return () => clearTimeout(timer);
   }, [year, play, max]);
-  const scoped = useMemo(
-    () =>
-      atYear(layers, year).filter((l) => !state || l.metrics?.regions?.[state]),
-    [layers, year, state],
-  );
+  const scoped = useMemo(() => atYear(layers, year), [layers, year]);
   const visible = useMemo(
     () =>
       unique(
@@ -1005,7 +829,6 @@ export default function Viewer({
   const shown = filters || (!collapsed && hasDetails);
   function close() {
     if (filters) {
-      pickState(false);
       setFilters(false);
       return;
     }
@@ -1018,8 +841,7 @@ export default function Viewer({
   useEffect(() => {
     function escape(e) {
       if (e.key === "Escape" && !e.defaultPrevented) {
-        if (compare) compareMode(false);
-        else close();
+        close();
       }
     }
     window.addEventListener("keydown", escape);
@@ -1030,14 +852,11 @@ export default function Viewer({
     hide([]);
     time(0);
     start(false);
-    region("");
-    pickState(false);
     toggleStations(true);
     view.current = null;
   }
   const modified = !!(
     hidden.length ||
-    state ||
     year ||
     selected.length !== 3 ||
     !stations
@@ -1091,31 +910,22 @@ export default function Viewer({
       panel.current?.scrollTo(0, 0);
     }
   }
-  function onState(n) {
-    region(regions.includes(n) ? n : "");
-    pickState(false);
-    view.current = null;
-    pick([]);
-    fold(false);
-  }
   function apply(list) {
     setSelected(list);
     const p = new URLSearchParams(location.search);
     p.set("status", list.join(",") || "none");
     window.history.replaceState(window.history.state, "", "?" + p);
   }
-  async function share(extra = {}) {
+  async function share() {
     const p = new URLSearchParams();
     for (const [k, v] of Object.entries({
       view: view.current,
       status: selected.join(",") || "none",
       theme,
       year,
-      state,
       stations: +stations,
       ...(contractQuery ? { contract: contractQuery } : {}),
       station,
-      ...extra,
     }))
       if (v != null && v !== "") p.set(k, String(v));
     hidden.forEach((id) => p.append("hide", id));
@@ -1174,9 +984,11 @@ export default function Viewer({
     : item?.archive ||
       (item?._id === "expressway/delhi-mumbai"
         ? "/delhi-mumbai.kmz"
-        : collection
-          ? "/upeida.kmz"
-          : null);
+        : collection?.id === "msrdc"
+          ? "/msrdc.kmz"
+          : collection?.id === "upeida"
+            ? "/upeida.kmz"
+            : null);
   const focusedLayers = line
     ? visible.filter((l) => l.component === line._id)
     : active.length
@@ -1208,13 +1020,6 @@ export default function Viewer({
           <div role="status" className={s.toast}>
             {notice}
           </div>
-        )}
-        {compare && (
-          <Compare
-            initialProject={owner?._id || item?._id}
-            {...{ theme, year, params, share }}
-            close={() => compareMode(false)}
-          />
         )}
         <aside ref={panel} className={s.panel}>
           <button
@@ -1249,8 +1054,15 @@ export default function Viewer({
                 <button onClick={close}>‹ Back to map</button>
               ) : part ? (
                 <Link href={href(item._id)}>‹ {item.name}</Link>
-              ) : item ? (
-                <Link href={href(category._id)}>‹ {category.name}</Link>
+              ) : item?.authorityId ? (
+                <Link href={href(item.authorityId)}>‹ {item.authority}</Link>
+              ) : item || collection ? (
+                <Link href={href(category._id)}>
+                  ‹{" "}
+                  {collection
+                    ? categories.find((c) => c._id === category._id)?.name
+                    : category.name}
+                </Link>
               ) : (
                 "Map selection"
               )}
@@ -1335,37 +1147,6 @@ export default function Viewer({
                 </label>
               </section>
               <section>
-                <h2>State or union territory</h2>
-                <select
-                  aria-label="State or union territory"
-                  value={state}
-                  onChange={(e) => onState(e.target.value)}
-                >
-                  <option value="">All states</option>
-                  {regions.map((n) => (
-                    <option key={n} value={n}>
-                      {label(n)}
-                    </option>
-                  ))}
-                </select>
-                <button
-                  aria-pressed={picking}
-                  onClick={() => {
-                    pickState(!picking);
-                    setFilters(false);
-                  }}
-                >
-                  {picking ? "Tap a state on the map…" : "Select on map"}
-                </button>
-                {state && (
-                  <p>Distances within the state. Routes shown in full.</p>
-                )}
-                {state && layers.some((l) => !l.metrics) && (
-                  <p>Unmeasured layers excluded.</p>
-                )}
-              </section>
-              <section>
-                {" "}
                 <h2>View map by year · {year || "Present"}</h2>
                 {years.length ? (
                   <>
@@ -1571,9 +1352,33 @@ export default function Viewer({
                         {item.officialKm
                           ? item.officialKm.toLocaleString("en-IN") + " km · "
                           : ""}
-                        {layers.length} mapped sections
+                        {layers.length}{" "}
+                        {item.authorityId === "msrdc" && !item.officialKm
+                          ? "indicative sections"
+                          : "mapped sections"}
                       </p>
-                      <h2>Who built each section?</h2>
+                      {item.authorityId === "msrdc" && (
+                        <p>{item.description}</p>
+                      )}
+                      {item._id === "expressway/delhi-mumbai" && (
+                        <>
+                          <p>
+                            The ministry announced the Delhi–Mumbai alignment on
+                            16 April 2018. Gujarat had reserved land for the
+                            Vadodara–Mumbai section in 1993. The timeline uses
+                            current package boundaries.
+                          </p>
+                          <details>
+                            <summary>Early proposals and sources</summary>
+                            <Feed events={events.filter((e) => e.corridor)} />
+                          </details>
+                        </>
+                      )}
+                      <h2>
+                        {item.authorityId === "msrdc"
+                          ? "Packages and contractors"
+                          : "Who built each section?"}
+                      </h2>
                       <PackageList
                         components={components}
                         layers={scoped}
@@ -1582,19 +1387,43 @@ export default function Viewer({
                     </>
                   ) : collection && !active.length ? (
                     <>
-                      {projects.map((p) => (
-                        <Link
-                          className={s.row}
-                          key={p._id}
-                          href={packageHref(p._id)}
-                        >
-                          {p.name} ›
-                        </Link>
-                      ))}
+                      {["msrdc", "upeida"].includes(collection.id) && (
+                        <p>{category.description}</p>
+                      )}
+                      {projects.map((p) => {
+                        const proposal = p.facts?.find(
+                          (f) => f.label === "Reported proposal",
+                        );
+                        return (
+                          <Link
+                            className={s.row}
+                            key={p._id}
+                            href={packageHref(p._id)}
+                          >
+                            {p.name}
+                            {collection.id === "msrdc" && (
+                              <small>
+                                {[
+                                  ...new Set(
+                                    layers
+                                      .filter((l) => l.project === p._id)
+                                      .map((l) => stages[l.status]),
+                                  ),
+                                ].join(" · ")}
+                              </small>
+                            )}
+                            {proposal && (
+                              <small>Proposed · {proposal.value}</small>
+                            )}
+                            {" ›"}
+                          </Link>
+                        );
+                      })}
                     </>
                   ) : (
                     <>
-                      {focusedLayers.length > 0 &&
+                      {!["msrdc", "upeida"].includes(focus?.authorityId) &&
+                        focusedLayers.length > 0 &&
                         focusedLayers.every(
                           (l) => !l.metrics?.km && l.status === "proposed",
                         ) && (
@@ -1634,13 +1463,9 @@ export default function Viewer({
                       <summary>Distance by status</summary>
                       <Metrics
                         rows={focusedLayers}
-                        state={state}
                         categories={categories}
                         operatingKm={
-                          dmrc &&
-                          !year &&
-                          !state &&
-                          visible.length === layers.length
+                          dmrc && !year && visible.length === layers.length
                             ? current.officialKm
                             : undefined
                         }
@@ -1668,7 +1493,6 @@ export default function Viewer({
             <button
               aria-pressed={filters}
               onClick={() => {
-                pickState(false);
                 setFilters(!filters);
                 panel.current?.scrollTo(0, 0);
               }}
@@ -1691,10 +1515,6 @@ export default function Viewer({
                 )}
               </select>
             </label>
-            <button onClick={() => compareMode(true)}>
-              <Icon name="compare" />
-              Compare
-            </button>
             {collapsed && hasDetails && (
               <button onClick={() => fold(false)}>Details</button>
             )}
@@ -1711,7 +1531,6 @@ export default function Viewer({
             {modified && (
               <button onClick={resetFilters}>
                 {[
-                  state && label(state),
                   year,
                   selected.length !== 3 &&
                     selected.map((k) => stages[k]).join(", "),
@@ -1721,17 +1540,12 @@ export default function Viewer({
                 ×
               </button>
             )}
-            {picking && (
-              <button onClick={() => pickState(false)}>
-                Select a state on the map ×
-              </button>
-            )}
             {snapshot && <span>Read-only snapshot</span>}
           </div>
           <MapView
-            key={theme + state}
+            key={theme}
             mapdata={data || []}
-            {...{ stations, theme, state, picking, onState, pick, preview }}
+            {...{ stations, theme, pick, preview }}
             onStation={selectStation}
             stationTarget={params.get("focus") === "station"}
             landmarks={landmarks}
@@ -1741,8 +1555,7 @@ export default function Viewer({
               view.current = v;
             }}
             selected={chosen?._id}
-            fit={!!current && !state && !loading}
-            regionBounds={bounds[state]}
+            fit={!!current && !loading}
           />
           {(loading || error || !visible.length) && (
             <div className={s.badge} role="status">

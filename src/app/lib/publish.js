@@ -165,7 +165,29 @@ async function prepare(body, data) {
         componentLabel: clean(body.componentLabel),
         color: /^#[a-f0-9]{6}$/i.test(body.color) ? body.color : "#176658",
       });
-    } else fields[kind === "project" ? "category" : "project"] = parent;
+    } else if (kind === "project") {
+      fields.category = parent;
+      const existing = list.find((p) => p._id === target);
+      fields.role =
+        existing?.role ||
+        body.role ||
+        (parent === "metros" ? "network" : "route");
+      check(
+        ["route", "network"].includes(fields.role),
+        "Invalid project structure",
+      );
+      if (body.authority != null) {
+        fields.authority = clean(body.authority);
+        check(
+          !fields.authority ||
+            /^[a-z0-9]+(?:[ -][a-z0-9]+)*$/i.test(fields.authority),
+          "Use the authority name or abbreviation",
+        );
+      }
+    } else {
+      fields.project = parent;
+      fields.role = project.role === "network" ? "route" : "package";
+    }
   }
   const current = await models[kind].findById(target).lean();
   check(

@@ -179,7 +179,8 @@
       "agencySelected": true,
       "name": "Chitrakoot Link Expressway",
       "km": 15.2,
-      "places": ["Chitrakoot Dham"],
+      "sketch": [[80.756292, 25.22086], [80.8, 25.21], [80.85, 25.18], [80.87, 25.16]],
+      "context": "https://timesofindia.indiatimes.com/city/lucknow/chitrakoot-link-expressway-set-to-get-builder-this-month/amp_articleshow/134926190.cms",
       "note": "Extension from the Bharatkoop area towards Chitrakoot Dham.",
       "source": "https://invest.up.gov.in/wp-content/uploads/2026/11/3-JHANSHI_041126.pdf"
     },
@@ -188,8 +189,9 @@
       "agencySelected": true,
       "name": "Agra–Lucknow to Purvanchal Link Expressway",
       "km": 50.94,
-      "places": ["Lucknow"],
-      "note": "Jaliamau to Ratiya Mau in Lucknow district.",
+      "sketch": [[80.74021, 26.842664], [80.75, 26.76], [80.81, 26.69], [80.91, 26.66], [81.02, 26.68], [81.110192, 26.725019]],
+      "context": "https://www.magicbricks.com/news/lucknow-link-expressway-agra-lucknow-purvanchal-expressway-gosainganj-sultanpur-road-jymb/153196.html",
+      "note": "Jaliamau (Agra–Lucknow km 294.23) to Ratiya Mau (Purvanchal km 6.35) in Lucknow district.",
       "source": "https://tenders.infralens.in/dl/2026_UPEID_1117415_1/corrigendum_g3_10_Reply_RFP_EPC_Agreement_Schedules.pdf#page=96"
     },
     {
@@ -197,8 +199,9 @@
       "agencySelected": true,
       "name": "Farrukhabad Link Expressway",
       "km": 90.838,
-      "places": ["Farrukhabad"],
-      "note": "Agra–Lucknow Expressway to Ganga Expressway in Hardoi via Farrukhabad. Package II runs from km 50 to 90.838.",
+      "sketch": [[79.33176, 26.909519], [79.35, 27.06], [79.42, 27.22], [79.51, 27.34], [79.64, 27.4], [79.78544, 27.43447]],
+      "context": "https://timesofindia.indiatimes.com/city/lucknow/cabinet-nod-to-link-eway-connecting-farrukhabad-to-ganga-expressway/articleshow/124167825.cms",
+      "note": "Kudrail to Timirpur in Hardoi via Farrukhabad. Package II runs from km 50 to 90.838.",
       "source": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU4595_ArZuUP.pdf?source=pqals",
       "extra": "https://www.tenderfiles.com/CorrigendumDocuments/92026/1/e8df256c-1316-4ce6-930d-99b6ba260a49/Reply_RFP_EPC_Agreement_Schedules.pdf#page=119"
     },
@@ -207,8 +210,9 @@
       "agencySelected": true,
       "name": "Jewar Airport–Ganga Link Expressway",
       "km": 74.467,
-      "places": ["Jewar", "Bulandshahr"],
-      "note": "Via Bulandshahr to the Ganga Expressway. Package II extends from Bichaula at km 24.467 to Bahapur at km 74.467.",
+      "sketch": [[77.58, 28.25], [77.68, 28.33], [77.79, 28.4], [77.92, 28.46], [78.02, 28.55], [78.112728, 28.678478]],
+      "context": "https://gangaexpressway.com/link-expressways/jewar-airport-link/",
+      "note": "From the Bhaipur Brahman area via Bulandshahr to the Ganga Expressway. Package II extends from Bichaula at km 24.467 to Bahapur at km 74.467.",
       "source": "https://www.tenderfiles.com/CorrigendumDocuments/82026/18/b18cd173-ddda-4397-bb35-cf8f48fe5108/II_EPC_RFP_JLE_Pkg_II.pdf#page=7"
     },
     {
@@ -216,8 +220,9 @@
       "agencySelected": true,
       "name": "Jhansi Link Expressway",
       "km": 106.3,
-      "places": ["Jalaun", "Jhansi"],
-      "note": "From the Bundelkhand Expressway in Jalaun district towards Jhansi. Two packages split at km 50.",
+      "sketch": [[79.384932, 25.897013], [79.25, 25.84], [79.12, 25.78], [78.97, 25.71], [78.78, 25.65], [78.64, 25.6], [78.52, 25.54]],
+      "context": "https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_ce8f0109-428e-4e3e-b336-021544e0c8b7.pdf#page=2",
+      "note": "From Phoolpura at Bundelkhand km 170.3 via the Garautha area to Ambabai on NH 44. Two packages split at km 50.",
       "source": "https://invest.up.gov.in/wp-content/uploads/2026/11/3-JHANSHI_041126.pdf",
       "extra": "https://tenders.infralens.in/dl/2026_UPEID_1160883_1/corrigendum_g3_5_I_Replies_revised_RFP_Agreement_Schedules.pdf#page=19"
     },
@@ -225,7 +230,8 @@
       "slug": "meerut-haridwar",
       "name": "Meerut–Haridwar Expressway",
       "km": 145,
-      "places": ["Meerut", "Haridwar"],
+      "sketch": [[77.739344, 28.869631], [77.87, 28.99], [78.01, 29.13], [78.1, 29.32], [78.12, 29.52], [78.08, 29.76], [78.13, 29.93]],
+      "context": "https://www.magicbricks.com/news/meerut-to-haridwar-expressway-gets-green-signal-check-route-pmmb/151166.html",
       "note": "Interstate proposal from western Uttar Pradesh into Uttarakhand. October 2026 planning estimate.",
       "source": "https://invest.up.gov.in/wp-content/uploads/2026/10/1-State_241026.pdf"
     },
@@ -233,8 +239,9 @@
       "slug": "vindhya",
       "name": "Vindhya Expressway",
       "km": 333.54,
-      "places": ["Bhadohi", "Mirzapur"],
-      "note": "Prayagraj to the Babhani area in Sonbhadra via Bhadohi and Mirzapur districts. The southern terminus is unmarked. December tender reporting revises earlier estimates.",
+      "sketch": [[81.819563, 25.582085], [82.02, 25.55], [82.24, 25.43], [82.43, 25.31], [82.65, 25.2], [82.84, 25.12], [82.96, 25.08], [83.07, 24.91], [83.13, 24.71], [83.09, 24.5], [83.04, 24.26], [83.1, 24.1], [83.08, 23.95]],
+      "context": "https://www.cgwb.gov.in/old_website/WQ/Water%20Quality/WQ-2021-WebSiteUP.pdf#page=104",
+      "note": "Prayagraj to the Babhani area in Sonbhadra via Bhadohi and Mirzapur districts. December tender reporting revises earlier estimates.",
       "source": "https://www.biltraxmedia.com/up-plans-vindhya-expressway-worth-26020-inr-crore/",
       "extra": "https://upeida.up.gov.in/en/page/vindhya-expressway"
     },
@@ -242,7 +249,8 @@
       "slug": "vindhya-purvanchal-spur",
       "name": "Vindhya–Purvanchal Expressway Spur",
       "km": 117,
-      "places": ["Chandauli", "Mirzapur"],
+      "sketch": [[83.823023, 25.603141], [83.66, 25.51], [83.49, 25.38], [83.34, 25.27], [83.18, 25.19], [82.96, 25.08]],
+      "context": "https://fallingrain.com/world/IN/36/Atrauli_Kalan.html",
       "note": "Haidaria in Ghazipur district towards Atrauli Kalan in Mirzapur district via Chandauli. December tender estimate.",
       "source": "https://www.biltraxmedia.com/up-plans-vindhya-expressway-worth-26020-inr-crore/"
     }

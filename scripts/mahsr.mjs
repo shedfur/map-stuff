@@ -235,6 +235,8 @@ const { metrics } = measure(parsed);
 assert(Math.abs(metrics.km - d.officialKm) < 3);
 console.log(metrics);
 if (!process.argv.includes("--check")) writeFileSync("public/mahsr.kmz", bytes);
+corridor.role = "route";
+for (const c of components) c.role = "package";
 export const snapshot = { projects: [corridor], components, layers };
 await importLocal(
   [

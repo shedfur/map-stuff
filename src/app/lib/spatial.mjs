@@ -79,13 +79,20 @@ export function measure({ geojson, stationsGeojson }) {
     parts = [];
   const area = (key) => (regions[key] ??= { km: 0, count: 0 });
   let length = 0;
-  for (const { geometry: g } of geojson.features) {
+  for (const { geometry: g, properties } of geojson.features) {
     for (const line of g.type === "LineString"
       ? [g.coordinates]
       : g.coordinates) {
       const a = JSON.stringify(line),
         b = JSON.stringify([...line].reverse());
       parts.push(a < b ? a : b);
+      if (properties?.role === "proposal-sketch") {
+        for (const point of line) {
+          const region = locate(point);
+          if (region) area(region);
+        }
+        continue;
+      }
       for (let i = 1; i < line.length; i++)
         split(line[i - 1], line[i], (key, n) => {
           length += n;

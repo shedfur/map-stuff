@@ -1,3 +1,4 @@
+import { includeResearch } from "./research.mjs";
 import mongoose from "mongoose";
 import { lineAwards } from "./metroContracts.mjs";
 import directions from "../../../data/dmrc-contract-order.json";
@@ -24,6 +25,21 @@ function linkContracts(components, rows) {
 export async function readPublicCatalog({ includeContracts = false } = {}) {
   try {
     const data = await readCatalog();
+    includeResearch(data, snapshot);
+    // Retain live identities and edits while retiring the old town-only copy.
+    for (const project of data.projects) {
+      if (
+        project.authorityId !== "upeida" ||
+        !project.description?.includes("Reference points only. Towns show the general area.")
+      ) continue;
+      const replacement = snapshot.projects.find((p) => p._id === project._id);
+      if (!replacement) continue;
+      project.description = replacement.description;
+      project.facts = (project.facts || []).map((fact) =>
+        fact.label === "Mapping" ? { ...fact, value: "Indicative corridor" } : fact,
+      );
+      project.sources = [...new Set([...(project.sources || []), ...replacement.sources])];
+    }
     if (
       includeContracts &&
       data.projects.some((p) => p._id === "metros/delhi")

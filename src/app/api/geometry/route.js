@@ -1,4 +1,5 @@
 import { snapshotLayers } from "../../lib/publicAtlas";
+import { publicGeometry } from "../../lib/proposal.mjs";
 import Layer from "../../../../models/project";
 import dbConnect from "../../lib/dbConnect";
 import { NextResponse } from "next/server";
@@ -25,18 +26,20 @@ export async function GET(req) {
         geojson,
         stationsGeojson,
       }));
-  if (
-    process.env.NODE_ENV === "production" &&
-    ids.every((id) => revisions.get(id)?.startsWith("snapshot-"))
-  ) {
-    layers = fromSnapshot();
+  const bundled = fromSnapshot().filter(
+    (l) => revisions.get(l._id) === l.revision,
+  );
+  const liveIds = ids.filter((id) => !bundled.some((l) => l._id === id));
+  if (!liveIds.length) {
+    layers = bundled;
   } else {
     try {
       await dbConnect();
       layers = await Layer.find(
-        { _id: { $in: ids }, removed: { $ne: true } },
+        { _id: { $in: liveIds }, removed: { $ne: true } },
         "geojson stationsGeojson revision",
       ).lean();
+      layers.push(...bundled);
     } catch (error) {
       if (process.env.NODE_ENV !== "production") throw error;
       layers = fromSnapshot();
@@ -53,5 +56,7 @@ export async function GET(req) {
       { error: "Layer changed. Refresh the map." },
       { status: 409 },
     );
-  return NextResponse.json(layers);
+  return NextResponse.json(
+    layers.map((layer) => publicGeometry(layer, snapshotLayers)),
+  );
 }

@@ -1,14 +1,14 @@
 # Atlas checkpoint · 27 December 2026
 
-The current development dataset combines Delhi–Mumbai, UPEIDA, Delhi Metro and Mumbai–Ahmedabad high-speed rail. Open /upeida for the collection and /expressway/ganga for an example package view. The researched database must stay separate from sample seeds and destructive DME replacement. The Atlas implementation was pushed to main. Inspect Git before editing.
+The bundled dataset combines Delhi–Mumbai, UPEIDA, MSRDC, Delhi Metro and Mumbai–Ahmedabad high-speed rail. Open /upeida for the collection and /expressway/ganga for an example package view. The researched database must stay separate from sample seeds and destructive DME replacement. The Atlas implementation was pushed to main. Inspect Git before editing.
 
-Five UPEIDA alignments have 33 approximate package splits. Eight proposals have location references only. For future work prioritize verified DPR or survey alignments for these links, then replace their references through reviewed revisions. Confirm official opening or construction dates independently of tender awards.
+Five UPEIDA alignments have 33 approximate package splits. All eight proposals now have indicative corridor sketches. Replace the illustrative bends with verified DPR or survey alignments through reviewed revisions. Confirm official opening or construction dates independently of tender awards.
 
 Use the corridor skill and the UPEIDA section in README.md for sources, checks and local import. Recheck local ports 27018 and 3000 on resume.
 
 Verification on 26 December passed npm test, npm run lint, TypeScript, an isolated production build, the offline generator and all six skill metadata checks. The local browser test opened the collection on desktop and mobile, filtered to Ganga package 12, checked the Delhi–Mumbai package list, fetched the 95 expressway layer geometries and downloaded all 14 UPEIDA archives. The repeated local import inserted zero records. No deployment was performed.
 
-Expressway marker preference updated on 26 December. Omit junction markers. The eight UPEIDA proposals use 13 town references, including Lucknow for the Lucknow Link. The live API matched the regenerated archives. Existing route geometry and rail station behavior are unchanged.
+Expressway marker preference updated on 26 December. Omit junction markers. The original 13 town references have been superseded in public views and archives. Existing route geometry and rail station behavior are unchanged.
 
 The map now has a responsive India zoom-out limit. Verified desktop and mobile zoom controls, resize and a shared URL below the limit. Tests and lint passed.
 
@@ -55,3 +55,39 @@ Next obtain a revised mainline drawing for the terminal limits and reconcile spe
 ## Release checkpoint
 
 The main branch release includes the local viewer redesign, Delhi contract expansion, MAHSR and its archive, and the refreshed 16-project fallback. GitHub main matched the local base before staging. Verify the deployment for the pushed revision and compare the live and fallback catalog before treating the release as a database update.
+
+## Route hierarchy checkpoint
+
+The local change groups expressways by authority, metros by network and high-speed rail by direct corridor. The 27 routes include 14 expressways, 12 Delhi Metro lines and MAHSR. See the atlas-map skill for the hierarchy checks. New records and the refreshed fallback snapshot store roles. Catalog reads infer missing roles and known authorities for legacy records and derive routeId on layers. Existing paths remain valid. The directory and search now use route metadata. The admin form supports an optional authority and a structure choice on creation.
+
+Verified desktop hover, UPEIDA and line filtering, mobile MAHSR to C-8, NHAI navigation and authority and corridor search on localhost. Tests, skill discovery, lint, TypeScript, isolated production build, snapshot verification and diff checks passed. No database writes, push or deployment for this change. Before release, exercise admin creation on disposable data. The earlier release was pushed at 422c3d2 and served the fallback. Recheck live database availability separately.
+
+## Single map viewer
+
+Removed Compare, paired map controls and synchronized zoom. Updated the map skill and documentation. Verified on desktop and mobile widths that an old comparison URL opens the standard map, filters open and close, and fresh links retain status and theme while omitting comparison fields. Search, full tests, skill tests, lint, TypeScript and diff checks passed. Changes remain local alongside the hierarchy work. Admin creation verification remains pending for that earlier change.
+
+## Directory cleanup
+
+Removed unused panel styles and an unused icon. The directory now caches route and status groupings and trims search text. Local HTML contained 27 route cards with status labels. Tests, skill checks, lint, TypeScript and diff checks passed. No deployment or data changes. The prior admin verification remains open.
+
+## State filters removed
+
+Removed state selection from menus, map controls, sharing and the stats endpoint. Retained boundaries and regional measurements for future use. Old state parameters are ignored. Verified desktop and mobile controls, shared URL, search, expressway menu and stats on localhost. Tests, skill discovery, lint, TypeScript and diff checks passed. Local only. Earlier admin verification remains open.
+
+## UPEIDA proposed corridors
+
+Rechecked the authority inventory and mapped all eight proposals as indicative connections in the viewer, KMZ archives and public snapshot. Published lengths appear separately in the collection. The proposal-sketch role excludes illustrative lines from measured mileage. Public reads recognize legacy town markers. Existing route lines take precedence. No database mutation or deployment. Delhi Metro contractor details remain line-specific with 366 linked and 46 unassigned records in the bundled inventory.
+
+The offline generator, snapshot check, npm test, skill tests, lint, TypeScript and diff checks passed. A snapshot comparison found only the eight proposal projects and layers changed. Browser and live database verification remain open. Check /upeida?status=proposed and individual routes on desktop and mobile before release. Survey traces and reviewed live revisions remain outstanding. Retain the earlier admin verification task.
+
+## MSRDC and Delhi–Mumbai planning history
+
+Added /msrdc with 15 routes including the Missing Link and related freight corridor, 68 package or grouped section records, 73 layers and 16 archives. Of the 68 records, 38 identify builders. Other rows distinguish bids from unverified awards. The three operating entries use generalized OSM traces. Twelve routes use indicative geometry excluded from mileage. Public reads supplement a catalog lacking MSRDC with bundled metadata and geometry. No database writes, deployment or push. The snapshot now contains 31 projects, 176 components and 231 layers.
+
+Delhi–Mumbai now shows the 1993 Gujarat land reservation in context, 2008 Vadodara–Mumbai proposal, 2010 approval report, 2013 environmental scoping, January 2015 Panvel concept and April 2018 full alignment announcement. Current package lines approximate historical coverage. The 2026 notice remains specific to the revised extension.
+
+Verified generator output, snapshot consistency, npm test, skill discovery, diff checks and isolated production build including lint and types. Chromium checked the MSRDC collection, all 73 geometries, mobile Pune and Shaktipeeth details, search and the 2018 Delhi–Mumbai early sources panel. The 2013 stats query returned only proposed southern mileage. Check mixed live and bundled batches against a running database before release. Follow the corridor skill to replace sketches with verified alignments and reconcile outstanding awards, particularly the October eastern tenders and Virar–Alibaug. Earlier admin verification remains open.
+
+## Production release and local run
+
+Prepared main from 422c3d2 with the authority navigation, directory and filter updates, UPEIDA sketches, MSRDC collection and DME chronology. Started the local demo MongoDB and Next development server on loopback. Verified 16 projects and 158 layers live, 31 and 231 public, a mixed geometry batch and all 73 MSRDC layers, updated UPEIDA geometry, Delhi–Mumbai announcement, search, admin response, four archives and contractor export. Tests, skills and lint passed. No seed or database publication. Verify the pushed commit’s deployment and production catalog separately.

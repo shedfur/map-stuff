@@ -26,6 +26,8 @@ const category = new mongoose.Schema(
 const project = new mongoose.Schema(
   {
     ...info,
+    role: { type: String, enum: ["network", "route"] },
+    authority: String,
     category: { type: String, ref: "Category", required: true },
   },
   { timestamps: true },
@@ -33,6 +35,7 @@ const project = new mongoose.Schema(
 const component = new mongoose.Schema(
   {
     ...info,
+    role: { type: String, enum: ["route", "package"] },
     project: { type: String, ref: "AtlasProject", required: true },
   },
   { timestamps: true },

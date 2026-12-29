@@ -125,13 +125,6 @@ function bindInteractions(map, props, setHovered) {
   window.addEventListener("keydown", escape);
 
   map.on("click", (e) => {
-    if (props.current.picking) {
-      props.current.onState?.(
-        map.queryRenderedFeatures(e.point, { layers: ["land"] })[0]?.properties
-          .name || "",
-      );
-      return;
-    }
     if (map.queryRenderedFeatures(e.point, { layers: ["stations"] }).length)
       return;
     const hits = nearbyRoutes(map, e.point);
@@ -142,7 +135,6 @@ function bindInteractions(map, props, setHovered) {
   });
   map.on("click", "stations", (event) => {
     clear();
-    if (props.current.picking) return;
     const station = event.features[0];
     if (station.properties.layerId) {
       popup.remove();
@@ -244,12 +236,12 @@ export default function MapComponent({
   theme = "light",
   selected = "",
   preview,
-  regionBounds,
-  state = "",
   camera,
-  zoom,
   ...callbacks
 }) {
+  const sketches = mapdata?.some((layer) =>
+    layer.status === "proposed" && layer.geojson?.features?.some((f) => f.properties?.role === "proposal-sketch"),
+  );
   const metro =
     mapdata?.some((l) => metroLines.has(l.component)) &&
     mapdata.every((l) => l.category === "metros");
@@ -258,7 +250,6 @@ export default function MapComponent({
   const initial = useRef({
     theme,
     camera,
-    regionBounds,
     inset: callbacks.inset,
   });
   const container = useRef(null);
@@ -272,7 +263,7 @@ export default function MapComponent({
       view = new maplibre.Map({
         container: container.current,
         style: themeStyle(window.location.origin, initial.current.theme),
-        bounds: initial.current.regionBounds || indiaBounds,
+        bounds: indiaBounds,
         fitBoundsOptions: { padding: fitPadding(container.current, 18) },
         renderWorldCopies: false,
         minZoom: 1.5,
@@ -292,11 +283,6 @@ export default function MapComponent({
     view.scrollZoom.setWheelZoomRate(1 / 550);
     const desktopCard = () =>
       initial.current.inset && container.current.clientWidth > 760;
-    if (desktopCard() && initial.current.regionBounds)
-      view.fitBounds(initial.current.regionBounds, {
-        padding: { left: 396, top: 90, right: 56, bottom: 70 },
-        duration: 0,
-      });
     view.addControl(
       new maplibre.NavigationControl({ showCompass: false }),
       "top-right",
@@ -405,20 +391,12 @@ export default function MapComponent({
   }, []);
   useEffect(() => {
     if (!map) return;
-    map.setFilter("selected-state", ["==", "name", state]);
-  }, [map, state]);
-  useEffect(() => {
-    if (!map) return;
     return transition(
       map,
       mapdata,
       resolveHighlight(mapdata, hovered, preview, selected),
     );
   }, [map, mapdata, hovered, preview, selected]);
-  useEffect(() => {
-    if (map && zoom != null && Math.abs(map.getZoom() - zoom) > 0.01)
-      map.setZoom(zoom);
-  }, [map, zoom]);
   useEffect(() => {
     if (!map) return;
     const features = collect(mapdata, stations);
@@ -507,7 +485,7 @@ export default function MapComponent({
         </div>
         <div className={styles.legendItem}>
           <span className={`${styles.legendSwatch} ${styles.proposedSwatch}`} />
-          <span>Proposed</span>
+          <span>{sketches ? "Proposed · indicative" : "Proposed"}</span>
         </div>
         <div className={styles.legendItem}>
           <span className={`${styles.legendSwatch} ${styles.stationSwatch}`} />

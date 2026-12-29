@@ -77,11 +77,11 @@ The generator checks the source digest. Review any replacement dataset, its sour
 
 ## Exploring the atlas
 
-Choose a route or search for projects, lines, contractors, stations and cities. The region selector uses the Survey of India polygons. State statistics count only the distance inside the selected region, while the map retains whole intersecting layers for context. The year control uses the last recorded stage at year end and excludes layers without a matching stage. Present uses the published status. A planned stage is a forecast. Geometry is the current alignment throughout the timeline.
+Choose a route or search for projects, lines, contractors, stations and cities. The year control uses the last recorded stage at year end and excludes layers without a matching stage. Present uses the published status. A planned stage is a forecast. Geometry is the current alignment throughout the timeline.
 
-Compare supports two states or two projects. Share creates a link to the current camera, layers, status, year, theme and comparison settings. Light, dark and minimal themes use the vector basemap. To enable satellite, set `NEXT_PUBLIC_SATELLITE_URL` to an authorized XYZ raster template containing `{z}/{x}/{y}` and `NEXT_PUBLIC_SATELLITE_ATTRIBUTION` to the provider credit before building. Browser variables are public.
+Share creates a link to the current camera, layers, status, year and theme. Light, dark and minimal themes use the vector basemap. To enable satellite, set `NEXT_PUBLIC_SATELLITE_URL` to an authorized XYZ raster template containing `{z}/{x}/{y}` and `NEXT_PUBLIC_SATELLITE_ATTRIBUTION` to the provider credit before building. Browser variables are public.
 
-The public API includes `/api/search?q=Mumbai`, `/api/stats?state=GUJARAT&year=2025` and `/api/updates?project=expressway/delhi-mumbai`. Geometry requests accept repeated `revision=id:revision` values to detect stale catalog entries.
+The public API includes `/api/search?q=Mumbai`, `/api/stats?year=2025` and `/api/updates?project=expressway/delhi-mumbai`. Geometry requests accept repeated `revision=id:revision` values to detect stale catalog entries.
 
 ## Existing data and indexing
 
@@ -96,6 +96,18 @@ Open [the corridor](http://127.0.0.1:3000/expressway/delhi-mumbai) and choose Pa
 The [March 2026 parliamentary reply](https://sansad.in/getFile/annex/270/AU3756_OAh9Wz.pdf?source=pqars) identifies 54 packages covering 1,445 km. The archive groups 31 Delhi–Vadodara packages, 18 southern packages and five connecting packages. It also marks the known start of the proposed XVIII/XVIII A extension separately. The extension contributes no mapped kilometres. Dates, award values, physical progress and commissioning evidence vary by package. Consult each record's linked sources. A traffic opening, a completion certificate and a construction percentage describe different milestones.
 
 Generalized alignments derive from the [NHAI Data Lake tracker via Kaam Chalu Hai](https://kaamchaluhai.in/c/delhi-mumbai-expressway/). DV-11 and VM-13 use approximate traces © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under ODbL via OpenFreeMap. Jewar uses the proposed [technical schedule](https://www.scribd.com/document/794659722/Final-Technical-Schedule-a-to-D-27-09-2022-1) with an approximate initial interchange and 25 m missing at the end. Routes are for exploration only. The map cannot establish lane availability or surveyed boundaries.
+
+The [Delhi–Mumbai announcement](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1529279) dates to 16 April 2018. [Parliamentary records](https://sansad.in/getFile/annex/221/As307.pdf?source=pqars#page=2) document a 1993 land reservation in Gujarat for the earlier southern proposal. The timeline shows Vadodara–Mumbai from [its 2008 NHDP listing](https://eparlib.sansad.in/bitstream/123456789/2964330/1/lsd_14_13_23-04-2008.pdf#page=141). Current geometry represents the broad corridor at historical dates. The January 2015 Panvel concept had different limits from the subsequent Morbe–Adai proposal.
+
+## MSRDC expressways
+
+Open [MSRDC](http://127.0.0.1:3000/msrdc) or download [the KMZ](public/msrdc.kmz). The [inventory](data/msrdc.json) links to evidence per route. The research cutoff is 28 December 2026. Scope follows [Maharashtra’s economic survey, table 9.22](https://data.opencity.in/dataset/e7bbb682-6685-4176-b440-d4bf04dab380/resource/18ee2b9b-826b-492b-9b0a-f0ae9376751d/download/maha-economic-survey-2025-26.pdf#page=216), [MSRDC’s eastern tender](https://msrdc.in/Site/Upload/NITEasternExpressway.pdf) and additional project reports. The 15 entries include the separate Missing Link, Pune Ring Road, Virar–Alibaug multimodal corridor and the related Konsari–Surjagad mining corridor. Sea links, ordinary road upgrades, the coastal highway and projects solely under other authorities are outside this inventory.
+
+[Operating traces](data/msrdc-lines.json) are derived from © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) via OpenFreeMap, snapshot 20261227_080001_pt. The derived lines are available under ODbL. Zoom 10 motorway segments were joined across tile overlaps, selecting one path through the original ghat and a separate path through the Missing Link. Splits use proportional lengths. Grouped contracts and phase openings have approximate boundaries.
+
+Other routes use indicative sketches with illustrative bends and package splits, excluded from measured totals. Some contracts include connectors outside the sketch. Project status may apply to several sections. Check individual package evidence before relying on a start date. Lowest bids do not establish awards. The Pune Ring Road and Jalna–Nanded records use [PNC’s negotiated contract amounts](https://www.pncinfratech.com/pdfs/receipt-of-letters-of-acceptance-from-maharashtra-state-road-development-corporation-15-10-2024.pdf) for E2 and JNE-04.
+
+Run `node --experimental-strip-types scripts/msrdc.mjs` to write archives and `node --experimental-strip-types scripts/snapshot.mjs` to rebuild the catalog. Append `--check` to each for validation only. Public reads include the bundled MSRDC collection if the live database lacks it. The live-only API and admin retain database contents.
 
 ## UPEIDA expressways
 
@@ -113,7 +125,7 @@ Open [the collection](http://localhost:3000/upeida) or download [all KMZ folders
 
 [Generalized route traces](data/upeida-lines.json) derive from © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) via [OpenFreeMap](https://openfreemap.org/), planet snapshot 20261220_080001_pt. The derived route database is available under ODbL. The traces follow a single path through motorway segments at zoom 10. Tile overlaps were joined, endpoints checked and the lines divided in proportion to reported package lengths. Mapped distance can differ from official length. Use only for exploration.
 
-Proposal markers locate nearby towns from [GeoNames](https://www.geonames.org/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). They carry the proposal-reference property value and add no distance or stations. Several plan links lead to older unrelated records. Verify alignments before replacing points with lines.
+All eight proposals have indicative corridor sketches in [the inventory](data/upeida.json). Each record links to planning evidence and additional geographic context. The dashed map lines illustrate connections between reported areas. Intermediate bends are illustrative and unsuitable for navigation, land acquisition or package boundaries. Lucknow and Jhansi use approximate tie-ins interpolated on the operational traces from published chainages. Vindhya and its spur meet near Atrauli Kalan. The KMZ uses blue lines tagged proposal-sketch. The atlas excludes these from mileage and station counts. Public reads substitute the sketches for older proposal-reference markers without writing to MongoDB.
 
 Run from the repository root with the dependencies installed.
 
@@ -141,7 +153,7 @@ Run `node --experimental-strip-types scripts/dmrc.mjs --check` for in-memory val
 
 ### Public map availability
 
-Production reads MongoDB first. If the catalog read fails, the public viewer shows a read-only snapshot of Delhi–Mumbai, UPEIDA and Delhi Metro. The snapshot excludes later admin edits. Admin access to data requires MongoDB. Check `/api/atlas?live=1` to test the database directly. Run `node scripts/snapshot.mjs` after updating research and commit the regenerated `data/public-atlas.json`.
+Production reads MongoDB first. If the catalog read fails, the public viewer shows a read-only snapshot of Delhi–Mumbai, UPEIDA, MSRDC, Delhi Metro and Mumbai–Ahmedabad high-speed rail. The snapshot excludes later admin edits. Admin access to data requires MongoDB. Check `/api/atlas?live=1` to test the database directly. Run `node scripts/snapshot.mjs` after updating research and commit the regenerated `data/public-atlas.json`.
 
 ## Mumbai–Ahmedabad High-Speed Rail
 

@@ -303,18 +303,6 @@ export function themeStyle(origin, theme) {
       type: "raster",
     });
   }
-  style.layers.splice(
-    style.layers.findIndex((l) => l.id === "states"),
-    0,
-    {
-      id: "selected-state",
-      type: "fill",
-      source: "india",
-      "source-layer": "states",
-      filter: ["==", "name", ""],
-      paint: { "fill-color": "#15a38d", "fill-opacity": 0.17 },
-    },
-  );
   // Separate hit geometry keeps the pointer target stable as the stroke grows.
   const stroke={type:"line",source:"routes",layout:{"line-cap":"round","line-join":"round"}}
   const ink=dark||imagery?"#ffffff":"#102f42"

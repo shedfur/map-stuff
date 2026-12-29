@@ -1,3 +1,4 @@
+import { publicGeometry } from "../src/app/lib/proposal.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -32,27 +33,46 @@ test("UPEIDA archives match published lengths and preserve package continuity", 
     lines.push(...parts);
   }
   assert.equal(lines.length, 33);
-  assert.deepEqual(combined.geojson.features, lines);
-});
-test("proposal references add no stations or mileage", async () => {
-  const points = [];
-  const cities = JSON.parse(readFileSync("data/cities.json"));
+  assert.equal(inventory.proposals.length, 8);
   for (const p of inventory.proposals) {
     const data = await read("upeida/" + p.slug + ".kmz");
-    assert.equal(data.stationsGeojson.features.length, p.places.length);
-    assert.equal(data.geojson.features.length, 0);
-    assert.deepEqual(
-      data.stationsGeojson.features.map((f) => f.geometry.coordinates),
-      p.places.map((place) => cities.find(([name]) => name === place).slice(1, 3)),
-      "Expressway proposals only use town markers",
-    );
-    const { metrics, stations } = measure(data);
+    assert.equal(data.stationsGeojson.features.length, 0);
+    assert.equal(data.geojson.features.length, 1);
+    const [feature] = data.geojson.features;
+    assert.equal(feature.properties.role, "proposal-sketch");
+    assert.deepEqual(feature.geometry.coordinates, p.sketch);
+    const { metrics } = measure(data);
     assert.equal(metrics.km, 0);
     assert.equal(metrics.count, 0);
-    assert.deepEqual(stations, []);
     assert(metrics.regions["UTTAR PRADESH"]);
-    points.push(...data.stationsGeojson.features);
+    lines.push(feature);
   }
-  assert.equal(inventory.proposals.length, 8);
-  assert.deepEqual((await read("upeida.kmz")).stationsGeojson.features, points);
+  assert.deepEqual(combined.geojson.features, lines);
+  assert.equal(combined.stationsGeojson.features.length, 0);
+});
+
+test("public geometry upgrades legacy references and respects edited routes", () => {
+  const { layers } = JSON.parse(readFileSync("data/public-atlas.json"));
+  const sketches = layers.filter(
+    (l) =>
+      inventory.proposals.some((p) => l.project === "expressway/" + p.slug) &&
+      l.geojson.features[0]?.properties?.role === "proposal-sketch",
+  );
+  assert.equal(sketches.length, 8);
+  for (const row of sketches) {
+    const legacy = {
+      _id: row._id,
+      revision: "live",
+      geojson: { features: [] },
+      stationsGeojson: {
+        features: [{ properties: { role: "proposal-reference" } }],
+      },
+    };
+    const result = publicGeometry(legacy, layers);
+    assert.equal(result.geojson, row.geojson);
+    assert.equal(result.revision, "live");
+    assert.equal(result.stationsGeojson.features.length, 0);
+    const edited = { ...legacy, geojson: { features: [{}] } };
+    assert.equal(publicGeometry(edited, layers), edited);
+  }
 });

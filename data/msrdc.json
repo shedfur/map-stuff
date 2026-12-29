@@ -1,0 +1,1226 @@
+[
+  {
+    "slug": "mumbai-pune",
+    "name": "Mumbai–Pune Expressway",
+    "km": 95,
+    "note": "Yashwantrao Chavan Expressway via the original ghat road. Konkan Railway Corporation handled the tunnels. The two ghat contracts and adjacent bypass are grouped because their separate limits do not cover the whole section.",
+    "sources": [
+      "https://msrdc.in/Site/Common/ProjectListDetails.aspx?ID=74&MainId=18",
+      "https://www.ijirset.com/upload/2017/may/283_Risk.pdf#page=3"
+    ],
+    "sections": [
+      {
+        "date": "2002-03-01",
+        "status": "completed",
+        "event": "Full expressway open",
+        "packages": [
+          [
+            "PB-1",
+            "Panvel bypass I",
+            8.2,
+            "PBA–PCEC JV / M. Venkat Rao"
+          ],
+          [
+            "PB-2",
+            "Panvel bypass II",
+            1.55,
+            "PBA–PCEC JV / M. Venkat Rao"
+          ],
+          [
+            "A",
+            "Kon – Chowk",
+            13.232,
+            "IJM–SCL JV"
+          ],
+          [
+            "B",
+            "Chowk – Aadoshi",
+            16.629,
+            "Hindustan Construction Company"
+          ],
+          [
+            "GHAT",
+            "Aadoshi – Kusgaon",
+            16.244,
+            "Shapoorji Pallonji (Ghat I) / Larsen & Toubro (Ghat II)",
+            "Includes Lonavala bypass. Approximate residual length."
+          ],
+          [
+            "C",
+            "Kusgaon – Ozarde",
+            22.995,
+            "Larsen & Toubro"
+          ],
+          [
+            "D",
+            "Ozarde – Dehu Road",
+            16.15,
+            "V.M. Jog Engineering"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "missing-link",
+    "name": "Mumbai–Pune Expressway Missing Link",
+    "km": 13.3,
+    "note": "Khopoli to Kusgaon bypass. Package I covers tunnels and package II covers viaducts and widening. The two scopes share one map layer.",
+    "sources": [
+      "https://indianexpress.com/article/cities/mumbai/mumbai-pune-expressway-missing-link-open-travel-time-cut-10666306/",
+      "https://www.navayuga.com/project-missing-link.html",
+      "https://www.prnewswire.com/in/news-releases/afcons-delivers-indias-tallest-road-cable-stayed-bridge-on-mumbaipune-expressway-missing-link-project-302760139.html"
+    ],
+    "sections": [
+      {
+        "date": "2026-05-01",
+        "status": "completed",
+        "event": "Missing Link inaugurated",
+        "packages": [
+          [
+            "ML-I-II",
+            "Khopoli – Kusgaon",
+            13.3,
+            "Navayuga Engineering (I) / Afcons Infrastructure (II)",
+            "I · twin tunnels. II · two viaducts and 5.86 km widening."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "samruddhi",
+    "name": "Mumbai–Nagpur Samruddhi Mahamarg",
+    "km": 701,
+    "note": "Hindu Hrudaysamrat Balasaheb Thackeray Maharashtra Samruddhi Mahamarg. Numbered from Nagpur to Amane. Published rounded package lengths total about 700.7 km. Opening dates refer to phases, with approximate package assignments.",
+    "sources": [
+      "https://www.theweek.in/wire-updates/national/2025/06/05/bom13-mh-samruddhi-expressway.amp.html",
+      "https://en.wikipedia.org/wiki/Mumbai%E2%80%93Nagpur_Expressway",
+      "https://www.blackridgeresearch.com/project-profiles/samruddhi-mahamarg-nagpur-mumbai-expressway-cost-completion-date-update",
+      "https://dilipbuildcon.com/project/nagpur-mumbai/",
+      "https://timesofindia.indiatimes.com/city/nashik/bhuse-inaugurates-25-kilometer-stretch-of-samruddhi-expressway-calls-it-an-engineering-marvel/articleshow/108222573.cms"
+    ],
+    "sections": [
+      {
+        "date": "2025-06-05",
+        "status": "completed",
+        "event": "Final section inaugurated",
+        "packages": [
+          [
+            "SM-01",
+            "Shivmadka (Nagpur)–Khadki/Amgaon (Wardha)",
+            31,
+            "Megha Engineering"
+          ],
+          [
+            "SM-02",
+            "Khadki/Amgaon (Wardha)–Pimpalgaon (Wardha)",
+            58.4,
+            "Afcons Infrastructure"
+          ],
+          [
+            "SM-03",
+            "Ashta (Amravati)–Wadhona Ramnath (Amravati)",
+            73.3,
+            "NCC"
+          ],
+          [
+            "SM-04",
+            "Donad Bk (Washim)–Januna Bk (Washim)",
+            54.3,
+            "PNC Infratech"
+          ],
+          [
+            "SM-05",
+            "Kinhiraja (Washim)–Kenwad (Washim)",
+            42.8,
+            "APCO Infratech"
+          ],
+          [
+            "SM-06",
+            "Belgaon (Buldhana)–Parda (Buldhana)",
+            36.1,
+            "APCO Infratech"
+          ],
+          [
+            "SM-07",
+            "Banda (Buldhana)–Sawargaon Mal (Buldhana)",
+            51.2,
+            "Reliance Infrastructure"
+          ],
+          [
+            "SM-08",
+            "Navha (Jalna)– Jalna district",
+            42.7,
+            "Montecarlo"
+          ],
+          [
+            "SM-09",
+            "Bendewadi (Aurangabad)–Fatiyabad (Aurangabad)",
+            54.4,
+            "Megha Engineering"
+          ],
+          [
+            "SM-10",
+            "Fatiyabad (Aurangabad)–Surala (Aurangabad)",
+            57.9,
+            "Larsen & Toubro"
+          ],
+          [
+            "SM-11",
+            "Dhotre (Ahmednagar)–Derde Korhale (Ahmednagar)",
+            29.3,
+            "Gayatri Projects"
+          ],
+          [
+            "SM-12",
+            "Pathare (Nashik)–Sonari (Nashik)",
+            45.645,
+            "Dilip Buildcon"
+          ],
+          [
+            "SM-13",
+            "Sonari (Nashik)–Taranganpada (Nashik)",
+            45.6,
+            "BSCPL–GVPR JV"
+          ],
+          [
+            "SM-14",
+            "Pimpri Sadroddin (Nashik)–Vashala Bk (Thane)",
+            13.1,
+            "Afcons Infrastructure"
+          ],
+          [
+            "SM-15",
+            "Vashala Bk (Thane)–Birwadi (Thane)",
+            28,
+            "Navayuga Engineering"
+          ],
+          [
+            "SM-16",
+            "Birwadi (Thane)–Amane (Thane)",
+            37,
+            "Navayuga Engineering"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pune-ring-road",
+    "name": "Pune Ring Road",
+    "km": null,
+    "note": "MSRDC outer ring via Urse and Shivare. East and west chainages run separately. The October 2026 tender replaces the earlier eastern E5–E7 split. Work status applies to the corridor and may vary by package.",
+    "sources": [
+      "https://msrdc.in/Site/Upload/NITEasternExpressway.pdf#page=1",
+      "https://themetrorailguy.com/2024/05/22/pune-ring-road-meil-necl-gril-pnc-rsiil-win-contracts/",
+      "https://www.navayuga.com/sectors-pune-ring-road.html",
+      "https://www.freepressjournal.in/pune/pune-ring-road-western-corridor-nears-60-completion-targets-december-2027-deadline",
+      "https://nsearchives.nseindia.com/corporate/PNCINFRA_29102026131153_investerpresentationupdate29102026.pdf#page=18",
+      "https://msrdc.in/Site/Upload/NoticeOfBidAuthoritiesEngineer.pdf#page=2",
+      "https://deshgujarat.com/2026/01/19/pune-outer-ring-road-latest-package-wise-progress-update/",
+      "https://www.grinfra.com/wp-content/uploads/2024/10/Letter-of-Acceptance-15.10.2024.pdf#page=1",
+      "https://www.pncinfratech.com/pdfs/receipt-of-letters-of-acceptance-from-maharashtra-state-road-development-corporation-15-10-2024.pdf#page=1"
+    ],
+    "sections": [
+      {
+        "status": "uc",
+        "date": "2026-12-24",
+        "event": "Western works reported underway",
+        "sketch": [
+          [
+            73.66,
+            18.728
+          ],
+          [
+            73.64,
+            18.61
+          ],
+          [
+            73.65,
+            18.51
+          ],
+          [
+            73.71,
+            18.41
+          ],
+          [
+            73.78,
+            18.36
+          ],
+          [
+            73.86,
+            18.31
+          ]
+        ],
+        "packages": [
+          [
+            "W1",
+            "Urse – Kemsewadi",
+            14.65,
+            "Megha Engineering"
+          ],
+          [
+            "W2",
+            "Kemsewadi – Morewadi",
+            20,
+            "Navayuga Engineering"
+          ],
+          [
+            "W3",
+            "Morewadi – Vardade",
+            14,
+            "Navayuga Engineering"
+          ],
+          [
+            "W4",
+            "Vardade – Kalyan",
+            7.5,
+            "Navayuga Engineering"
+          ],
+          [
+            "W5",
+            "Kalyan – Shivare",
+            9.341,
+            "G R Infraprojects",
+            "₹1,885.63 crore · acceptance on 14 Oct 2024"
+          ]
+        ],
+        "source": 3
+      },
+      {
+        "status": "uc",
+        "date": "2026-09-30",
+        "source": 4,
+        "event": "PNC reports Pune Ring Road work in progress",
+        "sketch": [
+          [
+            73.66,
+            18.728
+          ],
+          [
+            73.73,
+            18.76
+          ],
+          [
+            73.86,
+            18.73
+          ],
+          [
+            73.98,
+            18.68
+          ],
+          [
+            74.1,
+            18.6
+          ],
+          [
+            74.14,
+            18.49
+          ]
+        ],
+        "packages": [
+          [
+            "E1",
+            "Urse – Indori",
+            11.85,
+            "Megha Engineering"
+          ],
+          [
+            "E2",
+            "Indori – Chimbali",
+            13.8,
+            "PNC Infratech",
+            "₹2,268 crore excluding GST · acceptance on 14 Oct 2024"
+          ],
+          [
+            "E3A-B",
+            "Chimbali – Solu – Lonikand",
+            21.2,
+            "Megha Engineering"
+          ],
+          [
+            "E4",
+            "Lonikand – Valti",
+            24.5,
+            "Roadway Solutions"
+          ]
+        ]
+      },
+      {
+        "date": "2026-10-30",
+        "status": "proposed",
+        "event": "MSRDC invited bids on revised limits",
+        "sketch": [
+          [
+            74.14,
+            18.49
+          ],
+          [
+            74.08,
+            18.4
+          ],
+          [
+            73.99,
+            18.34
+          ],
+          [
+            73.86,
+            18.31
+          ]
+        ],
+        "packages": [
+          [
+            "E5",
+            "Valti to km 86.300",
+            13.965
+          ],
+          [
+            "E6",
+            "Km 86.300 to Shivare",
+            17.84
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jalna-nanded",
+    "name": "Jalna–Nanded Expressway",
+    "km": null,
+    "note": "Samruddhi connector from Panshendra to Nanded. PNC reported 33% completion of its contract in September 2026. APCO awarded ₹1,250 crore of work to GHV Infra across the corridor. The sketch excludes the 4.48 km bridge approach.",
+    "sources": [
+      "https://nsearchives.nseindia.com/corporate/PNCINFRA_29102026131153_investerpresentationupdate29102026.pdf#page=18",
+      "https://themetrorailguy.com/2024/05/22/jalna-nanded-expressway-apco-mcl-pnc-rsiil-win-contracts/",
+      "https://connect.acuite.in/fcompany-details/MSRDC_JALNA_NANDED_EXPRESSWAY_LIMITED/5th_Jun_26",
+      "https://msrdc.in/Site/Upload/NoticeOfBidAuthoritiesEngineer.pdf#page=2",
+      "https://nsearchives.nseindia.com/annual_reports/AR_28732_PNCINFRA_2024_2025_A_7138373_06092025122214.pdf#page=55",
+      "https://apcoinfra.com/all-projects/",
+      "https://mclindia.com/wp-content/uploads/2026/01/Montecarlo_29th_Edition.pdf#page=41",
+      "https://mclindia.com/wp-content/uploads/2026/01/Montecarlo_29th_Edition.pdf#page=37",
+      "https://www.pncinfratech.com/pdfs/receipt-of-letters-of-acceptance-from-maharashtra-state-road-development-corporation-15-10-2024.pdf#page=1",
+      "https://infra.economictimes.indiatimes.com/amp/news/roads-highways/ghv-infra-secures-1250-crore-epc-contract-to-boost-maharashtra-expressway-connectivity/130225317"
+    ],
+    "sections": [
+      {
+        "status": "uc",
+        "date": "2026-09-30",
+        "event": "PNC reports construction progress on the corridor",
+        "sketch": [
+          [
+            75.84,
+            19.94
+          ],
+          [
+            76.06,
+            19.89
+          ],
+          [
+            76.32,
+            19.83
+          ],
+          [
+            76.56,
+            19.71
+          ],
+          [
+            76.77,
+            19.56
+          ],
+          [
+            77.05,
+            19.4
+          ],
+          [
+            77.27,
+            19.24
+          ],
+          [
+            77.32,
+            19.19
+          ]
+        ],
+        "packages": [
+          [
+            "JNE-1",
+            "Panshendra – Sarwadi",
+            36.09,
+            "APCO Infratech",
+            "₹2,570 crore"
+          ],
+          [
+            "JNE-2",
+            "Sarwadi – Patoda Khurd",
+            30.55,
+            "APCO Infratech",
+            "₹2,375 crore"
+          ],
+          [
+            "JNE-3",
+            "Patoda Khurd – Kumbhari",
+            32.395,
+            "Montecarlo",
+            "Company project register"
+          ],
+          [
+            "JNE-4",
+            "Kumbhari – Katneshwar",
+            28.895,
+            "PNC Infratech",
+            "₹2,362 crore excluding GST · acceptance on 14 Oct 2024"
+          ],
+          [
+            "JNE-5",
+            "Km 127.84 – 160.03",
+            32.19,
+            "Montecarlo",
+            "Company project register"
+          ],
+          [
+            "JNE-6",
+            "Nanded approach",
+            19.82,
+            null,
+            "Lowest bid · Roadway Solutions"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "virar-alibaug",
+    "name": "Virar–Alibaug Multimodal Corridor",
+    "km": null,
+    "note": "Navghar to Balavali first phase. Tender lengths are rounded. The continuation to Alibaug is shown separately. Funding and final award details require confirmation.",
+    "sources": [
+      "https://www.freepressjournal.in/mumbai/virar-alibaug-multi-modal-corridor-work-likely-by-march-2027-awaits-centres-vgf-approval",
+      "https://themetrorailguy.com/2024/05/22/mumbai-multi-modal-corridor-lt-necl-ose-ircon-jkil-meil-wel-win-contracts/",
+      "https://msrdc.in/Site/Upload/NoticeOfBidAuthoritiesEngineer.pdf#page=2",
+      "https://data.opencity.in/dataset/e7bbb682-6685-4176-b440-d4bf04dab380/resource/18ee2b9b-826b-492b-9b0a-f0ae9376751d/download/maha-economic-survey-2025-26.pdf#page=216",
+      "https://indianexpress.com/article/cities/mumbai/land-acquisition-cost-shoots-to-rs-21000-cr-total-project-cost-also-spirals-over-four-fold-8333588/"
+    ],
+    "sections": [
+      {
+        "status": "proposed",
+        "date": "2026-09-28",
+        "event": "Funding decision pending",
+        "sketch": [
+          [
+            72.91,
+            19.44
+          ],
+          [
+            72.99,
+            19.41
+          ],
+          [
+            73.07,
+            19.36
+          ],
+          [
+            73.15,
+            19.29
+          ],
+          [
+            73.19,
+            19.23
+          ],
+          [
+            73.2,
+            19.14
+          ],
+          [
+            73.18,
+            19.066
+          ],
+          [
+            73.18,
+            18.97
+          ],
+          [
+            73.14,
+            18.86
+          ],
+          [
+            73.09,
+            18.78
+          ]
+        ],
+        "packages": [
+          [
+            "MMC-1",
+            "Navghar – Balavali",
+            8.27,
+            null,
+            "Lowest bid · Navayuga Engineering"
+          ],
+          [
+            "MMC-2",
+            "Navghar – Balavali",
+            12.39,
+            null,
+            "Lowest bid · Oriental"
+          ],
+          [
+            "MMC-3",
+            "Navghar – Balavali",
+            5.28,
+            null,
+            "Lowest bid · Oriental"
+          ],
+          [
+            "MMC-4",
+            "Navghar – Balavali",
+            3.26,
+            null,
+            "Lowest bid · Larsen & Toubro"
+          ],
+          [
+            "MMC-5",
+            "Navghar – Balavali",
+            11.5,
+            null,
+            "Lowest bid · Larsen & Toubro"
+          ],
+          [
+            "MMC-6",
+            "Navghar – Balavali",
+            12.83,
+            null,
+            "Lowest bid · IRCON International"
+          ],
+          [
+            "MMC-7",
+            "Navghar – Balavali",
+            8.61,
+            null,
+            "Lowest bid · IRCON International"
+          ],
+          [
+            "MMC-8",
+            "Navghar – Balavali",
+            7.97,
+            null,
+            "Lowest bid · J Kumar"
+          ],
+          [
+            "MMC-9",
+            "Navghar – Balavali",
+            7.23,
+            null,
+            "Lowest bid · Megha Engineering"
+          ],
+          [
+            "MMC-10",
+            "Navghar – Balavali",
+            11.22,
+            null,
+            "Lowest bid · J Kumar"
+          ],
+          [
+            "MMC-11",
+            "Navghar – Balavali",
+            7.85,
+            null,
+            "Lowest bid · Welspun"
+          ]
+        ]
+      },
+      {
+        "status": "proposed",
+        "date": "2025-12-31",
+        "event": "State survey lists broader corridor",
+        "source": 3,
+        "sketch": [
+          [
+            73.09,
+            18.78
+          ],
+          [
+            73.03,
+            18.73
+          ],
+          [
+            72.94,
+            18.69
+          ],
+          [
+            72.88,
+            18.65
+          ]
+        ],
+        "packages": [
+          [
+            "Phase-2",
+            "Balavali – Alibaug",
+            29
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nagpur-gondia",
+    "name": "Nagpur–Gondia Expressway",
+    "km": 144.807,
+    "note": "Main alignment. The 162.38 km tender total includes a 3.826 km Tiroda connector in NG-04 and a 13.744 km Gondia bypass in NG-05. Earlier bid numbers differ.",
+    "sources": [
+      "https://msrdc.in/Site/Upload/NITEasternExpressway.pdf#page=1",
+      "https://themetrorailguy.com/msrdc-nagpur-gondia-expressway-route-map-status-update-tenders/"
+    ],
+    "sections": [
+      {
+        "date": "2026-10-30",
+        "status": "proposed",
+        "event": "MSRDC issued construction tender",
+        "sketch": [
+          [
+            79.1,
+            21.04
+          ],
+          [
+            79.31,
+            21.05
+          ],
+          [
+            79.52,
+            21.1
+          ],
+          [
+            79.68,
+            21.17
+          ],
+          [
+            79.73,
+            21.32
+          ],
+          [
+            79.87,
+            21.44
+          ],
+          [
+            80.07,
+            21.49
+          ],
+          [
+            80.22,
+            21.45
+          ]
+        ],
+        "packages": [
+          [
+            "NG-01",
+            "Gavasi – Chanoda",
+            29.4
+          ],
+          [
+            "NG-02",
+            "Chanoda – Thana",
+            29.45
+          ],
+          [
+            "NG-03",
+            "Thana to km 94.1",
+            35.25
+          ],
+          [
+            "NG-04",
+            "Tiroda sector",
+            27.4
+          ],
+          [
+            "NG-05",
+            "Gondia approach",
+            23.307
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "bhandara-gadchiroli",
+    "name": "Bhandara–Gadchiroli Expressway",
+    "km": 94.241,
+    "note": "Includes the separate Sawarkheda link. The tendered main section ends at Kinhi. The two chainages start independently.",
+    "sources": [
+      "https://msrdc.in/Site/Upload/NITEasternExpressway.pdf#page=1",
+      "https://timesofindia.indiatimes.com/city/nagpur/state-govt-approves-land-acquisition-for-bhandara-gadchiroli-expressway/articleshow/128574581.cms",
+      "https://themetrorailguy.com/msrdc-nagpur-gadchiroli-expressway-route-map-status-update-tenders/"
+    ],
+    "sections": [
+      {
+        "date": "2026-10-30",
+        "status": "proposed",
+        "event": "MSRDC issued construction tender",
+        "sketch": [
+          [
+            79.45,
+            21.066
+          ],
+          [
+            79.54,
+            21.025
+          ],
+          [
+            79.65,
+            21.01
+          ]
+        ],
+        "packages": [
+          [
+            "BG-1",
+            "Sawarkheda – Koknagad link",
+            24.705
+          ]
+        ]
+      },
+      {
+        "date": "2026-10-30",
+        "status": "proposed",
+        "event": "MSRDC issued construction tender",
+        "sketch": [
+          [
+            79.68,
+            21.02
+          ],
+          [
+            79.76,
+            20.89
+          ],
+          [
+            79.82,
+            20.75
+          ],
+          [
+            79.86,
+            20.61
+          ],
+          [
+            79.88,
+            20.45
+          ]
+        ],
+        "packages": [
+          [
+            "BG-2",
+            "Garada – Sarandi",
+            34.75
+          ],
+          [
+            "BG-3",
+            "Sarandi – Kinhi",
+            34.786
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nagpur-chandrapur",
+    "name": "Nagpur–Chandrapur Expressway",
+    "km": 192.83,
+    "note": "Revised main alignment. NC-04 also includes an 11.969 km Chandrapur connector outside the sketch. Earlier financial bids covered different limits.",
+    "sources": [
+      "https://msrdc.in/Site/Upload/NITEasternExpressway.pdf#page=1",
+      "https://indiatendersregister.com/tender/maharashtra/construction-of-nagpur-chandrapur-access-controlled-expressway-package-nc-03-fro-T476E03211E21/document/1704538",
+      "https://themetrorailguy.com/2024/05/23/nagpur-chandrapur-expressway-gril-gcl-hgiel-bscpl-win-contracts/"
+    ],
+    "sections": [
+      {
+        "date": "2026-10-30",
+        "status": "proposed",
+        "event": "MSRDC issued construction tender",
+        "sketch": [
+          [
+            78.78,
+            20.8
+          ],
+          [
+            78.84,
+            20.61
+          ],
+          [
+            78.94,
+            20.38
+          ],
+          [
+            79.02,
+            20.17
+          ],
+          [
+            79.08,
+            19.99
+          ],
+          [
+            79.16,
+            19.82
+          ],
+          [
+            79.34,
+            19.7
+          ],
+          [
+            79.54,
+            19.66
+          ],
+          [
+            79.73,
+            19.65
+          ]
+        ],
+        "packages": [
+          [
+            "NC-01",
+            "Seldoh – Lonhar",
+            33.3
+          ],
+          [
+            "NC-02",
+            "Lonhar – Borgaon Deshmukh",
+            29.85
+          ],
+          [
+            "NC-03",
+            "Borgaon Deshmukh – Dhorwasa",
+            30.75
+          ],
+          [
+            "NC-04",
+            "Chandrapur connector sector",
+            28.02
+          ],
+          [
+            "NC-05",
+            "Km 121.92 – 157.70",
+            35.78
+          ],
+          [
+            "NC-06",
+            "Km 157.70 – 192.83",
+            35.13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "konsari-surjagad",
+    "name": "Navegaon More–Konsari–Surjagad Mining Corridor",
+    "km": 85.765,
+    "note": "Related freight corridor included in the eastern expressway tender. The sketch indicates the general mining belt.",
+    "sources": [
+      "https://msrdc.in/Site/Upload/NITEasternExpressway.pdf#page=1"
+    ],
+    "sections": [
+      {
+        "date": "2026-10-30",
+        "status": "proposed",
+        "event": "MSRDC issued construction tender",
+        "sketch": [
+          [
+            79.76,
+            19.67
+          ],
+          [
+            79.98,
+            19.69
+          ],
+          [
+            80.13,
+            19.67
+          ],
+          [
+            80.28,
+            19.63
+          ],
+          [
+            80.43,
+            19.61
+          ]
+        ],
+        "packages": [
+          [
+            "NM",
+            "Navegaon More – Konsari – Surjagad",
+            85.765
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "shaktipeeth",
+    "name": "Nagpur–Goa Shaktipeeth Expressway",
+    "km": 856.77,
+    "note": "Revised 13-district plan from Wardha to the Goa border via Marathwada, Solapur, Satara, Sangli and Kolhapur. Route subject to further survey.",
+    "sources": [
+      "https://timesofindia.indiatimes.com/city/nagpur/realigned-shaktipeeth-eway-to-cost-rs1-01-lakh-crore/amp_articleshow/132101175.cms",
+      "https://timesofindia.indiatimes.com/city/kolhapur/maharashtra-govt-approves-revised-shaktipeeth-highway-design-satara-now-part-of-plan/amp_articleshow/129960416.cms",
+      "https://mymaharashtra.in/en/maharashtra/shaktipeeth-expressway-land-survey-on-hold-winter-session-fadnavis-farmers-talks-11115"
+    ],
+    "sections": [
+      {
+        "date": "2026-12-28",
+        "event": "Research snapshot · proposed corridor",
+        "status": "proposed",
+        "sketch": [
+          [
+            78.58,
+            20.78
+          ],
+          [
+            78.3,
+            20.35
+          ],
+          [
+            77.94,
+            19.86
+          ],
+          [
+            77.65,
+            19.56
+          ],
+          [
+            77.2,
+            19.52
+          ],
+          [
+            76.8,
+            19.34
+          ],
+          [
+            76.48,
+            18.99
+          ],
+          [
+            76.39,
+            18.63
+          ],
+          [
+            76.07,
+            18.19
+          ],
+          [
+            75.79,
+            17.87
+          ],
+          [
+            75.32,
+            17.76
+          ],
+          [
+            74.77,
+            17.67
+          ],
+          [
+            74.49,
+            17.32
+          ],
+          [
+            74.35,
+            16.91
+          ],
+          [
+            74.17,
+            16.57
+          ],
+          [
+            74.13,
+            16.13
+          ],
+          [
+            73.96,
+            15.85
+          ],
+          [
+            73.82,
+            15.73
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "konkan",
+    "name": "Konkan Greenfield Expressway",
+    "km": 388,
+    "note": "Mumbai metropolitan region to Sindhudurg via Raigad and Ratnagiri. Separate from the Revas–Redi coastal road.",
+    "sources": [
+      "https://www.magicbricks.com/news/konkan-expressway-dpr-approaching-completion-as-msrdc-fast-tracks-project-rgmb/152281.html",
+      "https://data.opencity.in/dataset/e7bbb682-6685-4176-b440-d4bf04dab380/resource/18ee2b9b-826b-492b-9b0a-f0ae9376751d/download/maha-economic-survey-2025-26.pdf#page=216"
+    ],
+    "sections": [
+      {
+        "date": "2026-12-28",
+        "event": "Research snapshot · proposed corridor",
+        "status": "proposed",
+        "sketch": [
+          [
+            73.14,
+            18.86
+          ],
+          [
+            73.17,
+            18.61
+          ],
+          [
+            73.22,
+            18.29
+          ],
+          [
+            73.3,
+            17.99
+          ],
+          [
+            73.44,
+            17.65
+          ],
+          [
+            73.47,
+            17.22
+          ],
+          [
+            73.56,
+            16.86
+          ],
+          [
+            73.66,
+            16.5
+          ],
+          [
+            73.76,
+            16.22
+          ],
+          [
+            73.87,
+            15.93
+          ],
+          [
+            73.82,
+            15.73
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pune-nashik",
+    "name": "Pune–Nashik Industrial Expressway",
+    "km": 174,
+    "note": "Pune Ring Road towards Sinnar via the industrial belt of Pune and Ahilyanagar. Monarch Surveyors and Engineering Consultants is the project report consultant.",
+    "sources": [
+      "https://www.hindustantimes.com/cities/pune-news/punenashik-corridor-to-connect-10-industrial-estates-in-district-101798227697176-amp.html",
+      "https://www.freepressjournal.in/amp/pune/nashik-pune-industrial-expressway-revised-174-km-route-to-cut-travel-time-to-two-hours"
+    ],
+    "sections": [
+      {
+        "date": "2026-12-28",
+        "event": "Research snapshot · proposed corridor",
+        "status": "proposed",
+        "sketch": [
+          [
+            73.98,
+            18.68
+          ],
+          [
+            74.09,
+            18.9
+          ],
+          [
+            74.15,
+            19.13
+          ],
+          [
+            74.18,
+            19.47
+          ],
+          [
+            74.14,
+            19.71
+          ],
+          [
+            74.04,
+            19.86
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pune-sambhajinagar",
+    "name": "Pune–Chhatrapati Sambhajinagar Greenfield Expressway",
+    "km": null,
+    "note": "Listed as Pune to Aurangabad Greenfield Expressway in the state survey. Only the general direction is known. The existing highway upgrade has a separate scope.",
+    "sources": [
+      "https://data.opencity.in/dataset/e7bbb682-6685-4176-b440-d4bf04dab380/resource/18ee2b9b-826b-492b-9b0a-f0ae9376751d/download/maha-economic-survey-2025-26.pdf#page=216",
+      "https://msidc.org/wp-content/uploads/2024/05/MOU-Pune-Aurangabad.pdf#page=1"
+    ],
+    "sections": [
+      {
+        "date": "2026-12-28",
+        "event": "Research snapshot · proposed corridor",
+        "status": "proposed",
+        "sketch": [
+          [
+            73.99,
+            18.59
+          ],
+          [
+            74.4,
+            18.83
+          ],
+          [
+            74.86,
+            19.09
+          ],
+          [
+            75.11,
+            19.48
+          ],
+          [
+            75.32,
+            19.83
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "vadhvan-link",
+    "name": "Vadhvan Port–Samruddhi Expressway",
+    "km": 104,
+    "note": "Proposed access from Vadhvan Port in Palghar district to the Igatpuri area.",
+    "sources": [
+      "https://www.freepressjournal.in/mumbai/msrdc-moves-ahead-with-104-km-expressway-connecting-vadhvan-port-to-samruddhi-mahamarg"
+    ],
+    "sections": [
+      {
+        "date": "2026-12-28",
+        "event": "Research snapshot · proposed corridor",
+        "status": "proposed",
+        "sketch": [
+          [
+            72.7,
+            19.93
+          ],
+          [
+            72.91,
+            19.92
+          ],
+          [
+            73.18,
+            19.84
+          ],
+          [
+            73.39,
+            19.76
+          ],
+          [
+            73.56,
+            19.69
+          ]
+        ]
+      }
+    ]
+  }
+]

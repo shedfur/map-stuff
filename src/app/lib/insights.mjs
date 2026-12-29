@@ -13,7 +13,7 @@ export function atYear(layers, year) {
 export function unique(rows) {
   return [...new Map(rows.map((l) => [l._id, l])).values()];
 }
-export function summarize(rows, state) {
+export function summarize(rows) {
   const totals = {
     km: 0,
     count: 0,
@@ -24,7 +24,7 @@ export function summarize(rows, state) {
     categories: {},
   };
   for (const l of unique(rows)) {
-    const m = state ? l.metrics?.regions?.[state] : l.metrics;
+    const m = l.metrics;
     if (!m) {
       totals.missing++;
       continue;
@@ -38,6 +38,7 @@ export function summarize(rows, state) {
   return totals;
 }
 export function updates({ projects, components = [], layers }) {
+  const seen = new Set();
   return [...projects, ...components, ...layers]
     .flatMap((l) =>
       (l.events || []).map((e) => ({
@@ -49,5 +50,12 @@ export function updates({ projects, components = [], layers }) {
         verified: l.verified,
       })),
     )
+    .filter((e) => {
+      if (!e.corridor) return true;
+      const key = e.project + "/" + e.date + "/" + e.title;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    })
     .sort((a, b) => b.date.localeCompare(a.date));
 }

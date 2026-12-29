@@ -1,3 +1,4 @@
+import { hierarchy } from "./hierarchy.mjs";
 export const stages = {
   completed: "Completed",
   uc: "Under construction",
@@ -19,6 +20,8 @@ export const slugify = (name) =>
 export const reserved = [
   "admin",
   "upeida",
+  "msrdc",
+  "nhai",
   "projects",
   "proposed",
   "api",
@@ -45,7 +48,11 @@ export function catalog(categories, projects, components, layers, groups) {
   const merge = (base, saved) =>
     new Map([...base, ...saved].map((row) => [row._id, row]));
   const cats = merge(defaults, categories);
-  const items = merge([], projects);
+  const items = merge(
+    [],
+    projects.map((p) => ({ ...p })),
+  );
+  components = components.map((c) => ({ ...c }));
   const rows = [];
   const memberships = new Map();
   for (const group of groups) {
@@ -88,6 +95,7 @@ export function catalog(categories, projects, components, layers, groups) {
     }
   }
   return {
+    authorities: hierarchy([...items.values()], components, rows),
     categories: [...cats.values()],
     projects: [...items.values()],
     components,
@@ -96,6 +104,29 @@ export function catalog(categories, projects, components, layers, groups) {
 }
 
 export function scopeFor(data, path) {
+  const authority = data.authorities?.find((a) => a.id === path);
+  if (authority) {
+    const scope = scopeFor(data, authority.category);
+    const ids = new Set(
+      data.projects.filter((p) => p.authorityId === path).map((p) => p._id),
+    );
+    scope.category = {
+      ...scope.category,
+      authority,
+      name: authority.name + " " + scope.category.name.toLowerCase(),
+      shortName: authority.name,
+      ...(path === "msrdc" && {
+        description: "Operating routes use generalized road traces. Other corridors show approximate connections and are excluded from mapped totals. Lowest bids are listed separately from verified builders.",
+      }),
+      ...(path === "upeida" && {
+        description:
+          "Dashed blue lines show approximate corridors. Proposed lengths are planning estimates and are excluded from mapped totals.",
+        source: "https://upeida.up.gov.in/en/page/proposed-plans",
+      }),
+    };
+    scope.layers = scope.layers.filter((l) => ids.has(l.project));
+    return scope;
+  }
   const [cat, project, component] = path.split("/");
   const category = data.categories.find((c) => c._id === cat);
   const item =

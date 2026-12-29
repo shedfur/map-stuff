@@ -15,8 +15,15 @@ export type Category = AtlasInfo & {
   componentLabel?: string;
   color?: string;
 };
-export type Project = AtlasInfo & { category: string };
-export type Component = AtlasInfo & { project: string };
+export type Project = AtlasInfo & {
+  category: string;
+  authority?: string;
+  role?: "route" | "network";
+};
+export type Component = AtlasInfo & {
+  project: string;
+  role?: "route" | "package";
+};
 export type Layer = {
   events?: Milestone[];
   verified?: string;
@@ -26,6 +33,7 @@ export type Layer = {
   category: string;
   project: string;
   component?: string;
+  routeId?: string;
   name: string;
   status: "completed" | "uc" | "proposed";
   revision?: string;

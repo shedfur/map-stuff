@@ -10,9 +10,10 @@ const clean = (s) =>
 export async function GET(req) {
   const q = clean(new URL(req.url).searchParams.get("q")?.trim() || "");
   if (!q || q.length > 100) return Response.json([]);
-  const { projects, components, layers, snapshot } = await readPublicCatalog({
-    includeContracts: true,
-  });
+  const { authorities, projects, components, layers, snapshot } =
+    await readPublicCatalog({
+      includeContracts: true,
+    });
   const hits = [];
   const parentsById = new Map(
     [...projects, ...components].map((p) => [p._id, p.name]),
@@ -44,17 +45,18 @@ export async function GET(req) {
             : parentsById.get(path),
       });
   }
-  if (projects.some((p) => p.description?.startsWith("UPEIDA")))
-    add("Collection", "UPEIDA expressways", "upeida");
+  for (const a of authorities) add("Authority", a.name, a.id);
   for (const p of [...projects, ...components])
     add(
       p.project
-        ? p.project.startsWith("metros/")
+        ? p.role === "route"
           ? "Line"
           : p.project.startsWith("high-speed-rail/")
             ? "Rail section"
             : "Road section"
-        : "Project",
+        : p.role === "network"
+          ? "Network"
+          : "Route",
       p.name,
       p._id,
       [
@@ -63,7 +65,8 @@ export async function GET(req) {
           ? "Bullet train Mumbai Ahmedabad NHSRCL"
           : "",
         p.project === "high-speed-rail/mahsr" ? p.description : "",
-        p.description?.startsWith("UPEIDA") ? "UPEIDA" : "",
+        p.authority,
+        p._id.split("/").at(-1),
         ...(p.facts || [])
           .filter((f) => ["Builder", "Concessionaire"].includes(f.label))
           .map((f) => f.value),

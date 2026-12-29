@@ -48,10 +48,8 @@ test("all themes retain the local boundary archive and selectable routes", () =>
   for (const theme of ["light", "dark", "minimal", "satellite"]) {
     const style = themeStyle("http://localhost", theme);
     assert.match(style.sources.india.url, /india.pmtiles/);
-    assert.equal(
-      style.layers.find((l) => l.id === "selected-state").source,
-      "india",
-    );
+    assert.equal(style.layers.find((l) => l.id === "states").source, "india");
+    assert.ok(!style.layers.some((l) => l.id === "selected-state"));
     assert.ok(style.layers.find((l) => l.id === "focus"));
   }
 });

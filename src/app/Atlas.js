@@ -1,5 +1,5 @@
 import cities from "../../data/cities.json";
-import inventory from "../../data/upeida.json";
+import { navigationFor, hasUpeidaArchive } from "./lib/hierarchy.mjs";
 import { notFound, redirect } from "next/navigation";
 import { readPublicCatalog } from "./lib/publicAtlas";
 import { catalog, presets, scopeFor } from "./lib/catalog.mjs";
@@ -70,40 +70,22 @@ export default async function Atlas({ path }) {
     data.categories.some((c) => c._id === first)
   )
     redirect("/" + first + "?status=" + presets[slug].join(","));
-  const collection = path === "upeida";
-  const scope = scopeFor(
-    data,
-    directory ? "" : collection ? "expressway" : path,
-  );
-  const ids = new Set(
-    [...inventory.operational, ...inventory.proposals].map(
-      (p) => "expressway/" + p.slug,
-    ),
-  );
-  if (scope && collection) {
-    scope.category = {
-      ...scope.category,
-      name: "UPEIDA expressways",
-      shortName: "UPEIDA",
-      description:
-        "Green lines show operational packages. Blue points locate proposed links by nearby towns. They add no route distance.",
-      source: "https://upeida.up.gov.in/en/page/proposed-plans",
-    };
-    scope.layers = scope.layers.filter((l) => ids.has(l.project));
-  }
+  const scope = scopeFor(data, directory ? "" : path);
   if (!scope) notFound();
   const projects = data.projects.filter((p) =>
-    collection
-      ? ids.has(p._id)
+    scope.category?.authority
+      ? p.authorityId === path
       : !scope.category ||
         (p.category === first && (!scope.item || p._id === scope.item._id)),
   );
   const items = projects.map((p) =>
     p._id === "high-speed-rail/mahsr"
       ? { ...p, archive: "/mahsr.kmz" }
-      : ids.has(p._id)
-        ? { ...p, archive: "/upeida/" + p._id.split("/")[1] + ".kmz" }
-        : p,
+      : p.authorityId === "msrdc"
+        ? { ...p, archive: "/msrdc/" + p._id.split("/")[1] + ".kmz" }
+        : hasUpeidaArchive(p._id)
+          ? { ...p, archive: "/upeida/" + p._id.split("/")[1] + ".kmz" }
+          : p,
   );
   if (scope.item) scope.item = items[0];
   const components = data.components.filter(
@@ -111,42 +93,7 @@ export default async function Atlas({ path }) {
       projects.some((p) => p._id === c.project) &&
       (!scope.part || scope.part._id === c._id),
   );
-  const byProject = new Map();
-  for (const layer of data.layers) {
-    if (!byProject.has(layer.project)) byProject.set(layer.project, []);
-    byProject.get(layer.project).push(layer);
-  }
-  const navigation = data.categories
-    .map((c) => ({
-      id: c._id,
-      name: c.name,
-      items: data.projects
-        .filter((project) => project.category === c._id)
-        .map((project) => {
-          const segments = byProject.get(project._id) || [];
-          return {
-            id: project._id,
-            name: project.name,
-            upeida: ids.has(project._id),
-            proposed:
-              segments.length > 0 &&
-              segments.every((l) => l.status === "proposed"),
-            states: [
-              ...new Set(
-                segments.flatMap((l) => Object.keys(l.metrics?.regions || {})),
-              ),
-            ],
-            lines:
-              c._id === "metros" || c._id === "high-speed-rail"
-                ? data.components
-                    .filter((line) => line.project === project._id)
-                    .map((line) => ({ id: line._id, name: line.name }))
-                : [],
-          };
-        }),
-    }))
-    .filter((c) => c.items.length)
-    .sort((a, b) => a.name.localeCompare(b.name));
+  const navigation = navigationFor(data);
   return (
     <>
       {directory && <TopBar navigation={navigation} />}

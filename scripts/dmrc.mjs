@@ -292,6 +292,8 @@ for (const [
 }
 assert.equal(new Set(layers.map((l) => l.fingerprint)).size, layers.length);
 await save("dmrc.kmz", folders.join(""), layers);
+projectRow.role = "network";
+for (const c of components) c.role = "route";
 await importLocal(
   [
     ["project", AtlasProject, [projectRow]],

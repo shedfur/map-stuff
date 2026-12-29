@@ -46,7 +46,7 @@ export function optimize(features) {
       if (!coordinates.length) throw Error("Empty route");
       geojson.features.push({
         type: "Feature",
-        properties: {},
+        properties: properties?.role === "proposal-sketch" ? { role: "proposal-sketch" } : {},
         geometry: { type, coordinates },
       });
     } else skipped++;

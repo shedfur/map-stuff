@@ -1,3 +1,4 @@
+import { planningHistory, dmeFacts } from "../src/app/lib/dme-history.mjs";
 import fs from "node:fs";
 import mongoose from "mongoose";
 import { randomUUID } from "node:crypto";
@@ -84,6 +85,7 @@ function geometry(r) {
   };
 }
 for (const [index, r] of records.entries()) {
+  r.events = planningHistory(r.id, r.events);
   const { g, note, url, ref, condition } = geometry(r);
   const name = r.id + " · " + r.name;
   const component = project + "/" + r.id.toLowerCase();
@@ -271,6 +273,8 @@ const entries = [
       {
         _id: project,
         category: "expressway",
+        role: "route",
+        authority: "NHAI",
         name: "Delhi–Mumbai Expressway",
         shortName: "DME",
         officialKm: 1445,
@@ -278,6 +282,7 @@ const entries = [
         description:
           "54 construction packages including connecting roads. One further proposed extension is listed separately. Mapped distances are approximate. Construction status and traffic access can differ. Open a package for its builder, progress and history.",
         facts: [
+          ...dmeFacts,
           { label: "Mapped packages", value: "54" },
           {
             label: "Completed stage",
@@ -292,6 +297,7 @@ const entries = [
   [Component, components],
   [Layer, layers],
 ];
+for (const c of components) c.role = "package";
 export const snapshot = { projects: entries[1][1], components, layers };
 if (process.argv.includes("--replace-local")) {
   const uri = "mongodb://127.0.0.1:27018/atlas_demo?directConnection=true";
